@@ -295,7 +295,8 @@ button:hover {
   width: 76px;
   height: 76px;
   border-radius: 8px;
-  object-fit: cover;
+  object-fit: contain;
+  padding: 2px;
   flex-shrink: 0;
   border: 2px solid var(--border-strong);
   background: var(--bg-surface-elevated);
@@ -479,7 +480,7 @@ button:hover {
   width: 42px;
   height: 42px;
   border-radius: 6px;
-  object-fit: cover;
+  object-fit: contain;
   flex-shrink: 0;
   background: var(--bg-surface-elevated);
   border: 1px solid var(--border-subtle);
@@ -571,17 +572,17 @@ button:hover {
 .team-members {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
+  gap: 0.85rem;
   margin-top: 0.75rem;
 }
 
 .team-member-card {
-  width: 86px;
+  width: 124px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.4rem;
-  padding: 0.45rem;
+  gap: 0.45rem;
+  padding: 0.5rem;
   border-radius: 6px;
   background: var(--bg-input);
   border: 1px solid var(--border-subtle);
@@ -590,10 +591,11 @@ button:hover {
 
 .team-member-icon,
 .team-member-fallback {
-  width: 68px;
-  height: 68px;
+  width: 106px;
+  height: 106px;
   border-radius: 4px;
-  object-fit: cover;
+  object-fit: contain;
+  padding: 2px;
   flex-shrink: 0;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -603,12 +605,12 @@ button:hover {
   align-items: center;
   justify-content: center;
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 1.1rem;
   color: var(--text-primary);
 }
 
 .team-member-name {
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   font-weight: 600;
   line-height: 1.25;
   color: var(--text-primary);
