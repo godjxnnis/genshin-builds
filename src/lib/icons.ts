@@ -18,6 +18,25 @@ function withBase(path: string): string {
 
 type IconMap = Record<string, string>;
 
+const CHARACTER_ALIASES: Record<string, string[]> = {
+  kazuha: ['kaedehara-kazuha'],
+  'kaedehara-kazuha': ['kazuha'],
+  ayaka: ['kamisato-ayaka'],
+  'kamisato-ayaka': ['ayaka'],
+  ayato: ['kamisato-ayato'],
+  'kamisato-ayato': ['ayato'],
+  raiden: ['raiden-shogun'],
+  'raiden-shogun': ['raiden'],
+  kokomi: ['sangonomiya-kokomi'],
+  'sangonomiya-kokomi': ['kokomi'],
+  'dendro-traveler': ['traveler-dendro', 'aether-dendro', 'lumine-dendro', 'traveler'],
+  'anemo-traveler': ['traveler-anemo', 'aether-anemo', 'lumine-anemo', 'traveler'],
+  'geo-traveler': ['traveler-geo', 'aether-geo', 'lumine-geo', 'traveler'],
+  'electro-traveler': ['traveler-electro', 'aether-electro', 'lumine-electro', 'traveler'],
+  'hydro-traveler': ['traveler-hydro', 'aether-hydro', 'lumine-hydro', 'traveler'],
+  'pyro-traveler': ['traveler-pyro', 'aether-pyro', 'lumine-pyro', 'traveler'],
+};
+
 function buildIconMap(globResult: Record<string, unknown>, folderName: string): IconMap {
   const map: IconMap = {};
 
@@ -49,16 +68,39 @@ const artifactMap = buildIconMap(artifactFiles, 'artifacts');
 const elementMap = buildIconMap(elementFiles, 'elements');
 const weaponTypeMap = buildIconMap(weaponTypeFiles, 'weapon-types');
 
-function resolveIcon(map: IconMap, folderName: string, rawName: string): string {
+function resolveIcon(
+  map: IconMap,
+  folderName: string,
+  rawName: string,
+  aliases?: Record<string, string[]>
+): string {
   const key = normalizeName(rawName);
   if (key && map[key]) {
     return map[key];
   }
+
+  const candidateKeys = aliases?.[key] ?? [];
+  for (const aliasKey of candidateKeys) {
+    const normalizedAlias = normalizeName(aliasKey);
+    if (normalizedAlias && map[normalizedAlias]) {
+      return map[normalizedAlias];
+    }
+  }
+
+  if (key) {
+    const partialMatchKey = Object.keys(map).find(
+      (mapKey) => mapKey.endsWith(`-${key}`) || mapKey.startsWith(`${key}-`)
+    );
+    if (partialMatchKey) {
+      return map[partialMatchKey];
+    }
+  }
+
   return withBase(`images/${folderName}/${key}.webp`);
 }
 
 export function getCharacterIconUrl(slugOrName: string): string {
-  return resolveIcon(characterMap, 'characters', slugOrName);
+  return resolveIcon(characterMap, 'characters', slugOrName, CHARACTER_ALIASES);
 }
 
 export function getWeaponIconUrl(weaponName: string): string {
