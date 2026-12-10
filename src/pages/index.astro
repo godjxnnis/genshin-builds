@@ -1,5 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import {
+  getCharacterIconUrl,
+  getElementIconUrl,
+  getWeaponTypeIconUrl,
+} from '../lib/icons';
 
 interface CharacterItem {
   slug: string;
@@ -8,6 +13,9 @@ interface CharacterItem {
   element?: string;
   weaponType?: string;
   role?: string;
+  iconUrl: string;
+  elementIconUrl?: string;
+  weaponTypeIconUrl?: string;
 }
 
 const characterModules = import.meta.glob('../data/characters/**/*.json', { eager: true });
@@ -20,13 +28,21 @@ const characters: CharacterItem[] = Object.entries(characterModules)
   .map(([path, mod]) => {
     const fileSlug = path.split('/').pop()?.replace('.json', '') ?? 'character';
     const data = ((mod as { default?: Record<string, unknown> }).default ?? mod) as Record<string, unknown>;
+    const slug = typeof data.id === 'string' && data.id.trim() ? data.id.trim() : fileSlug;
+    const name = typeof data.name === 'string' && data.name.trim() ? data.name.trim() : fileSlug;
+    const element = typeof data.element === 'string' && data.element ? data.element : undefined;
+    const weaponType = typeof data.weaponType === 'string' && data.weaponType ? data.weaponType : undefined;
+
     return {
-      slug: typeof data.id === 'string' && data.id ? data.id : fileSlug,
-      name: typeof data.name === 'string' && data.name ? data.name : fileSlug,
+      slug,
+      name,
       rarity: typeof data.rarity === 'number' ? data.rarity : undefined,
-      element: typeof data.element === 'string' && data.element ? data.element : undefined,
-      weaponType: typeof data.weaponType === 'string' && data.weaponType ? data.weaponType : undefined,
+      element,
+      weaponType,
       role: typeof data.role === 'string' && data.role ? data.role : undefined,
+      iconUrl: getCharacterIconUrl(name || slug),
+      elementIconUrl: element ? getElementIconUrl(element) : undefined,
+      weaponTypeIconUrl: weaponType ? getWeaponTypeIconUrl(weaponType) : undefined,
     };
   })
   .sort((a, b) => a.name.localeCompare(b.name, 'de'));
@@ -48,6 +64,16 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   <h1>Charakter-Builds</h1>
 
   <div class="filters">
+    <div class="filter-group">
+      <label for="search-filter">Charakter suchen</label>
+      <input
+        id="search-filter"
+        type="search"
+        placeholder="z. B. Furina, Alhaitham..."
+        autocomplete="off"
+      />
+    </div>
+
     <div class="filter-group">
       <label for="element-filter">Element</label>
       <select id="element-filter">
@@ -76,24 +102,61 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   <ul id="character-list" class="character-grid">
     {characters.map((char) => (
       <li
+        data-name={char.name.toLowerCase()}
         data-element={char.element ?? ''}
         data-weapon={char.weaponType ?? ''}
       >
         <a class="character-card" href={`${baseUrl}characters/${char.slug}/`}>
           <div class="character-card-header">
-            <h2 class="character-card-title">{char.name}</h2>
+            <div class="character-title-wrap">
+              <img
+                class="char-avatar"
+                src={char.iconUrl}
+                alt={char.name}
+                width="48"
+                height="48"
+                loading="lazy"
+                onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='inline-flex';"
+              />
+              <span class="char-avatar-fallback" style="display:none;" aria-hidden="true">
+                {char.name.slice(0, 1).toUpperCase()}
+              </span>
+              <h2 class="character-card-title">{char.name}</h2>
+            </div>
             {char.rarity && (
               <span class={`badge badge-rarity-${char.rarity}`}>{char.rarity}★</span>
             )}
           </div>
 
           <div class="character-card-badges">
-            {char.element && (
-              <span class={`badge badge-el-${char.element.toLowerCase()}`}>
+            {char.element && char.elementIconUrl && (
+              <span class={`badge badge-with-icon badge-el-${char.element.toLowerCase()}`}>
+                <img
+                  class="mini-icon"
+                  src={char.elementIconUrl}
+                  alt=""
+                  width="16"
+                  height="16"
+                  loading="lazy"
+                  onerror="this.style.display='none'"
+                />
                 {char.element}
               </span>
             )}
-            {char.weaponType && <span class="badge">{char.weaponType}</span>}
+            {char.weaponType && char.weaponTypeIconUrl && (
+              <span class="badge badge-with-icon">
+                <img
+                  class="mini-icon"
+                  src={char.weaponTypeIconUrl}
+                  alt=""
+                  width="16"
+                  height="16"
+                  loading="lazy"
+                  onerror="this.style.display='none'"
+                />
+                {char.weaponType}
+              </span>
+            )}
           </div>
 
           {char.role && <p class="character-card-role">{char.role}</p>}
@@ -105,6 +168,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   <p id="empty-state" hidden>Keine passenden Charaktere gefunden.</p>
 
   <script is:inline>
+    const searchInput = document.getElementById('search-filter');
     const elementSelect = document.getElementById('element-filter');
     const weaponSelect = document.getElementById('weapon-filter');
     const resetButton = document.getElementById('reset-filters');
@@ -113,17 +177,20 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     const emptyEl = document.getElementById('empty-state');
 
     function applyFilters() {
+      const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
       const selectedElement = elementSelect ? elementSelect.value : 'all';
       const selectedWeapon = weaponSelect ? weaponSelect.value : 'all';
       let visibleCount = 0;
 
       for (const item of items) {
+        const itemName = item.dataset.name || '';
         const itemElement = item.dataset.element || '';
         const itemWeapon = item.dataset.weapon || '';
 
+        const matchesSearch = !query || itemName.includes(query);
         const matchesElement = selectedElement === 'all' || itemElement === selectedElement;
         const matchesWeapon = selectedWeapon === 'all' || itemWeapon === selectedWeapon;
-        const show = matchesElement && matchesWeapon;
+        const show = matchesSearch && matchesElement && matchesWeapon;
 
         item.hidden = !show;
         if (show) visibleCount += 1;
@@ -137,9 +204,11 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
       }
     }
 
+    searchInput?.addEventListener('input', applyFilters);
     elementSelect?.addEventListener('change', applyFilters);
     weaponSelect?.addEventListener('change', applyFilters);
     resetButton?.addEventListener('click', () => {
+      if (searchInput) searchInput.value = '';
       if (elementSelect) elementSelect.value = 'all';
       if (weaponSelect) weaponSelect.value = 'all';
       applyFilters();

@@ -1,5 +1,12 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import {
+  getCharacterIconUrl,
+  getWeaponIconUrl,
+  getArtifactIconUrl,
+  getElementIconUrl,
+  getWeaponTypeIconUrl,
+} from '../../lib/icons';
 
 interface WeaponItem {
   rank?: number;
@@ -64,13 +71,16 @@ export function getStaticPaths() {
 
       return {
         params: { slug },
-        props: { character },
+        props: { character, slug },
       };
     });
 }
 
-const { character } = Astro.props as { character: CharacterData };
+const { character, slug } = Astro.props as { character: CharacterData; slug: string };
 const displayName = character.name ?? 'Charakter';
+const heroIconUrl = getCharacterIconUrl(displayName || slug);
+const elementIconUrl = character.element ? getElementIconUrl(character.element) : undefined;
+const weaponTypeIconUrl = character.weaponType ? getWeaponTypeIconUrl(character.weaponType) : undefined;
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
@@ -105,18 +115,50 @@ const teams = (character.teams ?? []).filter(
   <a class="back-link" href={baseUrl}>← Zurück zur Übersicht</a>
 
   <section class="hero-card">
-    <h1>{displayName}</h1>
-    <div class="character-card-badges">
-      {character.rarity && (
-        <span class={`badge badge-rarity-${character.rarity}`}>{character.rarity}★</span>
-      )}
-      {character.element && (
-        <span class={`badge badge-el-${character.element.toLowerCase()}`}>
-          {character.element}
-        </span>
-      )}
-      {character.weaponType && <span class="badge">{character.weaponType}</span>}
-      {character.role && <span class="badge">{character.role}</span>}
+    <div class="hero-title-row">
+      <img
+        class="hero-avatar"
+        src={heroIconUrl}
+        alt={displayName}
+        width="72"
+        height="72"
+        onerror="this.style.display='none'"
+      />
+      <div>
+        <h1>{displayName}</h1>
+        <div class="character-card-badges">
+          {character.rarity && (
+            <span class={`badge badge-rarity-${character.rarity}`}>{character.rarity}★</span>
+          )}
+          {character.element && elementIconUrl && (
+            <span class={`badge badge-with-icon badge-el-${character.element.toLowerCase()}`}>
+              <img
+                class="mini-icon"
+                src={elementIconUrl}
+                alt=""
+                width="16"
+                height="16"
+                onerror="this.style.display='none'"
+              />
+              {character.element}
+            </span>
+          )}
+          {character.weaponType && weaponTypeIconUrl && (
+            <span class="badge badge-with-icon">
+              <img
+                class="mini-icon"
+                src={weaponTypeIconUrl}
+                alt=""
+                width="16"
+                height="16"
+                onerror="this.style.display='none'"
+              />
+              {character.weaponType}
+            </span>
+          )}
+          {character.role && <span class="badge">{character.role}</span>}
+        </div>
+      </div>
     </div>
   </section>
 
@@ -128,6 +170,15 @@ const teams = (character.teams ?? []).filter(
           {sortedWeapons.map((w, idx) => (
             <li class="rank-item">
               <span class="rank-num">{w.rank ?? idx + 1}</span>
+              <img
+                class="item-icon"
+                src={getWeaponIconUrl(w.name)}
+                alt={w.name}
+                width="40"
+                height="40"
+                loading="lazy"
+                onerror="this.style.display='none'"
+              />
               <div>
                 <strong>{w.name}</strong>
                 {w.note && <span class="rank-note">{w.note}</span>}
@@ -149,6 +200,15 @@ const teams = (character.teams ?? []).filter(
               {sortedArtifactSets.map((set, idx) => (
                 <li class="rank-item">
                   <span class="rank-num">{set.rank ?? idx + 1}</span>
+                  <img
+                    class="item-icon"
+                    src={getArtifactIconUrl(set.pieces)}
+                    alt={set.pieces}
+                    width="40"
+                    height="40"
+                    loading="lazy"
+                    onerror="this.style.display='none'"
+                  />
                   <div>
                     <strong>{set.pieces}</strong>
                     {set.note && <span class="rank-note">{set.note}</span>}
