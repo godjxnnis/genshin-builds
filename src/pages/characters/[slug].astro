@@ -330,10 +330,24 @@ const teams = (character.teams ?? []).filter(
         <div class="guide-panel-body guide-teams-stack">
           {teams.map((team, idx) => (
             <article class="team-box">
-              <strong>{team.name || `Team ${idx + 1}`}</strong>
+              <strong class="team-title">{team.name || `Team ${idx + 1}`}</strong>
               <div class="team-members">
                 {(team.members ?? []).map((member) => (
-                  <span class="badge">{member}</span>
+                  <div class="team-member-card">
+                    <img
+                      class="team-member-icon"
+                      src={getCharacterIconUrl(member)}
+                      alt={member}
+                      width="68"
+                      height="68"
+                      loading="lazy"
+                      onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='flex';"
+                    />
+                    <span class="team-member-fallback" style="display:none;" aria-hidden="true">
+                      {member.slice(0, 2).toUpperCase()}
+                    </span>
+                    <span class="team-member-name">{member}</span>
+                  </div>
                 ))}
               </div>
               {team.note && <p class="rank-note">{team.note}</p>}
