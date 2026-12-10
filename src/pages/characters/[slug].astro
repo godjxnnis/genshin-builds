@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import {
+  normalizeName,
   getCharacterIconUrl,
   getWeaponIconUrl,
   getArtifactIconUrl,
@@ -55,7 +56,7 @@ interface CharacterData {
 export function getStaticPaths() {
   const characterModules = import.meta.glob('../../data/characters/**/*.json', { eager: true });
 
-  return Object.entries(characterModules)
+  const entries = Object.entries(characterModules)
     .filter(([path]) => {
       const fileName = path.split('/').pop() ?? '';
       return !fileName.startsWith('_');
@@ -64,19 +65,79 @@ export function getStaticPaths() {
       const fileSlug = path.split('/').pop()?.replace('.json', '') ?? 'character';
       const data = ((mod as { default?: CharacterData }).default ?? mod) as CharacterData;
       const slug = typeof data.id === 'string' && data.id.trim() ? data.id.trim() : fileSlug;
+      const name = typeof data.name === 'string' && data.name.trim() ? data.name.trim() : fileSlug;
       const character: CharacterData = {
         ...data,
-        name: typeof data.name === 'string' && data.name.trim() ? data.name.trim() : fileSlug,
+        name,
       };
 
-      return {
-        params: { slug },
-        props: { character, slug },
-      };
+      return { slug, name, fileSlug, character };
     });
+
+  // Lookup-Map für Team-Verlinkungen aufbauen
+  const slugLookup: Record<string, string> = {};
+  for (const item of entries) {
+    const keys = [
+      normalizeName(item.slug),
+      normalizeName(item.name),
+      normalizeName(item.fileSlug),
+    ];
+    for (const key of keys) {
+      if (key && !slugLookup[key]) {
+        slugLookup[key] = item.slug;
+      }
+    }
+  }
+
+  return entries.map(({ slug, character }) => ({
+    params: { slug },
+    props: { character, slug, slugLookup },
+  }));
 }
 
-const { character, slug } = Astro.props as { character: CharacterData; slug: string };
+const { character, slug, slugLookup } = Astro.props as {
+  character: CharacterData;
+  slug: string;
+  slugLookup: Record<string, string>;
+};
+
+const TEAM_MEMBER_ALIASES: Record<string, string[]> = {
+  kazuha: ['kaedehara-kazuha'],
+  'kaedehara-kazuha': ['kazuha'],
+  ayaka: ['kamisato-ayaka'],
+  'kamisato-ayaka': ['ayaka'],
+  ayato: ['kamisato-ayato'],
+  'kamisato-ayato': ['ayato'],
+  raiden: ['raiden-shogun'],
+  'raiden-shogun': ['raiden'],
+  kokomi: ['sangonomiya-kokomi'],
+  'sangonomiya-kokomi': ['kokomi'],
+  'dendro-traveler': ['traveler-dendro', 'traveler'],
+  'anemo-traveler': ['traveler-anemo', 'traveler'],
+  'geo-traveler': ['traveler-geo', 'traveler'],
+  'electro-traveler': ['traveler-electro', 'traveler'],
+  'hydro-traveler': ['traveler-hydro', 'traveler'],
+  'pyro-traveler': ['traveler-pyro', 'traveler'],
+};
+
+function resolveMemberSlug(memberName: string): string | undefined {
+  const key = normalizeName(memberName);
+  if (!key) return undefined;
+  if (slugLookup[key]) return slugLookup[key];
+
+  for (const alias of TEAM_MEMBER_ALIASES[key] ?? []) {
+    const aliasKey = normalizeName(alias);
+    if (aliasKey && slugLookup[aliasKey]) {
+      return slugLookup[aliasKey];
+    }
+  }
+
+  const partialKey = Object.keys(slugLookup).find(
+    (k) => k.endsWith(`-${key}`) || k.startsWith(`${key}-`)
+  );
+  return partialKey ? slugLookup[partialKey] : undefined;
+}
+
 const displayName = character.name ?? 'Charakter';
 const heroIconUrl = getCharacterIconUrl(displayName || slug);
 const elementIconUrl = character.element ? getElementIconUrl(character.element) : undefined;
@@ -332,23 +393,44 @@ const teams = (character.teams ?? []).filter(
             <article class="team-box">
               <strong class="team-title">{team.name || `Team ${idx + 1}`}</strong>
               <div class="team-members">
-                {(team.members ?? []).map((member) => (
-                  <div class="team-member-card">
-                    <img
-                      class="team-member-icon"
-                      src={getCharacterIconUrl(member)}
-                      alt={member}
-                      width="106"
-                      height="106"
-                      loading="lazy"
-                      onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='flex';"
-                    />
-                    <span class="team-member-fallback" style="display:none;" aria-hidden="true">
-                      {member.slice(0, 2).toUpperCase()}
-                    </span>
-                    <span class="team-member-name">{member}</span>
-                  </div>
-                ))}
+                {(team.members ?? []).map((member) => {
+                  const targetSlug = resolveMemberSlug(member);
+                  const isCurrent = targetSlug === slug;
+                  const cardContent = (
+                    <>
+                      <img
+                        class="team-member-icon"
+                        src={getCharacterIconUrl(member)}
+                        alt={member}
+                        width="106"
+                        height="106"
+                        loading="lazy"
+                        onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='flex';"
+                      />
+                      <span class="team-member-fallback" style="display:none;" aria-hidden="true">
+                        {member.slice(0, 2).toUpperCase()}
+                      </span>
+                      <span class="team-member-name">{member}</span>
+                    </>
+                  );
+
+                  return targetSlug && !isCurrent ? (
+                    <a
+                      class="team-member-card team-member-link"
+                      href={`${baseUrl}characters/${targetSlug}/`}
+                      title={`${member} Build öffnen`}
+                    >
+                      {cardContent}
+                    </a>
+                  ) : (
+                    <div
+                      class={`team-member-card ${isCurrent ? 'is-current' : ''}`}
+                      title={isCurrent ? `${member} (aktueller Charakter)` : member}
+                    >
+                      {cardContent}
+                    </div>
+                  );
+                })}
               </div>
               {team.note && <p class="rank-note">{team.note}</p>}
             </article>

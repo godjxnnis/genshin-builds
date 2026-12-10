@@ -587,6 +587,25 @@ button:hover {
   background: var(--bg-input);
   border: 1px solid var(--border-subtle);
   text-align: center;
+  transition: transform 0.14s ease, border-color 0.14s ease, background-color 0.14s ease;
+}
+
+.team-member-link {
+  cursor: pointer;
+}
+
+.team-member-link:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  background: #141b27;
+}
+
+.team-member-link:hover .team-member-name {
+  color: var(--accent-hover);
+}
+
+.team-member-card.is-current {
+  border-color: rgba(251, 191, 36, 0.45);
 }
 
 .team-member-icon,
@@ -615,6 +634,7 @@ button:hover {
   line-height: 1.25;
   color: var(--text-primary);
   overflow-wrap: anywhere;
+  transition: color 0.14s ease;
 }
 
 .rank-note {
