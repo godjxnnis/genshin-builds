@@ -120,8 +120,8 @@ const teams = (character.teams ?? []).filter(
         class="hero-avatar"
         src={heroIconUrl}
         alt={displayName}
-        width="72"
-        height="72"
+        width="76"
+        height="76"
         onerror="this.style.display='none'"
       />
       <div>
@@ -162,136 +162,184 @@ const teams = (character.teams ?? []).filter(
     </div>
   </section>
 
-  <div class="detail-grid">
+  <div class="build-sections">
     {sortedWeapons.length > 0 && (
-      <section class="panel">
-        <h2>Waffen</h2>
-        <ol class="rank-list">
-          {sortedWeapons.map((w, idx) => (
-            <li class="rank-item">
-              <span class="rank-num">{w.rank ?? idx + 1}</span>
-              <img
-                class="item-icon"
-                src={getWeaponIconUrl(w.name)}
-                alt={w.name}
-                width="40"
-                height="40"
-                loading="lazy"
-                onerror="this.style.display='none'"
-              />
-              <div>
-                <strong>{w.name}</strong>
-                {w.note && <span class="rank-note">{w.note}</span>}
-              </div>
-            </li>
-          ))}
-        </ol>
+      <section class="guide-block">
+        <div class="guide-block-header">
+          <span class="guide-eyebrow">Weapons</span>
+          <h2>{displayName} Weapon Ranking</h2>
+        </div>
+        <div class="guide-table-wrap">
+          <table class="guide-table">
+            <thead>
+              <tr>
+                <th class="col-rank">#</th>
+                <th class="col-item">Weapon</th>
+                <th class="col-notes">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              {sortedWeapons.map((w, idx) => (
+                <tr>
+                  <td class="col-rank">{w.rank ?? idx + 1}</td>
+                  <td class="col-item">
+                    <div class="guide-item-cell">
+                      <img
+                        class="guide-item-icon"
+                        src={getWeaponIconUrl(w.name)}
+                        alt={w.name}
+                        width="42"
+                        height="42"
+                        loading="lazy"
+                        onerror="this.style.display='none'"
+                      />
+                      <span class="guide-item-name">{w.name}</span>
+                    </div>
+                  </td>
+                  <td class="col-notes">{w.note ?? '—'}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </section>
     )}
 
-    {character.artifacts && (
-      <section class="panel">
-        <h2>Artefakte</h2>
-
-        {sortedArtifactSets.length > 0 && (
-          <>
-            <h3>Empfohlene Sets</h3>
-            <ol class="rank-list">
+    {sortedArtifactSets.length > 0 && (
+      <section class="guide-block">
+        <div class="guide-block-header">
+          <span class="guide-eyebrow">Artifact Sets</span>
+          <h2>{displayName} Artifact Ranking</h2>
+        </div>
+        <div class="guide-table-wrap">
+          <table class="guide-table">
+            <thead>
+              <tr>
+                <th class="col-rank">#</th>
+                <th class="col-item">Artifact</th>
+                <th class="col-notes">Notes</th>
+              </tr>
+            </thead>
+            <tbody>
               {sortedArtifactSets.map((set, idx) => (
-                <li class="rank-item">
-                  <span class="rank-num">{set.rank ?? idx + 1}</span>
-                  <img
-                    class="item-icon"
-                    src={getArtifactIconUrl(set.pieces)}
-                    alt={set.pieces}
-                    width="40"
-                    height="40"
-                    loading="lazy"
-                    onerror="this.style.display='none'"
-                  />
-                  <div>
-                    <strong>{set.pieces}</strong>
-                    {set.note && <span class="rank-note">{set.note}</span>}
-                  </div>
-                </li>
+                <tr>
+                  <td class="col-rank">{set.rank ?? idx + 1}</td>
+                  <td class="col-item">
+                    <div class="guide-item-cell">
+                      <img
+                        class="guide-item-icon"
+                        src={getArtifactIconUrl(set.pieces)}
+                        alt={set.pieces}
+                        width="42"
+                        height="42"
+                        loading="lazy"
+                        onerror="this.style.display='none'"
+                      />
+                      <span class="guide-item-name">{set.pieces}</span>
+                    </div>
+                  </td>
+                  <td class="col-notes">{set.note ?? '—'}</td>
+                </tr>
               ))}
-            </ol>
-          </>
-        )}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    )}
 
-        {mainStats && (mainStats.sands?.length || mainStats.goblet?.length || mainStats.circlet?.length) && (
-          <>
-            <h3>Main-Stats</h3>
-            <table class="stats-table">
-              <tbody>
-                {mainStats.sands && mainStats.sands.length > 0 && (
-                  <tr>
-                    <th>Sanduhr</th>
-                    <td>{mainStats.sands.join(' / ')}</td>
-                  </tr>
-                )}
-                {mainStats.goblet && mainStats.goblet.length > 0 && (
-                  <tr>
-                    <th>Kelch</th>
-                    <td>{mainStats.goblet.join(' / ')}</td>
-                  </tr>
-                )}
-                {mainStats.circlet && mainStats.circlet.length > 0 && (
-                  <tr>
-                    <th>Krone</th>
-                    <td>{mainStats.circlet.join(' / ')}</td>
-                  </tr>
-                )}
-              </tbody>
-            </table>
-          </>
-        )}
+    {mainStats && (mainStats.sands?.length || mainStats.goblet?.length || mainStats.circlet?.length) && (
+      <section class="guide-block">
+        <div class="guide-block-header">
+          <span class="guide-eyebrow">Main Stats</span>
+          <h2>Artifact main stats</h2>
+        </div>
+        <div class="mainstats-list">
+          {mainStats.sands && mainStats.sands.length > 0 && (
+            <div class="mainstat-row">
+              <div class="mainstat-slot">
+                <span class="mainstat-slot-label">Sands</span>
+              </div>
+              <div class="mainstat-value">{mainStats.sands.join(' / ')}</div>
+            </div>
+          )}
+          {mainStats.goblet && mainStats.goblet.length > 0 && (
+            <div class="mainstat-row">
+              <div class="mainstat-slot">
+                <span class="mainstat-slot-label">Goblet</span>
+              </div>
+              <div class="mainstat-value">{mainStats.goblet.join(' / ')}</div>
+            </div>
+          )}
+          {mainStats.circlet && mainStats.circlet.length > 0 && (
+            <div class="mainstat-row">
+              <div class="mainstat-slot">
+                <span class="mainstat-slot-label">Circlet</span>
+              </div>
+              <div class="mainstat-value">{mainStats.circlet.join(' / ')}</div>
+            </div>
+          )}
+        </div>
+      </section>
+    )}
 
-        {substats.length > 0 && (
-          <>
-            <h3>Sub-Stats (Priorität)</h3>
-            <p>{substats.join(' › ')}</p>
-          </>
-        )}
+    {substats.length > 0 && (
+      <section class="guide-block">
+        <div class="guide-block-header">
+          <span class="guide-eyebrow">Substats</span>
+          <h2>Sub-Stats Priority</h2>
+        </div>
+        <div class="guide-panel-body">
+          <p class="substats-line">{substats.join(' › ')}</p>
+        </div>
       </section>
     )}
 
     {endgameStats.length > 0 && (
-      <section class="panel">
-        <h2>Endgame-Richtwerte</h2>
-        <table class="stats-table">
-          <thead>
-            <tr>
-              <th>Wert</th>
-              <th>Zielbereich</th>
-            </tr>
-          </thead>
-          <tbody>
-            {endgameStats.map((item) => (
+      <section class="guide-block">
+        <div class="guide-block-header">
+          <span class="guide-eyebrow">Targets</span>
+          <h2>Endgame Richtwerte</h2>
+        </div>
+        <div class="guide-table-wrap">
+          <table class="guide-table">
+            <thead>
               <tr>
-                <td><strong>{item.stat}</strong></td>
-                <td>{item.target}</td>
+                <th>Stat</th>
+                <th>Target</th>
               </tr>
-            ))}
-          </tbody>
-        </table>
+            </thead>
+            <tbody>
+              {endgameStats.map((item) => (
+                <tr>
+                  <td><strong>{item.stat}</strong></td>
+                  <td class="col-notes">{item.target}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
       </section>
     )}
 
     {teams.length > 0 && (
-      <section class="panel">
-        <h2>Empfohlene Teams</h2>
-        {teams.map((team, idx) => (
-          <article class="team-box">
-            <strong>{team.name || `Team ${idx + 1}`}</strong>
-            <div class="team-members">
-              {(team.members ?? []).map((member) => (
-                <span class="badge">{member}</span>
-              ))}
-            </div>
-            {team.note && <p class="rank-note">{team.note}</p>}
-          </article>
-        ))}
+      <section class="guide-block">
+        <div class="guide-block-header">
+          <span class="guide-eyebrow">Teams</span>
+          <h2>Recommended Teams</h2>
+        </div>
+        <div class="guide-panel-body guide-teams-stack">
+          {teams.map((team, idx) => (
+            <article class="team-box">
+              <strong>{team.name || `Team ${idx + 1}`}</strong>
+              <div class="team-members">
+                {(team.members ?? []).map((member) => (
+                  <span class="badge">{member}</span>
+                ))}
+              </div>
+              {team.note && <p class="rank-note">{team.note}</p>}
+            </article>
+          ))}
+        </div>
       </section>
     )}
   </div>
