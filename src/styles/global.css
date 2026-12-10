@@ -1,3 +1,340 @@
+:root {
+  --bg-page: #0c0f14;
+  --bg-surface: #131822;
+  --bg-surface-elevated: #19202e;
+  --bg-input: #0e121a;
+  --border-subtle: #262f40;
+  --border-strong: #374359;
+  --text-primary: #f3f4f6;
+  --text-secondary: #9aa5b8;
+  --accent: #60a5fa;
+  --accent-hover: #93c5fd;
+  --gold: #fbbf24;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+/* Header */
+.site-header {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 1.5rem;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 56px;
+}
+
+.brand {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.brand span {
+  color: var(--gold);
+}
+
+main.container {
+  padding-bottom: 3rem;
+}
+
+h1 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  margin: 0 0 0.9rem;
+  font-size: 1.2rem;
+  font-weight: 650;
+}
+
+h3 {
+  margin: 1.1rem 0 0.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+/* Filterleiste & Suche */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 0.9rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 180px;
+  flex: 1 1 180px;
+}
+
+.filter-group label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.filter-group input[type="search"],
+.filter-group select {
+  width: 100%;
+  background: var(--bg-input);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.92rem;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.filter-group input[type="search"]::placeholder {
+  color: #6b768b;
+}
+
+.filter-group input[type="search"]:focus,
+.filter-group select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.15);
+}
+
+#reset-filters,
+button {
+  background: var(--bg-surface-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: 8px;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+#reset-filters:hover,
+button:hover {
+  background: #222b3d;
+  border-color: #4b5c7a;
+}
+
+.result-count {
+  margin: 0 0 1rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+/* Startseite: Charakter-Grid & Karten */
+.character-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.character-grid > li[hidden] {
+  display: none;
+}
+
+.character-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  height: 100%;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 1rem;
+  transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.character-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--border-strong);
+  background: var(--bg-surface-elevated);
+}
+
+.character-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.character-title-wrap,
+.hero-title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.character-card-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 650;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.character-card-role {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+/* Avatare & Icons */
+.char-avatar,
+.char-avatar-fallback {
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface-elevated);
+}
+
+.char-avatar-fallback {
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.hero-avatar {
+  width: 76px;
+  height: 76px;
+  border-radius: 999px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 2px solid var(--border-strong);
+  background: var(--bg-surface-elevated);
+}
+
+.mini-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* Badges */
+.character-card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+}
+
+.badge-with-icon {
+  padding-left: 0.4rem;
+}
+
+.badge-rarity-5 {
+  border-color: rgba(251, 191, 36, 0.45);
+  background: rgba(251, 191, 36, 0.14);
+  color: #fde68a;
+}
+
+.badge-rarity-4 {
+  border-color: rgba(192, 132, 252, 0.45);
+  background: rgba(192, 132, 252, 0.14);
+  color: #e9d5ff;
+}
+
+.badge-el-pyro { border-color: rgba(248, 113, 113, 0.45); background: rgba(248, 113, 113, 0.14); color: #fecaca; }
+.badge-el-hydro { border-color: rgba(56, 189, 248, 0.45); background: rgba(56, 189, 248, 0.14); color: #bae6fd; }
+.badge-el-anemo { border-color: rgba(52, 211, 153, 0.45); background: rgba(52, 211, 153, 0.14); color: #a7f3d0; }
+.badge-el-electro { border-color: rgba(167, 139, 250, 0.45); background: rgba(167, 139, 250, 0.14); color: #ddd6fe; }
+.badge-el-dendro { border-color: rgba(163, 230, 53, 0.45); background: rgba(163, 230, 53, 0.14); color: #d9f99d; }
+.badge-el-cryo { border-color: rgba(125, 211, 252, 0.45); background: rgba(125, 211, 252, 0.14); color: #e0f2fe; }
+.badge-el-geo { border-color: rgba(250, 204, 21, 0.45); background: rgba(250, 204, 21, 0.14); color: #fef08a; }
+
+/* Detailseite: Kopfbereich & Sektionen */
+.back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: var(--accent);
+}
+
+.back-link:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+.hero-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 1.15rem;
+  margin-bottom: 1.5rem;
+}
+
+.hero-card h1 {
+  margin-bottom: 0.5rem;
+}
+
 .build-sections {
   display: flex;
   flex-direction: column;
@@ -31,6 +368,7 @@
   color: var(--text-primary);
 }
 
+/* Ranking-Tabellen (Waffen & Artefakte) */
 .guide-table-wrap {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -111,7 +449,7 @@
   color: var(--text-primary);
 }
 
-/* Main Stats im Stil des Screenshots */
+/* Main Stats */
 .mainstats-list {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -156,6 +494,7 @@
   color: var(--text-primary);
 }
 
+/* Substats & Teams */
 .guide-panel-body {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -173,6 +512,26 @@
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
+}
+
+.team-box {
+  padding: 0.85rem;
+  border-radius: 10px;
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+}
+
+.team-members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.5rem;
+}
+
+.rank-note {
+  margin: 0.45rem 0 0;
+  font-size: 0.84rem;
+  color: var(--text-secondary);
 }
 
 @media (max-width: 640px) {

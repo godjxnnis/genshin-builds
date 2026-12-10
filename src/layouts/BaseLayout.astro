@@ -2,10 +2,10 @@
 import '../styles/global.css';
 
 interface Props {
-  title: string;
+  title?: string;
 }
 
-const { title } = Astro.props;
+const { title = 'Genshin Builds' } = Astro.props;
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
@@ -14,14 +14,14 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
 <!doctype html>
 <html lang="de">
   <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
   </head>
   <body>
     <header class="site-header">
-      <div class="container">
-        <a class="site-title" href={baseUrl}>
+      <div class="container header-inner">
+        <a class="brand" href={baseUrl}>
           Genshin <span>Builds</span>
         </a>
       </div>
