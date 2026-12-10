@@ -1,1 +1,41 @@
-<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="icon" href="/favicon.ico"><meta name="viewport" content="width=device-width"><meta name="generator" content="Astro v7.4.14"><title>Genshin Builds</title></head><body><h1>Genshin Builds</h1><ul><li><a href="/characters/_index/">_index</a></li></ul></body></html>
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Genshin Builds</title></head><body><h1>Genshin Builds</h1><div class="filters"><label>Element:<select id="element-filter"><option value="all">Alle Elemente</option></select></label><label>Waffentyp:<select id="weapon-filter"><option value="all">Alle Waffentypen</option></select></label><button id="reset-filters" type="button">Zurücksetzen</button></div><p id="result-count">1 Charaktere</p><ul id="character-list"><li data-element data-weapon><a href="/characters/_index/"><strong>_index</strong></a><span></span></li></ul><p id="empty-state" hidden>Keine passenden Charaktere gefunden.</p><script>
+      const elementSelect = document.getElementById('element-filter');
+      const weaponSelect = document.getElementById('weapon-filter');
+      const resetButton = document.getElementById('reset-filters');
+      const items = Array.from(document.querySelectorAll('#character-list li'));
+      const countEl = document.getElementById('result-count');
+      const emptyEl = document.getElementById('empty-state');
+
+      function applyFilters() {
+        const selectedElement = elementSelect ? elementSelect.value : 'all';
+        const selectedWeapon = weaponSelect ? weaponSelect.value : 'all';
+        let visibleCount = 0;
+
+        for (const item of items) {
+          const itemElement = item.dataset.element || '';
+          const itemWeapon = item.dataset.weapon || '';
+
+          const matchesElement = selectedElement === 'all' || itemElement === selectedElement;
+          const matchesWeapon = selectedWeapon === 'all' || itemWeapon === selectedWeapon;
+          const show = matchesElement && matchesWeapon;
+
+          item.hidden = !show;
+          if (show) visibleCount += 1;
+        }
+
+        if (countEl) {
+          countEl.textContent = `${visibleCount} ${visibleCount === 1 ? 'Charakter' : 'Charaktere'}`;
+        }
+        if (emptyEl) {
+          emptyEl.hidden = visibleCount > 0;
+        }
+      }
+
+      elementSelect?.addEventListener('change', applyFilters);
+      weaponSelect?.addEventListener('change', applyFilters);
+      resetButton?.addEventListener('click', () => {
+        if (elementSelect) elementSelect.value = 'all';
+        if (weaponSelect) weaponSelect.value = 'all';
+        applyFilters();
+      });
+    </script></body></html>

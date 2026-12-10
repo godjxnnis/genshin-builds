@@ -1,9 +1,54 @@
 ---
+interface WeaponItem {
+  rank: number;
+  name: string;
+  note?: string;
+}
+
+interface ArtifactSetItem {
+  rank: number;
+  pieces: string;
+  note?: string;
+}
+
+interface EndgameStatItem {
+  stat: string;
+  target: string;
+}
+
+interface TeamItem {
+  name: string;
+  members: string[];
+  note?: string;
+}
+
+interface CharacterData {
+  id?: string;
+  name: string;
+  rarity?: number;
+  element?: string;
+  weaponType?: string;
+  role?: string;
+  weapons?: WeaponItem[];
+  artifacts?: {
+    sets?: ArtifactSetItem[];
+    mainStats?: {
+      sands?: string[];
+      goblet?: string[];
+      circlet?: string[];
+    };
+    substats?: string[];
+  };
+  endgameStats?: EndgameStatItem[];
+  teams?: TeamItem[];
+}
+
 export function getStaticPaths() {
   const characterModules = import.meta.glob('../../data/characters/*.json', { eager: true });
   return Object.entries(characterModules).map(([path, mod]) => {
-    const slug = path.split('/').pop()?.replace('.json', '') ?? 'character';
-    const data = (mod as { default?: Record<string, unknown> }).default ?? mod;
+    const fileSlug = path.split('/').pop()?.replace('.json', '') ?? 'character';
+    const data = ((mod as { default?: CharacterData }).default ?? mod) as CharacterData;
+    const slug = data.id || fileSlug;
     return {
       params: { slug },
       props: { character: data },
@@ -11,18 +56,126 @@ export function getStaticPaths() {
   });
 }
 
-const { character } = Astro.props as { character: Record<string, unknown> };
+const { character } = Astro.props as { character: CharacterData };
+const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
 ---
 
 <html lang="de">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
-    <title>{String(character.name ?? 'Charakter')}</title>
+    <title>{character.name} – Genshin Builds</title>
   </head>
   <body>
-    <p><a href="/">Zurück zur Übersicht</a></p>
-    <h1>{String(character.name ?? 'Charakter')}</h1>
-    <pre>{JSON.stringify(character, null, 2)}</pre>
+    <p><a href={baseUrl}>Zurück zur Übersicht</a></p>
+
+    <h1>{character.name}</h1>
+    <p>
+      {character.rarity ? `${character.rarity}★` : ''}
+      {character.element ? ` · ${character.element}` : ''}
+      {character.weaponType ? ` · ${character.weaponType}` : ''}
+      {character.role ? ` · ${character.role}` : ''}
+    </p>
+
+    {character.weapons && character.weapons.length > 0 && (
+      <section>
+        <h2>Waffen</h2>
+        <ol>
+          {character.weapons
+            .slice()
+            .sort((a, b) => a.rank - b.rank)
+            .map((w) => (
+              <li>
+                <strong>{w.name}</strong>
+                {w.note ? ` – ${w.note}` : ''}
+              </li>
+            ))}
+        </ol>
+      </section>
+    )}
+
+    {character.artifacts && (
+      <section>
+        <h2>Artefakte</h2>
+
+        {character.artifacts.sets && character.artifacts.sets.length > 0 && (
+          <>
+            <h3>Sets</h3>
+            <ol>
+              {character.artifacts.sets
+                .slice()
+                .sort((a, b) => a.rank - b.rank)
+                .map((set) => (
+                  <li>
+                    <strong>{set.pieces}</strong>
+                    {set.note ? ` – ${set.note}` : ''}
+                  </li>
+                ))}
+            </ol>
+          </>
+        )}
+
+        {character.artifacts.mainStats && (
+          <>
+            <h3>Main-Stats</h3>
+            <ul>
+              {character.artifacts.mainStats.sands && (
+                <li><strong>Sanduhr:</strong> {character.artifacts.mainStats.sands.join(' / ')}</li>
+              )}
+              {character.artifacts.mainStats.goblet && (
+                <li><strong>Kelch:</strong> {character.artifacts.mainStats.goblet.join(' / ')}</li>
+              )}
+              {character.artifacts.mainStats.circlet && (
+                <li><strong>Krone:</strong> {character.artifacts.mainStats.circlet.join(' / ')}</li>
+              )}
+            </ul>
+          </>
+        )}
+
+        {character.artifacts.substats && character.artifacts.substats.length > 0 && (
+          <>
+            <h3>Sub-Stats (Priorität)</h3>
+            <p>{character.artifacts.substats.join(' > ')}</p>
+          </>
+        )}
+      </section>
+    )}
+
+    {character.endgameStats && character.endgameStats.length > 0 && (
+      <section>
+        <h2>Endgame-Richtwerte</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Wert</th>
+              <th>Ziel</th>
+            </tr>
+          </thead>
+          <tbody>
+            {character.endgameStats.map((item) => (
+              <tr>
+                <td>{item.stat}</td>
+                <td>{item.target}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </section>
+    )}
+
+    {character.teams && character.teams.length > 0 && (
+      <section>
+        <h2>Teams</h2>
+        {character.teams.map((team) => (
+          <article>
+            <h3>{team.name}</h3>
+            <p><strong>Mitglieder:</strong> {team.members.join(', ')}</p>
+            {team.note && <p>{team.note}</p>}
+          </article>
+        ))}
+      </section>
+    )}
   </body>
 </html>
