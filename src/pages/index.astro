@@ -1,4 +1,6 @@
 ---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
 interface CharacterItem {
   slug: string;
   name: string;
@@ -8,9 +10,13 @@ interface CharacterItem {
   role?: string;
 }
 
-const characterModules = import.meta.glob('../data/characters/*.json', { eager: true });
+const characterModules = import.meta.glob('../data/characters/**/*.json', { eager: true });
 
 const characters: CharacterItem[] = Object.entries(characterModules)
+  .filter(([path]) => {
+    const fileName = path.split('/').pop() ?? '';
+    return !fileName.startsWith('_');
+  })
   .map(([path, mod]) => {
     const fileSlug = path.split('/').pop()?.replace('.json', '') ?? 'character';
     const data = ((mod as { default?: Record<string, unknown> }).default ?? mod) as Record<string, unknown>;
@@ -38,102 +44,105 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   : `${import.meta.env.BASE_URL}/`;
 ---
 
-<html lang="de">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
-    <title>Genshin Builds</title>
-  </head>
-  <body>
-    <h1>Genshin Builds</h1>
+<BaseLayout title="Genshin Builds">
+  <h1>Charakter-Builds</h1>
 
-    <div class="filters">
-      <label>
-        Element:
-        <select id="element-filter">
-          <option value="all">Alle Elemente</option>
-          {elements.map((el) => (
-            <option value={el}>{el}</option>
-          ))}
-        </select>
-      </label>
-
-      <label>
-        Waffentyp:
-        <select id="weapon-filter">
-          <option value="all">Alle Waffentypen</option>
-          {weaponTypes.map((wt) => (
-            <option value={wt}>{wt}</option>
-          ))}
-        </select>
-      </label>
-
-      <button id="reset-filters" type="button">Zurücksetzen</button>
+  <div class="filters">
+    <div class="filter-group">
+      <label for="element-filter">Element</label>
+      <select id="element-filter">
+        <option value="all">Alle Elemente</option>
+        {elements.map((el) => (
+          <option value={el}>{el}</option>
+        ))}
+      </select>
     </div>
 
-    <p id="result-count">{characters.length} Charaktere</p>
+    <div class="filter-group">
+      <label for="weapon-filter">Waffentyp</label>
+      <select id="weapon-filter">
+        <option value="all">Alle Waffentypen</option>
+        {weaponTypes.map((wt) => (
+          <option value={wt}>{wt}</option>
+        ))}
+      </select>
+    </div>
 
-    <ul id="character-list">
-      {characters.map((char) => (
-        <li
-          data-element={char.element ?? ''}
-          data-weapon={char.weaponType ?? ''}
-        >
-          <a href={`${baseUrl}characters/${char.slug}/`}>
-            <strong>{char.name}</strong>
-          </a>
-          <span>
-            {char.rarity ? ` (${char.rarity}★)` : ''}
-            {char.element ? ` · ${char.element}` : ''}
-            {char.weaponType ? ` · ${char.weaponType}` : ''}
-            {char.role ? ` – ${char.role}` : ''}
-          </span>
-        </li>
-      ))}
-    </ul>
+    <button id="reset-filters" type="button">Filter zurücksetzen</button>
+  </div>
 
-    <p id="empty-state" hidden>Keine passenden Charaktere gefunden.</p>
+  <p id="result-count" class="result-count">{characters.length} Charaktere</p>
 
-    <script is:inline>
-      const elementSelect = document.getElementById('element-filter');
-      const weaponSelect = document.getElementById('weapon-filter');
-      const resetButton = document.getElementById('reset-filters');
-      const items = Array.from(document.querySelectorAll('#character-list li'));
-      const countEl = document.getElementById('result-count');
-      const emptyEl = document.getElementById('empty-state');
+  <ul id="character-list" class="character-grid">
+    {characters.map((char) => (
+      <li
+        data-element={char.element ?? ''}
+        data-weapon={char.weaponType ?? ''}
+      >
+        <a class="character-card" href={`${baseUrl}characters/${char.slug}/`}>
+          <div class="character-card-header">
+            <h2 class="character-card-title">{char.name}</h2>
+            {char.rarity && (
+              <span class={`badge badge-rarity-${char.rarity}`}>{char.rarity}★</span>
+            )}
+          </div>
 
-      function applyFilters() {
-        const selectedElement = elementSelect ? elementSelect.value : 'all';
-        const selectedWeapon = weaponSelect ? weaponSelect.value : 'all';
-        let visibleCount = 0;
+          <div class="character-card-badges">
+            {char.element && (
+              <span class={`badge badge-el-${char.element.toLowerCase()}`}>
+                {char.element}
+              </span>
+            )}
+            {char.weaponType && <span class="badge">{char.weaponType}</span>}
+          </div>
 
-        for (const item of items) {
-          const itemElement = item.dataset.element || '';
-          const itemWeapon = item.dataset.weapon || '';
+          {char.role && <p class="character-card-role">{char.role}</p>}
+        </a>
+      </li>
+    ))}
+  </ul>
 
-          const matchesElement = selectedElement === 'all' || itemElement === selectedElement;
-          const matchesWeapon = selectedWeapon === 'all' || itemWeapon === selectedWeapon;
-          const show = matchesElement && matchesWeapon;
+  <p id="empty-state" hidden>Keine passenden Charaktere gefunden.</p>
 
-          item.hidden = !show;
-          if (show) visibleCount += 1;
-        }
+  <script is:inline>
+    const elementSelect = document.getElementById('element-filter');
+    const weaponSelect = document.getElementById('weapon-filter');
+    const resetButton = document.getElementById('reset-filters');
+    const items = Array.from(document.querySelectorAll('#character-list li'));
+    const countEl = document.getElementById('result-count');
+    const emptyEl = document.getElementById('empty-state');
 
-        if (countEl) {
-          countEl.textContent = `${visibleCount} ${visibleCount === 1 ? 'Charakter' : 'Charaktere'}`;
-        }
-        if (emptyEl) {
-          emptyEl.hidden = visibleCount > 0;
-        }
+    function applyFilters() {
+      const selectedElement = elementSelect ? elementSelect.value : 'all';
+      const selectedWeapon = weaponSelect ? weaponSelect.value : 'all';
+      let visibleCount = 0;
+
+      for (const item of items) {
+        const itemElement = item.dataset.element || '';
+        const itemWeapon = item.dataset.weapon || '';
+
+        const matchesElement = selectedElement === 'all' || itemElement === selectedElement;
+        const matchesWeapon = selectedWeapon === 'all' || itemWeapon === selectedWeapon;
+        const show = matchesElement && matchesWeapon;
+
+        item.hidden = !show;
+        if (show) visibleCount += 1;
       }
 
-      elementSelect?.addEventListener('change', applyFilters);
-      weaponSelect?.addEventListener('change', applyFilters);
-      resetButton?.addEventListener('click', () => {
-        if (elementSelect) elementSelect.value = 'all';
-        if (weaponSelect) weaponSelect.value = 'all';
-        applyFilters();
-      });
-    </script>
-  </body>
-</html>
+      if (countEl) {
+        countEl.textContent = `${visibleCount} ${visibleCount === 1 ? 'Charakter' : 'Charaktere'}`;
+      }
+      if (emptyEl) {
+        emptyEl.hidden = visibleCount > 0;
+      }
+    }
+
+    elementSelect?.addEventListener('change', applyFilters);
+    weaponSelect?.addEventListener('change', applyFilters);
+    resetButton?.addEventListener('click', () => {
+      if (elementSelect) elementSelect.value = 'all';
+      if (weaponSelect) weaponSelect.value = 'all';
+      applyFilters();
+    });
+  </script>
+</BaseLayout>

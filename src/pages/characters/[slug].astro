@@ -1,30 +1,32 @@
 ---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
 interface WeaponItem {
-  rank: number;
-  name: string;
+  rank?: number;
+  name?: string;
   note?: string;
 }
 
 interface ArtifactSetItem {
-  rank: number;
-  pieces: string;
+  rank?: number;
+  pieces?: string;
   note?: string;
 }
 
 interface EndgameStatItem {
-  stat: string;
-  target: string;
+  stat?: string;
+  target?: string;
 }
 
 interface TeamItem {
-  name: string;
-  members: string[];
+  name?: string;
+  members?: string[];
   note?: string;
 }
 
 interface CharacterData {
   id?: string;
-  name: string;
+  name?: string;
   rarity?: number;
   element?: string;
   weaponType?: string;
@@ -44,119 +46,170 @@ interface CharacterData {
 }
 
 export function getStaticPaths() {
-  const characterModules = import.meta.glob('../../data/characters/*.json', { eager: true });
-  return Object.entries(characterModules).map(([path, mod]) => {
-    const fileSlug = path.split('/').pop()?.replace('.json', '') ?? 'character';
-    const data = ((mod as { default?: CharacterData }).default ?? mod) as CharacterData;
-    const slug = data.id || fileSlug;
-    return {
-      params: { slug },
-      props: { character: data },
-    };
-  });
+  const characterModules = import.meta.glob('../../data/characters/**/*.json', { eager: true });
+
+  return Object.entries(characterModules)
+    .filter(([path]) => {
+      const fileName = path.split('/').pop() ?? '';
+      return !fileName.startsWith('_');
+    })
+    .map(([path, mod]) => {
+      const fileSlug = path.split('/').pop()?.replace('.json', '') ?? 'character';
+      const data = ((mod as { default?: CharacterData }).default ?? mod) as CharacterData;
+      const slug = typeof data.id === 'string' && data.id.trim() ? data.id.trim() : fileSlug;
+      const character: CharacterData = {
+        ...data,
+        name: typeof data.name === 'string' && data.name.trim() ? data.name.trim() : fileSlug,
+      };
+
+      return {
+        params: { slug },
+        props: { character },
+      };
+    });
 }
 
 const { character } = Astro.props as { character: CharacterData };
+const displayName = character.name ?? 'Charakter';
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
+
+const sortedWeapons = (character.weapons ?? [])
+  .filter((w): w is WeaponItem & { name: string } => typeof w?.name === 'string' && w.name.length > 0)
+  .slice()
+  .sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999));
+
+const sortedArtifactSets = (character.artifacts?.sets ?? [])
+  .filter((s): s is ArtifactSetItem & { pieces: string } => typeof s?.pieces === 'string' && s.pieces.length > 0)
+  .slice()
+  .sort((a, b) => (a.rank ?? 999) - (b.rank ?? 999));
+
+const mainStats = character.artifacts?.mainStats;
+const substats = (character.artifacts?.substats ?? []).filter(
+  (s): s is string => typeof s === 'string' && s.length > 0
+);
+const endgameStats = (character.endgameStats ?? []).filter(
+  (item): item is EndgameStatItem & { stat: string; target: string } =>
+    typeof item?.stat === 'string' &&
+    item.stat.length > 0 &&
+    typeof item?.target === 'string' &&
+    item.target.length > 0
+);
+const teams = (character.teams ?? []).filter(
+  (team): team is TeamItem => Array.isArray(team?.members) && team.members.length > 0
+);
 ---
 
-<html lang="de">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
-    <title>{character.name} – Genshin Builds</title>
-  </head>
-  <body>
-    <p><a href={baseUrl}>Zurück zur Übersicht</a></p>
+<BaseLayout title={`${displayName} – Genshin Builds`}>
+  <a class="back-link" href={baseUrl}>← Zurück zur Übersicht</a>
 
-    <h1>{character.name}</h1>
-    <p>
-      {character.rarity ? `${character.rarity}★` : ''}
-      {character.element ? ` · ${character.element}` : ''}
-      {character.weaponType ? ` · ${character.weaponType}` : ''}
-      {character.role ? ` · ${character.role}` : ''}
-    </p>
+  <section class="hero-card">
+    <h1>{displayName}</h1>
+    <div class="character-card-badges">
+      {character.rarity && (
+        <span class={`badge badge-rarity-${character.rarity}`}>{character.rarity}★</span>
+      )}
+      {character.element && (
+        <span class={`badge badge-el-${character.element.toLowerCase()}`}>
+          {character.element}
+        </span>
+      )}
+      {character.weaponType && <span class="badge">{character.weaponType}</span>}
+      {character.role && <span class="badge">{character.role}</span>}
+    </div>
+  </section>
 
-    {character.weapons && character.weapons.length > 0 && (
-      <section>
+  <div class="detail-grid">
+    {sortedWeapons.length > 0 && (
+      <section class="panel">
         <h2>Waffen</h2>
-        <ol>
-          {character.weapons
-            .slice()
-            .sort((a, b) => a.rank - b.rank)
-            .map((w) => (
-              <li>
+        <ol class="rank-list">
+          {sortedWeapons.map((w, idx) => (
+            <li class="rank-item">
+              <span class="rank-num">{w.rank ?? idx + 1}</span>
+              <div>
                 <strong>{w.name}</strong>
-                {w.note ? ` – ${w.note}` : ''}
-              </li>
-            ))}
+                {w.note && <span class="rank-note">{w.note}</span>}
+              </div>
+            </li>
+          ))}
         </ol>
       </section>
     )}
 
     {character.artifacts && (
-      <section>
+      <section class="panel">
         <h2>Artefakte</h2>
 
-        {character.artifacts.sets && character.artifacts.sets.length > 0 && (
+        {sortedArtifactSets.length > 0 && (
           <>
-            <h3>Sets</h3>
-            <ol>
-              {character.artifacts.sets
-                .slice()
-                .sort((a, b) => a.rank - b.rank)
-                .map((set) => (
-                  <li>
+            <h3>Empfohlene Sets</h3>
+            <ol class="rank-list">
+              {sortedArtifactSets.map((set, idx) => (
+                <li class="rank-item">
+                  <span class="rank-num">{set.rank ?? idx + 1}</span>
+                  <div>
                     <strong>{set.pieces}</strong>
-                    {set.note ? ` – ${set.note}` : ''}
-                  </li>
-                ))}
+                    {set.note && <span class="rank-note">{set.note}</span>}
+                  </div>
+                </li>
+              ))}
             </ol>
           </>
         )}
 
-        {character.artifacts.mainStats && (
+        {mainStats && (mainStats.sands?.length || mainStats.goblet?.length || mainStats.circlet?.length) && (
           <>
             <h3>Main-Stats</h3>
-            <ul>
-              {character.artifacts.mainStats.sands && (
-                <li><strong>Sanduhr:</strong> {character.artifacts.mainStats.sands.join(' / ')}</li>
-              )}
-              {character.artifacts.mainStats.goblet && (
-                <li><strong>Kelch:</strong> {character.artifacts.mainStats.goblet.join(' / ')}</li>
-              )}
-              {character.artifacts.mainStats.circlet && (
-                <li><strong>Krone:</strong> {character.artifacts.mainStats.circlet.join(' / ')}</li>
-              )}
-            </ul>
+            <table class="stats-table">
+              <tbody>
+                {mainStats.sands && mainStats.sands.length > 0 && (
+                  <tr>
+                    <th>Sanduhr</th>
+                    <td>{mainStats.sands.join(' / ')}</td>
+                  </tr>
+                )}
+                {mainStats.goblet && mainStats.goblet.length > 0 && (
+                  <tr>
+                    <th>Kelch</th>
+                    <td>{mainStats.goblet.join(' / ')}</td>
+                  </tr>
+                )}
+                {mainStats.circlet && mainStats.circlet.length > 0 && (
+                  <tr>
+                    <th>Krone</th>
+                    <td>{mainStats.circlet.join(' / ')}</td>
+                  </tr>
+                )}
+              </tbody>
+            </table>
           </>
         )}
 
-        {character.artifacts.substats && character.artifacts.substats.length > 0 && (
+        {substats.length > 0 && (
           <>
             <h3>Sub-Stats (Priorität)</h3>
-            <p>{character.artifacts.substats.join(' > ')}</p>
+            <p>{substats.join(' › ')}</p>
           </>
         )}
       </section>
     )}
 
-    {character.endgameStats && character.endgameStats.length > 0 && (
-      <section>
+    {endgameStats.length > 0 && (
+      <section class="panel">
         <h2>Endgame-Richtwerte</h2>
-        <table>
+        <table class="stats-table">
           <thead>
             <tr>
               <th>Wert</th>
-              <th>Ziel</th>
+              <th>Zielbereich</th>
             </tr>
           </thead>
           <tbody>
-            {character.endgameStats.map((item) => (
+            {endgameStats.map((item) => (
               <tr>
-                <td>{item.stat}</td>
+                <td><strong>{item.stat}</strong></td>
                 <td>{item.target}</td>
               </tr>
             ))}
@@ -165,17 +218,21 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
       </section>
     )}
 
-    {character.teams && character.teams.length > 0 && (
-      <section>
-        <h2>Teams</h2>
-        {character.teams.map((team) => (
-          <article>
-            <h3>{team.name}</h3>
-            <p><strong>Mitglieder:</strong> {team.members.join(', ')}</p>
-            {team.note && <p>{team.note}</p>}
+    {teams.length > 0 && (
+      <section class="panel">
+        <h2>Empfohlene Teams</h2>
+        {teams.map((team, idx) => (
+          <article class="team-box">
+            <strong>{team.name || `Team ${idx + 1}`}</strong>
+            <div class="team-members">
+              {(team.members ?? []).map((member) => (
+                <span class="badge">{member}</span>
+              ))}
+            </div>
+            {team.note && <p class="rank-note">{team.note}</p>}
           </article>
         ))}
       </section>
     )}
-  </body>
-</html>
+  </div>
+</BaseLayout>
