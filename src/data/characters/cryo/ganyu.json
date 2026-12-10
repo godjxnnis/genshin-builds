@@ -1,0 +1,102 @@
+{
+  "id": "ganyu",
+  "name": "Ganyu",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Bow",
+  "role": "On-Field Charged Attack DPS / Off-Field Sub-DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "The First Great Magic / Hunter's Path",
+      "note": "Best in Slot (TFGM für Freeze, Hunter's Path für Melt)"
+    },
+    {
+      "rank": 2,
+      "name": "Aqua Simulacra / Amos' Bow",
+      "note": "Sehr starke 5★ Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Scion of the Blazing Sun (R5)",
+      "note": "Beste 4★ Battle-Pass-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Hamayumi (R5) / Prototype Crescent (R5)",
+      "note": "Beste F2P-Schmiedebögen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Wanderer's Troupe",
+        "note": "Best in Slot für Melt"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Blizzard Strayer",
+        "note": "Best in Slot für Freeze"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Cryo DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT DMG / CRIT Rate",
+      "ATK%",
+      "Elemental Mastery (in Melt)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.000 – 2.400+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "35%–45% (Freeze) / 65%–75% (Melt, inkl. +20% Passiv)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "200% – 250%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "200 – 300 (in Melt)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Nahida Burn-Melt",
+      "members": [
+        "Ganyu",
+        "Nahida",
+        "Bennett",
+        "Dehya"
+      ],
+      "note": "Höchster Single-Target-Schaden ohne nahe an Gegner stehen zu müssen."
+    },
+    {
+      "name": "Morgana Freeze",
+      "members": [
+        "Ganyu",
+        "Mona",
+        "Venti",
+        "Diona"
+      ],
+      "note": "Unübertroffen gegen gruppierbare Gegnermassen."
+    }
+  ]
+}

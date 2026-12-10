@@ -1,0 +1,79 @@
+{
+  "id": "dori",
+  "name": "Dori",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Claymore",
+  "role": "Healer / Energy Battery / C6 Aggravate Driver",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Greatsword",
+      "note": "Best in Slot für Support und Energie"
+    },
+    {
+      "rank": 2,
+      "name": "Sacrificial Greatsword",
+      "note": "Für doppelte Skill-Partikel"
+    },
+    {
+      "rank": 3,
+      "name": "Mailed Flower (R5) / Rainslasher (R5)",
+      "note": "Für C6 Aggravate/Quickbloom Driver"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot als Support"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Thundering Fury",
+        "note": "Für C6 On-Field Quickbloom/Aggravate"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "HP%"
+      ],
+      "goblet": [
+        "HP%"
+      ],
+      "circlet": [
+        "Healing Bonus",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "HP%",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "28.000 – 35.000+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "200% – 240%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "C6 Dori Quickbloom",
+      "members": [
+        "Dori",
+        "Furina",
+        "Nahida",
+        "Fischl"
+      ],
+      "note": "Ab C6 heilt Dori das gesamte Team per Normal Attacks."
+    }
+  ]
+}

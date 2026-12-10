@@ -1,0 +1,89 @@
+{
+  "id": "candace",
+  "name": "Candace",
+  "rarity": 4,
+  "element": "Hydro",
+  "weaponType": "Polearm",
+  "role": "Normal Attack Buffer / Hydro Infusion Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Lance",
+      "note": "Best in Slot für Energie-Support"
+    },
+    {
+      "rank": 2,
+      "name": "Rightful Reward (R5)",
+      "note": "Beste F2P-Option (HP% + Energie)"
+    },
+    {
+      "rank": 3,
+      "name": "Black Tassel (R5)",
+      "note": "Für maximalen HP-Skalierungs-Buff"
+    },
+    {
+      "rank": 4,
+      "name": "Staff of Homa",
+      "note": "5★ HP/CRIT-Alternative"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot als Support"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Instructor",
+        "note": "Sehr stark in Arlecchino- oder Mualani-Vape-Teams"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Für C6 Off-Field Sub-DPS"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "HP%"
+      ],
+      "goblet": [
+        "HP%"
+      ],
+      "circlet": [
+        "HP%",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "HP%",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "30.000 – 38.000+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "200% – 240%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Arlecchino Vape (C6)",
+      "members": [
+        "Arlecchino",
+        "Candace",
+        "Bennett",
+        "Kazuha"
+      ],
+      "note": "Auf C6 ermöglicht Candace AoE-Hydro-Applikation für Arlecchino."
+    }
+  ]
+}

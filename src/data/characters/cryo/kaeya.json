@@ -1,0 +1,99 @@
+{
+  "id": "kaeya",
+  "name": "Kaeya",
+  "rarity": 4,
+  "element": "Cryo",
+  "weaponType": "Sword",
+  "role": "Off-Field Sub-DPS / Cryo Battery",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Mistsplitter Reforged / Primordial Jade Cutter",
+      "note": "Beste 5★ Optionen"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Sword",
+      "note": "Best in Slot als Cryo-Batterie"
+    },
+    {
+      "rank": 3,
+      "name": "Wolf-Fang (R5)",
+      "note": "Beste 4★ Battle-Pass-Option für Sub-DPS"
+    },
+    {
+      "rank": 4,
+      "name": "Lion's Roar (R5) / Amenoma Kageuchi",
+      "note": "Starke 4★ Alternativen (Lion's Roar in Melt)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Best in Slot für Reverse-Melt und allgemeinen Sub-DPS"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Blizzard Strayer",
+        "note": "Best in Slot in Freeze-Teams"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Für Support-Rolle"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Elemental Mastery",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Cryo DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "Energy Recharge",
+      "ATK%",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.700 – 2.000+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "65% – 75% (35% in Freeze)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "140% – 180%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "140% – 170%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Quickswap Reverse Melt",
+      "members": [
+        "Kaeya",
+        "Rosaria",
+        "Xiangling",
+        "Bennett"
+      ],
+      "note": "Kaeyas Burst hat kein ICD und schmilzt zuverlässig."
+    }
+  ]
+}

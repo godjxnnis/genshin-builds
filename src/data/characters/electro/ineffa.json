@@ -1,0 +1,103 @@
+{
+  "id": "ineffa",
+  "name": "Ineffa",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Polearm",
+  "role": "Off-Field Sub-DPS / Shielder / Lunar-Charged Enabler",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Fractured Halo",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Staff of the Scarlet Sands / Staff of Homa",
+      "note": "Sehr starke 5★ Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Ballad of the Fjords (R5) / Deathmatch (R5)",
+      "note": "Beste 4★ Battle-Pass-Optionen"
+    },
+    {
+      "rank": 4,
+      "name": "Prospector's Shovel (R5)",
+      "note": "Beste F2P-Schmiedewaffe"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Aubade of Morningstar and Moon",
+        "note": "Best in Slot für Off-Field Lunar-Charged-Schaden"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Silken Moon's Serenade",
+        "note": "Starke Team-EM-Support-Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "ATK%",
+        "Electro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Elemental Mastery",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.000 – 2.400+ (skaliert Schild und Lunar-Charged-Passiv)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 210%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "130% – 150%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Flins Lunar-Charged",
+      "members": [
+        "Flins",
+        "Ineffa",
+        "Columbina",
+        "Sucrose"
+      ],
+      "note": "Unverzichtbarer Partner für Flins und Lunar-Charged-Comps."
+    },
+    {
+      "name": "Neuvillette Lunar-Taser",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Ineffa",
+        "Kazuha"
+      ],
+      "note": "Bietet Schild, Off-Field-Schaden und Lunar-Charged-Reaktionen."
+    }
+  ]
+}

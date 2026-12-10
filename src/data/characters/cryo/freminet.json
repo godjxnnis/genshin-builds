@@ -1,0 +1,86 @@
+{
+  "id": "freminet",
+  "name": "Freminet",
+  "rarity": 4,
+  "element": "Cryo",
+  "weaponType": "Claymore",
+  "role": "On-Field Physical / Cryo Hybrid DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Beacon of the Reed Sea / Song of Broken Pines",
+      "note": "Beste 5★ Optionen"
+    },
+    {
+      "rank": 2,
+      "name": "Serpent Spine (R5)",
+      "note": "Beste 4★ Option (Battle Pass)"
+    },
+    {
+      "rank": 3,
+      "name": "Tidal Shadow (R5) / Snow-Tombed Starsilver",
+      "note": "Beste F2P-Schmiedewaffen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Pale Flame",
+        "note": "Best in Slot für Physical Pers-Timer-Builds"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Best in Slot mit Furina"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Physical DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.900 – 2.200+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "70% – 80%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "150% – 190%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "125% – 145%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Shatter-Superconduct Furina",
+      "members": [
+        "Freminet",
+        "Furina",
+        "Fischl",
+        "Mika"
+      ],
+      "note": "Aktiviert Shatter für Freminets +40% DMG-Passiv."
+    }
+  ]
+}

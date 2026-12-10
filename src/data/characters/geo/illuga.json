@@ -1,0 +1,80 @@
+{
+  "id": "illuga",
+  "name": "Illuga",
+  "rarity": 4,
+  "element": "Geo",
+  "weaponType": "Polearm",
+  "role": "Lunar-Crystallize & Geo Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Lance",
+      "note": "Best in Slot für Energie-Support"
+    },
+    {
+      "rank": 2,
+      "name": "Kitain Cross Spear (R5) / Dragon's Bane",
+      "note": "Für EM-Skalierung bei ausreichend ER"
+    },
+    {
+      "rank": 3,
+      "name": "Deathmatch (R5)",
+      "note": "Für Sub-DPS-Builds"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Silken Moon's Serenade",
+        "note": "Best in Slot für Lunar-Crystallize-Teams"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Gute Support-Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Elemental Mastery",
+        "Geo DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "Elemental Mastery"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "Elemental Mastery",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Elemental Mastery",
+      "target": "600 – 850+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 210%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Zibai Lunar-Crystallize",
+      "members": [
+        "Zibai",
+        "Illuga",
+        "Columbina",
+        "Zhongli"
+      ],
+      "note": "Dedicated 4★-Support für Zibai und Lunar-Crystallize."
+    }
+  ]
+}

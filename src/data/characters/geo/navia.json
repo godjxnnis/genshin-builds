@@ -1,0 +1,91 @@
+{
+  "id": "navia",
+  "name": "Navia",
+  "rarity": 5,
+  "element": "Geo",
+  "weaponType": "Claymore",
+  "role": "On-Field Quickswap Nuke DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Verdict",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Beacon of the Reed Sea / Redhorn Stonethresher",
+      "note": "Sehr starke 5★ CRIT-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Serpent Spine (R5)",
+      "note": "Beste 4★ Battle-Pass-Option (nahe an 5★-Waffen)"
+    },
+    {
+      "rank": 4,
+      "name": "Ultimate Overlord's Mega Magic Sword (R5) / Tidal Shadow (R5)",
+      "note": "Beste F2P-Optionen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Nighttime Whispers in the Echoing Woods",
+        "note": "Unangefochtener Best in Slot (+50% Geo DMG)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Sehr stark in Teams mit Furina"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Geo DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.200 – 2.600+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%+ (kritisch für den Skill-Schuss)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "170% – 210%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "120% – 135%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Navia Hypercarry",
+      "members": [
+        "Navia",
+        "Xilonen",
+        "Furina",
+        "Bennett"
+      ],
+      "note": "Xilonen liefert Geo-Resonanz, Cinder City, Heilung und Kristalle."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "sucrose",
+  "name": "Sucrose",
+  "rarity": 4,
+  "element": "Anemo",
+  "weaponType": "Catalyst",
+  "role": "EM Buffer / On-Field Swirl Driver / Crowd Control",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Sacrificial Fragments (R3–R5)",
+      "note": "Best in Slot (EM + zusätzlicher Skill-Charge)"
+    },
+    {
+      "rank": 2,
+      "name": "Thrilling Tales of Dragon Slayers (R5)",
+      "note": "Best in Slot für ATK-Hypercarries"
+    },
+    {
+      "rank": 3,
+      "name": "Hakushin Ring (R5)",
+      "note": "Sehr stark in Taser- und Aggravate-Teams"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Unangefochtener Best in Slot"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "Elemental Mastery"
+      ]
+    },
+    "substats": [
+      "Elemental Mastery",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Level",
+      "target": "90/90 (wichtig für Swirl-Schaden)"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "800 – 950+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "130% – 160%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Lunar-Charged / Taser Driver",
+      "members": [
+        "Flins",
+        "Ineffa",
+        "Columbina",
+        "Sucrose"
+      ],
+      "note": "Teilt über 200 EM mit dem gesamten Team."
+    }
+  ]
+}

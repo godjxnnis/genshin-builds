@@ -1,0 +1,103 @@
+{
+  "id": "neuvillette",
+  "name": "Neuvillette",
+  "rarity": 5,
+  "element": "Hydro",
+  "weaponType": "Catalyst",
+  "role": "On-Field Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Tome of the Eternal Flow",
+      "note": "Best in Slot (Signature, massiver Vorsprung)"
+    },
+    {
+      "rank": 2,
+      "name": "Sacrificial Jade (R5)",
+      "note": "Beste 4★ Option (Battle Pass, nahe an Signature)"
+    },
+    {
+      "rank": 3,
+      "name": "Surf's Up / Jadefall's Splendor",
+      "note": "Starke 5★ HP/CRIT-Alternativen"
+    },
+    {
+      "rank": 4,
+      "name": "Prototype Amber (R5)",
+      "note": "Beste F2P-Option (HP%, Heilung und Energie)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Unangefochtener Best in Slot (+36% CRIT Rate)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Heart of Depth",
+        "note": "Übergangslösung bis zum fertigen MH-Set"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%"
+      ],
+      "goblet": [
+        "HP%",
+        "Hydro DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate",
+        "HP%"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "HP%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "36.000 – 42.000+ (mit Hydro-Resonanz)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "55% – 64% (mit MH 4pc)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "220% – 280%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "110% – 130%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Hypercarry Premium",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Kazuha",
+        "Xilonen"
+      ],
+      "note": "Eines der stärksten und komfortabelsten Teams im Spiel."
+    },
+    {
+      "name": "F2P Electro-Charged",
+      "members": [
+        "Neuvillette",
+        "Fischl",
+        "Sucrose",
+        "Layla"
+      ],
+      "note": "Sehr stark auch ohne weitere 5★-Charaktere."
+    }
+  ]
+}

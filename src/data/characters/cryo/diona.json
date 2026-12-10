@@ -1,0 +1,79 @@
+{
+  "id": "diona",
+  "name": "Diona",
+  "rarity": 4,
+  "element": "Cryo",
+  "weaponType": "Bow",
+  "role": "Shielder / Healer / Cryo Battery / C6 EM Buffer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Sacrificial Bow (R3–R5)",
+      "note": "Best in Slot für doppelte Cryo-Partikel und Schild-Reset"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Warbow",
+      "note": "Sehr starke Energie-Batterie für das gesamte Team"
+    },
+    {
+      "rank": 3,
+      "name": "Elegy for the End",
+      "note": "Beste 5★ Support-Option"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot für Team-ATK-Buff"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Instructor",
+        "note": "Sehr stark in Melt-Teams (zusammen mit C6 +320 EM)"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "HP%"
+      ],
+      "circlet": [
+        "HP%",
+        "Healing Bonus"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "HP%",
+      "Flat HP"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "28.000 – 34.000+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 210%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Ayaka / Ganyu Freeze Battery",
+      "members": [
+        "Kamisato Ayaka",
+        "Mona",
+        "Kazuha",
+        "Diona"
+      ],
+      "note": "Deckt Schild, Heilung und Energie in einem Charakter ab."
+    }
+  ]
+}

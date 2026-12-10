@@ -1,0 +1,98 @@
+{
+  "id": "flins",
+  "name": "Flins",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Polearm",
+  "role": "On-Field Lunar-Charged Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Bloodsoaked Ruins",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Staff of the Scarlet Sands / Staff of Homa",
+      "note": "Sehr starke 5★ Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Deathmatch (R5) / Ballad of the Fjords (R5)",
+      "note": "Beste 4★ Battle-Pass-Optionen"
+    },
+    {
+      "rank": 4,
+      "name": "Prospector's Shovel (R5)",
+      "note": "Beste F2P-Schmiedewaffe aus Nod-Krai"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Night of the Sky's Unveiling",
+        "note": "Best in Slot (+30% CRIT Rate & Lunar-Reaktions-DMG)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Gilded Dreams",
+        "note": "Gute Übergangs-Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "ATK%",
+        "Electro DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Elemental Mastery",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.000 – 2.400+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "65% – 70% (mit Night of the Sky's Unveiling)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "180% – 230%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "150 – 300"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "120% – 140%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Lunar-Charged Meta",
+      "members": [
+        "Flins",
+        "Ineffa",
+        "Columbina",
+        "Sucrose"
+      ],
+      "note": "Maximiert Lunar-Charged-Schaden mit voller Nod-Krai-Resonanz."
+    }
+  ]
+}

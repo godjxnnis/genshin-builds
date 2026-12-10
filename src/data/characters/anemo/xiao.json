@@ -1,0 +1,97 @@
+{
+  "id": "xiao",
+  "name": "Xiao",
+  "rarity": 5,
+  "element": "Anemo",
+  "weaponType": "Polearm",
+  "role": "On-Field Plunge Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Staff of Homa / Primordial Jade Winged-Spear",
+      "note": "Best in Slot (Homa leicht vorne mit Xianyun)"
+    },
+    {
+      "rank": 2,
+      "name": "Calamity Queller / Lumidouce Elegy",
+      "note": "Starke 5★ Stat-Sticks"
+    },
+    {
+      "rank": 3,
+      "name": "Deathmatch (R5)",
+      "note": "Beste 4★ Battle-Pass-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Blackcliff Pole / Lithic Spear",
+      "note": "Beste F2P/Gacha-4★-Optionen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Best in Slot mit Homa/CRIT-DMG-Waffe"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Vermillion Hereafter",
+        "note": "Gleichwertiger Best in Slot, besonders mit Jade-Spear"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Long Night's Oath",
+        "note": "Sehr starke Plunge-Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Anemo DMG%",
+        "ATK%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.100 – 2.500+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "55%–64% (MH) / 80%+ (VH)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "190% – 240%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "120% – 135% (mit C6 Faruzan + Xianyun)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "FFXX Premium Plunge",
+      "members": [
+        "Xiao",
+        "Faruzan",
+        "Furina",
+        "Xianyun"
+      ],
+      "note": "Das absolute Traumteam für Xiao mit extremem Single-Target- & AoE-DPS."
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "zibai",
+  "name": "Zibai",
+  "rarity": 5,
+  "element": "Geo",
+  "weaponType": "Sword",
+  "role": "On-Field Lunar-Crystallize Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Lightbearing Moonshard",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Uraku Misugiri / Peak Patrol Song",
+      "note": "Starke 5★ DEF/CRIT-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Cinnabar Spindle (R5) / Wolf-Fang (R5)",
+      "note": "Beste 4★ Optionen"
+    },
+    {
+      "rank": 4,
+      "name": "Flute of Ezpitzal (R5)",
+      "note": "Beste F2P-Schmiedewaffe"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Night of the Sky's Unveiling",
+        "note": "Best in Slot (+30% CRIT Rate & Lunar-Reaktions-DMG)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Husk of Opulent Dreams",
+        "note": "Starke DEF/Geo-Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "DEF%"
+      ],
+      "goblet": [
+        "DEF%",
+        "Geo DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "DEF%",
+      "Elemental Mastery",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "DEF",
+      "target": "2.400 – 2.900+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "65% – 70% (mit Night of the Sky's Unveiling)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "190% – 240%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "100 – 250"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Lunar-Crystallize Meta",
+      "members": [
+        "Zibai",
+        "Illuga",
+        "Columbina",
+        "Zhongli"
+      ],
+      "note": "Nutzt Lunar-Crystallize-Reaktionen und Geo-Resonanz optimal aus."
+    }
+  ]
+}

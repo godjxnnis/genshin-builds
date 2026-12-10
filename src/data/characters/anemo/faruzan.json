@@ -1,0 +1,73 @@
+{
+  "id": "faruzan",
+  "name": "Faruzan",
+  "rarity": 4,
+  "element": "Anemo",
+  "weaponType": "Bow",
+  "role": "Dedicated Anemo Buffer & Shredder",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Warbow",
+      "note": "Unangefochtener Best in Slot (vor und nach C6)"
+    },
+    {
+      "rank": 2,
+      "name": "Elegy for the End",
+      "note": "Beste 5★ Option (ab C6 bei ausreichend ER)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Best in Slot ab C6 (100% Uptime durch Pressurized Collapses)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Noblesse Oblige / 2pc Emblem + 2pc Exile",
+        "note": "Vor C6 für maximalen Energy Recharge"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Anemo DMG%",
+        "ATK%"
+      ],
+      "circlet": [
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate (für Favonius)",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Energy Recharge",
+      "target": "250% – 300% (C0–C5) / 180% – 210% (C6)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "55% – 70% (für zuverlässige Favonius-Procs)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Anemo Hypercarry Core",
+      "members": [
+        "Xiao",
+        "Faruzan",
+        "Furina",
+        "Xianyun"
+      ],
+      "note": "Unverzichtbarer Support für Xiao, Wanderer, Varka und Heizou."
+    }
+  ]
+}

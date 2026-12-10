@@ -1,0 +1,92 @@
+{
+  "id": "kamisato_ayaka",
+  "name": "Kamisato Ayaka",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Sword",
+  "role": "On-Field Burst / Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Mistsplitter Reforged",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Haran Geppaku Futsu / Light of Foliar Incision",
+      "note": "Starke 5★ CRIT-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Amenoma Kageuchi (R5)",
+      "note": "Beste F2P-Waffe (reduziert ER-Bedarf massiv)"
+    },
+    {
+      "rank": 4,
+      "name": "Finale of the Deep (R5)",
+      "note": "Höherer Schaden als Amenoma mit Heiler im Team"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Blizzard Strayer",
+        "note": "Best in Slot (+40% CRIT Rate gegen gefrorene Gegner)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Sehr stark gegen Bosse in Furina-Teams"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Cryo DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "ATK%"
+      ]
+    },
+    "substats": [
+      "CRIT DMG",
+      "ATK%",
+      "Energy Recharge",
+      "CRIT Rate (bis max 45%)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.100 – 2.400+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "35% – 45% (mit Blizzard Strayer + Cryo-Resonanz)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "220% – 270%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "130% – 145% (110% mit Amenoma R5)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Ayaka Escoffier Freeze",
+      "members": [
+        "Kamisato Ayaka",
+        "Escoffier",
+        "Furina",
+        "Shenhe"
+      ],
+      "note": "Modernes Premium-Freeze-Team mit maximalem RES-Shred."
+    }
+  ]
+}

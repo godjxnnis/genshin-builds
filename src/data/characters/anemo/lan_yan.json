@@ -1,0 +1,73 @@
+{
+  "id": "lan_yan",
+  "name": "Lan Yan",
+  "rarity": 4,
+  "element": "Anemo",
+  "weaponType": "Catalyst",
+  "role": "Anemo Shielder / VV Shredder",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Thrilling Tales of Dragon Slayers (R5)",
+      "note": "Best in Slot für ATK-Hypercarries (+48% ATK)"
+    },
+    {
+      "rank": 2,
+      "name": "Sacrificial Fragments (R5)",
+      "note": "Für EM/Swirl-Builds und doppelten Skill"
+    },
+    {
+      "rank": 3,
+      "name": "Skyward Atlas / Flowing Purity (R5)",
+      "note": "Für maximale ATK-Schild-Skalierung"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Unangefochtener Best in Slot"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "ATK%"
+      ],
+      "circlet": [
+        "ATK%"
+      ]
+    },
+    "substats": [
+      "ATK%",
+      "Flat ATK",
+      "Energy Recharge",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.200 – 2.600+ (ihr Schild skaliert mit ATK und absorbiert Elemente)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "130% – 160%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Arlecchino / Clorinde VV Shield",
+      "members": [
+        "Arlecchino",
+        "Yelan",
+        "Bennett",
+        "Lan Yan"
+      ],
+      "note": "Ersetzt Zhongli und Kazuha gleichzeitig mit VV-Shred und starkem Schild."
+    }
+  ]
+}

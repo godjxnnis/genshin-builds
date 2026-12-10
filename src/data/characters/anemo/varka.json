@@ -1,0 +1,92 @@
+{
+  "id": "varka",
+  "name": "Varka",
+  "rarity": 5,
+  "element": "Anemo",
+  "weaponType": "Claymore",
+  "role": "On-Field Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Gest of the Mighty Wolf",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Beacon of the Reed Sea / Wolf's Gravestone",
+      "note": "Starke 5★ CRIT/ATK-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Serpent Spine (R5)",
+      "note": "Beste 4★ Battle-Pass-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Tidal Shadow (R5) / Ultimate Overlord's Mega Magic Sword",
+      "note": "Beste F2P-Optionen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Desert Pavilion Chronicle",
+        "note": "Best in Slot für Anemo-Normal/Charged-Attack-Carries"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Best in Slot in Teams mit Furina"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Anemo DMG%",
+        "ATK%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.200 – 2.600+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85% (55–64% mit MH)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "180% – 230%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "115% – 130%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Varka Hypercarry",
+      "members": [
+        "Varka",
+        "Faruzan",
+        "Furina",
+        "Bennett"
+      ],
+      "note": "Nutzt Faruzans C6-Buffs und Furinas DMG-Bonus."
+    }
+  ]
+}

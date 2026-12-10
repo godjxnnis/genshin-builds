@@ -1,0 +1,104 @@
+{
+  "id": "columbina",
+  "name": "Columbina",
+  "rarity": 5,
+  "element": "Hydro",
+  "weaponType": "Catalyst",
+  "role": "Off-Field Sub-DPS / Lunar Reaction Enabler",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Nocturne's Curtain Call",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Tome of the Eternal Flow / Jadefall's Splendor",
+      "note": "Starke 5★ HP/CRIT-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Sacrificial Jade (R5)",
+      "note": "Beste 4★ Battle-Pass-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Prototype Amber (R5)",
+      "note": "Beste F2P-Option (HP%, Heilung und Energie)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Aubade of Morningstar and Moon",
+        "note": "Best in Slot für Off-Field Lunar-Reaktionsschaden"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Golden Troupe",
+        "note": "Sehr starke Alternative für Skill-Schaden"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "HP%",
+        "Hydro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate / CRIT DMG",
+      "HP%",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "35.000 – 42.000+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "70% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 210%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "150% – 185%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Lunar-Bloom Hypercarry",
+      "members": [
+        "Nefer",
+        "Lauma",
+        "Columbina",
+        "Nahida"
+      ],
+      "note": "Ermöglicht verlässliche Verdant-Dew- und Lunar-Bloom-Reaktionen."
+    },
+    {
+      "name": "Lunar-Charged Carry",
+      "members": [
+        "Flins",
+        "Ineffa",
+        "Columbina",
+        "Sucrose"
+      ],
+      "note": "Starker Off-Field-Hydro-Enabler für Lunar-Charged-Teams."
+    }
+  ]
+}

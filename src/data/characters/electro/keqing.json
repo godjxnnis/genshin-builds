@@ -1,0 +1,92 @@
+{
+  "id": "keqing",
+  "name": "Keqing",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Sword",
+  "role": "On-Field Aggravate DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Mistsplitter Reforged",
+      "note": "Best in Slot"
+    },
+    {
+      "rank": 2,
+      "name": "Primordial Jade Cutter / Haran Geppaku Futsu",
+      "note": "Sehr starke 5★ Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Wolf-Fang (R5) / The Black Sword (R5)",
+      "note": "Beste 4★ Battle-Pass-Optionen"
+    },
+    {
+      "rank": 4,
+      "name": "Lion's Roar (R5) / Iron Sting",
+      "note": "Beste F2P/Gacha-4★-Optionen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Thundering Fury",
+        "note": "Unangefochtener Best in Slot für Aggravate"
+      },
+      {
+        "rank": 2,
+        "pieces": "2x Thundering Fury + 2x ATK%/EM",
+        "note": "Gute Übergangslösung"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Electro DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT DMG / CRIT Rate",
+      "ATK%",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.900 – 2.200+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "70% – 80% (bekommt +15% CRIT Rate nach Burst)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "180% – 220%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "100 – 200"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Keqing Aggravate",
+      "members": [
+        "Keqing",
+        "Fischl",
+        "Nahida",
+        "Kazuha"
+      ],
+      "note": "Schnelles Quickswap-Team mit extrem vielen Aggravate-Auslösern."
+    }
+  ]
+}

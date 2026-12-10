@@ -1,0 +1,84 @@
+{
+  "id": "shenhe",
+  "name": "Shenhe",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Polearm",
+  "role": "Cryo Buffer / Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Calamity Queller",
+      "note": "Best in Slot (Signature, höchste Base-ATK 741)"
+    },
+    {
+      "rank": 2,
+      "name": "Engulfing Lightning",
+      "note": "Löst ER-Bedarf und gibt hohen ATK-Bonus"
+    },
+    {
+      "rank": 3,
+      "name": "Favonius Lance",
+      "note": "Beste 4★ Option für Team-Energie"
+    },
+    {
+      "rank": 4,
+      "name": "Tamayuratei no Ohanashi (R5) / Missive Windspear (R5)",
+      "note": "Beste F2P-Event-Waffen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot für Team-ATK-Buff"
+      },
+      {
+        "rank": 2,
+        "pieces": "2x Gladiator + 2x Shimenawa (+18% ATK x2)",
+        "note": "Für maximale Icy-Quill-Skalierung"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "ATK%"
+      ],
+      "circlet": [
+        "ATK%"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "ATK%",
+      "Flat ATK",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "3.400 – 4.200+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "175% – 200% (150% ab C1)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Cryo Hypercarry Support",
+      "members": [
+        "Skirk",
+        "Escoffier",
+        "Furina",
+        "Shenhe"
+      ],
+      "note": "Verstärkt jeden Cryo-Treffer über Icy Quills."
+    }
+  ]
+}

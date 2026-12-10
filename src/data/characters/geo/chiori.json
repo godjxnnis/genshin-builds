@@ -1,0 +1,87 @@
+{
+  "id": "chiori",
+  "name": "Chiori",
+  "rarity": 5,
+  "element": "Geo",
+  "weaponType": "Sword",
+  "role": "Off-Field Sub-DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Uraku Misugiri",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Primordial Jade Cutter / Mistsplitter Reforged",
+      "note": "Starke 5★ CRIT-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Cinnabar Spindle (R5)",
+      "note": "Beste 4★ Event-Waffe"
+    },
+    {
+      "rank": 4,
+      "name": "Harbinger of Dawn (R5)",
+      "note": "Beste F2P-Option (3★, solange HP > 90% bleibt)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Golden Troupe",
+        "note": "Best in Slot als Off-Field Sub-DPS"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Husk of Opulent Dreams",
+        "note": "Gleichwertig, besonders ab C6"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "DEF%"
+      ],
+      "goblet": [
+        "Geo DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "DEF%",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "DEF",
+      "target": "2.200 – 2.600+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "170% – 220%+"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Double Geo Core",
+      "members": [
+        "Navia",
+        "Chiori",
+        "Furina",
+        "Bennett"
+      ],
+      "note": "Auf C0 ideal mit Geo-Konstrukten (Zhongli/Itto), ab C1 universell mit jedem Geo."
+    }
+  ]
+}

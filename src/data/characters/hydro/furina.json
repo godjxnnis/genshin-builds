@@ -1,0 +1,93 @@
+{
+  "id": "furina",
+  "name": "Furina",
+  "rarity": 5,
+  "element": "Hydro",
+  "weaponType": "Sword",
+  "role": "Off-Field Sub-DPS / Universal Buffer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Splendor of Tranquil Waters",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Festering Desire (R5)",
+      "note": "Beste 4★ Event-Waffe"
+    },
+    {
+      "rank": 3,
+      "name": "Fleuve Cendre Ferryman (R5)",
+      "note": "Beste dauerhaft verfügbare F2P-Waffe (Angeln)"
+    },
+    {
+      "rank": 4,
+      "name": "Favonius Sword",
+      "note": "Exzellent bei hohem Team-Energiebedarf"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Golden Troupe",
+        "note": "Best in Slot für Off-Field-Skill-Schaden (+70% DMG)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Nischen-Option für reine Support-Builds"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "HP%",
+        "Hydro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate / CRIT DMG",
+      "HP%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "35.000 – 40.000 (für Maximum ihres Passiv-Buffs)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "70% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "150% – 200%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "150% – 200% (je nach Team/Solo-Hydro)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Universeller Meta-Support",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Kazuha",
+        "Xilonen"
+      ],
+      "note": "Benötigt einen Team-Heiler (Xilonen, Jean, Xianyun, Baizhu) für Fanfare-Stacks."
+    }
+  ]
+}

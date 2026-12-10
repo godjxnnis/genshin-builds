@@ -1,0 +1,84 @@
+{
+  "id": "dahlia",
+  "name": "Dahlia",
+  "rarity": 4,
+  "element": "Hydro",
+  "weaponType": "Sword",
+  "role": "Off-Field Hydro Support / Healer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Sword",
+      "note": "Best in Slot für Team-Energie"
+    },
+    {
+      "rank": 2,
+      "name": "Sacrificial Sword",
+      "note": "Für konsistente Skill-Uptime"
+    },
+    {
+      "rank": 3,
+      "name": "Serenity's Call (R5)",
+      "note": "Beste F2P HP%-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Key of Khaj-Nisut",
+      "note": "Beste 5★ HP/EM-Support-Option"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot als Team-Buffer"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Song of Days Past",
+        "note": "Starke Alternative für Heilungs-Teams"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "HP%"
+      ],
+      "goblet": [
+        "HP%"
+      ],
+      "circlet": [
+        "Healing Bonus",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "HP%",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "30.000 – 36.000+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "190% – 220%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Skirk Freeze Support",
+      "members": [
+        "Skirk",
+        "Escoffier",
+        "Furina",
+        "Dahlia"
+      ],
+      "note": "Unterstützt Cryo/Hydro-Teams mit Heilung und Hydro-Resonanz."
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "id": "razor",
+  "name": "Razor",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Claymore",
+  "role": "On-Field Physical DPS / Thundering Furry Driver",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Mailed Flower (R5) / Rainslasher (R5)",
+      "note": "Best in Slot für Thundering Furry (Rainbow-Burgeon)"
+    },
+    {
+      "rank": 2,
+      "name": "Beacon of the Reed Sea / Song of Broken Pines",
+      "note": "Beste 5★ Optionen für Physical DPS"
+    },
+    {
+      "rank": 3,
+      "name": "Serpent Spine (R5)",
+      "note": "Beste 4★ Physical-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Favonius Greatsword",
+      "note": "Alternative für ER in Thundering Furry"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Flower of Paradise Lost / 4x Gilded Dreams",
+        "note": "Best in Slot für Thundering Furry"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Pale Flame",
+        "note": "Für klassischen Physical DPS"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery",
+        "ATK%"
+      ],
+      "goblet": [
+        "Elemental Mastery",
+        "Physical DMG%"
+      ],
+      "circlet": [
+        "Elemental Mastery",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Elemental Mastery",
+      "Energy Recharge",
+      "CRIT Rate / CRIT DMG"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Elemental Mastery",
+      "target": "800 – 950+ (Thundering Furry)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "160% – 180% (Thundering Furry)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Thundering Furry",
+      "members": [
+        "Razor",
+        "Nahida",
+        "Xingqiu",
+        "Bennett (C6)"
+      ],
+      "note": "Löst gleichzeitig Overload, Burgeon, Hyperbloom und Electro-Charged aus."
+    }
+  ]
+}

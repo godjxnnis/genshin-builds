@@ -1,0 +1,86 @@
+{
+  "id": "chongyun",
+  "name": "Chongyun",
+  "rarity": 4,
+  "element": "Cryo",
+  "weaponType": "Claymore",
+  "role": "Cryo Infusion Support / Quickswap Burst DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Wolf's Gravestone / Beacon of the Reed Sea",
+      "note": "Beste 5★ Optionen"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Greatsword / Sacrificial Greatsword",
+      "note": "Beste 4★ Support-Optionen"
+    },
+    {
+      "rank": 3,
+      "name": "Serpent Spine (R5)",
+      "note": "Beste 4★ Option für Burst-Schaden"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot (40 Energie Burst für hohe Uptime)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Für persönlichen Burst-Nuke-Schaden"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Cryo DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.700 – 2.000+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "65% – 75%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "140% – 180%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "120% – 140%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Classic National",
+      "members": [
+        "Chongyun",
+        "Xiangling",
+        "Xingqiu",
+        "Bennett"
+      ],
+      "note": "Das ursprüngliche National-Team mit Triple-Melt-Burst."
+    }
+  ]
+}

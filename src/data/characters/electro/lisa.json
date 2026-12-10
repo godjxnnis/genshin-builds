@@ -1,0 +1,80 @@
+{
+  "id": "lisa",
+  "name": "Lisa",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Catalyst",
+  "role": "DEF Shred Support / Aggravate DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Thrilling Tales of Dragon Slayers (R5)",
+      "note": "Best in Slot als Support (+48% ATK + 15% DEF Shred)"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Codex",
+      "note": "Für hohen Team-Energiebedarf"
+    },
+    {
+      "rank": 3,
+      "name": "Kagura's Verity / The Widsith (R5)",
+      "note": "Für Aggravate Sub-DPS / On-Field DPS"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot als Support"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Emblem of Severed Fate / 4x Thundering Fury",
+        "note": "Für DPS-Builds"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "ATK%"
+      ],
+      "goblet": [
+        "Electro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate / CRIT DMG",
+      "Elemental Mastery",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Energy Recharge",
+      "target": "200% – 240% (Support)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "65% – 75%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Raiden / Clorinde DEF-Shred Support",
+      "members": [
+        "Raiden Shogun",
+        "Lisa",
+        "Chevreuse",
+        "Bennett"
+      ],
+      "note": "Senkt gegnerische DEF um 15% durch ihren Burst."
+    }
+  ]
+}

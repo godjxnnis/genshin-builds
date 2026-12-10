@@ -1,0 +1,92 @@
+{
+  "id": "beidou",
+  "name": "Beidou",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Claymore",
+  "role": "Off-Field AoE Sub-DPS / Damage Reduction",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Wolf's Gravestone / Beacon of the Reed Sea",
+      "note": "Beste 5★ Optionen"
+    },
+    {
+      "rank": 2,
+      "name": "Serpent Spine (R5)",
+      "note": "Beste 4★ Option (snapshottet Stacks beim Burst)"
+    },
+    {
+      "rank": 3,
+      "name": "Favonius Greatsword",
+      "note": "Beste Option bei hohem Energiebedarf"
+    },
+    {
+      "rank": 4,
+      "name": "Ultimate Overlord's Mega Magic Sword (R5)",
+      "note": "Beste F2P-Event-Waffe (ATK% + ER)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Unangefochtener Best in Slot"
+      },
+      {
+        "rank": 2,
+        "pieces": "2x Thundering Fury + 2x Noblesse",
+        "note": "Nur bei niedrigem ER-Bedarf"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "ATK%"
+      ],
+      "goblet": [
+        "Electro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate / CRIT DMG",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.700 – 2.000+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "65% – 75%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "130% – 170%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "160% – 200% (mit Fischl als Batterie)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Sucrose Taser",
+      "members": [
+        "Sucrose",
+        "Fischl",
+        "Beidou",
+        "Xingqiu"
+      ],
+      "note": "Klassisches AoE-Taser-Team (ab C2 extrem stark gegen 2+ Gegner)."
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "albedo",
+  "name": "Albedo",
+  "rarity": 5,
+  "element": "Geo",
+  "weaponType": "Sword",
+  "role": "Off-Field Sub-DPS / EM Buffer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Uraku Misugiri",
+      "note": "Best in Slot (5★ Signature von Chiori)"
+    },
+    {
+      "rank": 2,
+      "name": "Cinnabar Spindle (R5)",
+      "note": "Beste 4★ Event-Waffe"
+    },
+    {
+      "rank": 3,
+      "name": "Peak Patrol Song",
+      "note": "Beste 5★ Support-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Harbinger of Dawn (R5)",
+      "note": "Beste F2P-Option (3★)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Golden Troupe",
+        "note": "Best in Slot für Skill-Schaden"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Husk of Opulent Dreams",
+        "note": "Fast gleichwertige Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "DEF%"
+      ],
+      "goblet": [
+        "Geo DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "DEF%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "DEF",
+      "target": "2.200 – 2.600+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "70% – 80%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "150% – 190%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Mono Geo / Double Geo",
+      "members": [
+        "Arataki Itto",
+        "Gorou",
+        "Albedo",
+        "Zhongli"
+      ],
+      "note": "Solider Off-Field-Geo-Sub-DPS plus +125 EM nach dem Burst."
+    }
+  ]
+}

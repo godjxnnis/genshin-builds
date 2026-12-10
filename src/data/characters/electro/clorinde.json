@@ -1,0 +1,106 @@
+{
+  "id": "clorinde",
+  "name": "Clorinde",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Sword",
+  "role": "On-Field Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Absolution",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Haran Geppaku Futsu / Mistsplitter Reforged",
+      "note": "Sehr starke 5★ Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "The Black Sword (R5)",
+      "note": "Beste 4★ Battle-Pass-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Finale of the Deep (R5) / Calamity of Eshu (R5)",
+      "note": "Beste F2P-Optionen (Bond of Life Synergie)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Fragment of Harmonic Whimsy",
+        "note": "Best in Slot (+54% DMG durch Bond of Life)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Thundering Fury",
+        "note": "Sehr stark in Aggravate für verkürzte Cooldowns"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Gladiator's Finale",
+        "note": "Gute Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Electro DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT DMG / CRIT Rate",
+      "ATK%",
+      "Elemental Mastery (in Aggravate)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.000 – 2.400+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "65% – 80% (bekommt +20% CRIT Rate aus eigenem Passiv)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "190% – 240%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "80 – 150 (in Aggravate)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Aggravate Carry",
+      "members": [
+        "Clorinde",
+        "Fischl",
+        "Nahida",
+        "Kazuha"
+      ],
+      "note": "Extrem hohe Angriffsgeschwindigkeit triggert Fischls A4-Passiv am laufenden Band."
+    },
+    {
+      "name": "Chevreuse Overload",
+      "members": [
+        "Clorinde",
+        "Fischl",
+        "Chevreuse",
+        "Mavuika"
+      ],
+      "note": "Starke Alternative ohne Dendro."
+    }
+  ]
+}

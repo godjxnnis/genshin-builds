@@ -1,0 +1,107 @@
+{
+  "id": "hu_tao",
+  "name": "Hu Tao",
+  "rarity": 5,
+  "element": "Pyro",
+  "weaponType": "Polearm",
+  "role": "On-Field Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Staff of Homa",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Staff of the Scarlet Sands",
+      "note": "Sehr stark in EM-lastigen Builds"
+    },
+    {
+      "rank": 3,
+      "name": "Ballad of the Fjords (R5)",
+      "note": "Beste 4★ Option (Battle Pass)"
+    },
+    {
+      "rank": 4,
+      "name": "Dragon's Bane (R5)",
+      "note": "Beste Gacha-4★-Option für Vaporize"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Best in Slot in Teams mit Furina"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Crimson Witch of Flames",
+        "note": "Best in Slot ohne Furina"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery",
+        "HP%"
+      ],
+      "goblet": [
+        "Pyro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "Elemental Mastery",
+      "HP%",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "30.000 – 35.000+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "60% – 64% (MH) / 75%+ (CW)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "180% – 220%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "200 – 300+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "100% – 115%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Furina Double Hydro",
+      "members": [
+        "Hu Tao",
+        "Furina",
+        "Yelan",
+        "Xianyun"
+      ],
+      "note": "Plunge-Vaporize-Variante mit extrem hohem Gesamtschaden."
+    },
+    {
+      "name": "Classic Double Hydro",
+      "members": [
+        "Hu Tao",
+        "Xingqiu",
+        "Yelan",
+        "Zhongli"
+      ],
+      "note": "Sehr sicher dank Schild und starker Hydro-Applikation."
+    }
+  ]
+}

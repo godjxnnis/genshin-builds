@@ -1,0 +1,101 @@
+{
+  "id": "lyney",
+  "name": "Lyney",
+  "rarity": 5,
+  "element": "Pyro",
+  "weaponType": "Bow",
+  "role": "On-Field Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "The First Great Magic",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Aqua Simulacra",
+      "note": "Sehr starke 5★ CRIT-DMG-Alternative"
+    },
+    {
+      "rank": 3,
+      "name": "Scion of the Blazing Sun (R5)",
+      "note": "Beste 4★ Option (Battle Pass)"
+    },
+    {
+      "rank": 4,
+      "name": "Song of Stillness (R5)",
+      "note": "Beste F2P-Schmiedewaffe"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Best in Slot durch eigene HP-Schwankungen"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Lavawalker",
+        "note": "Gute Alternative in reinen Mono-Pyro-Teams"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Pyro DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT DMG / CRIT Rate",
+      "ATK%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.100 – 2.500+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "55% – 64% (mit MH 4pc)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "200% – 240%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "110% – 125%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Mono Pyro Hypercarry",
+      "members": [
+        "Lyney",
+        "Bennett",
+        "Kazuha",
+        "Zhongli"
+      ],
+      "note": "Nutzt Lyneys Passive für maximalen Schaden gegen Pyro-betroffene Gegner."
+    },
+    {
+      "name": "Chevreuse Overload",
+      "members": [
+        "Lyney",
+        "Fischl",
+        "Chevreuse",
+        "Bennett"
+      ],
+      "note": "Starke Alternative mit RES-Shred durch Chevreuse."
+    }
+  ]
+}

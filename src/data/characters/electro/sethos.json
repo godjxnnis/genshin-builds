@@ -1,0 +1,92 @@
+{
+  "id": "sethos",
+  "name": "Sethos",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Bow",
+  "role": "On-Field Aggravate Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Hunter's Path",
+      "note": "Best in Slot (Signature für EM-Charged-Attacks)"
+    },
+    {
+      "rank": 2,
+      "name": "The First Great Magic / Aqua Simulacra",
+      "note": "Starke 5★ Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Slingshot (R5)",
+      "note": "Beste F2P-Waffe (3★, schlägt fast alle 4★-Bögen!)"
+    },
+    {
+      "rank": 4,
+      "name": "Scion of the Blazing Sun (R5)",
+      "note": "Beste 4★ Battle-Pass-Option"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Wanderer's Troupe",
+        "note": "Best in Slot (funktioniert für Charged Shots und Burst-Shots)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Gilded Dreams",
+        "note": "Nahezu gleichwertige Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Electro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "Elemental Mastery",
+      "Energy Recharge",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 200%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "400 – 550+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "120% – 135%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Sethos Aggravate",
+      "members": [
+        "Sethos",
+        "Fischl",
+        "Nahida",
+        "Kazuha"
+      ],
+      "note": "Extrem starker 4★-Carry mit hohen Aggravate-Zahlen."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "kamisato_ayato",
+  "name": "Kamisato Ayato",
+  "rarity": 5,
+  "element": "Hydro",
+  "weaponType": "Sword",
+  "role": "On-Field DPS / Off-Field Hydro Applicator",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Haran Geppaku Futsu",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Primordial Jade Cutter / Mistsplitter Reforged",
+      "note": "Nahezu gleichwertige 5★ Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "The Black Sword (R5)",
+      "note": "Beste 4★ Option (Battle Pass)"
+    },
+    {
+      "rank": 4,
+      "name": "Kagotsurube Isshin / Amenoma Kageuchi",
+      "note": "Beste F2P-Optionen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Gladiator's Finale",
+        "note": "Best in Slot (zuverlässig unabhängig vom Ping)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Echoes of an Offering",
+        "note": "Best in Slot bei niedrigem Ping (<60ms)"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Heart of Depth",
+        "note": "Sehr gute Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Hydro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Energy Recharge",
+      "HP%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.000 – 2.300+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 200%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "120% – 140%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Ayato Hyperbloom",
+      "members": [
+        "Kamisato Ayato",
+        "Nahida",
+        "Kuki Shinobu",
+        "Yelan"
+      ],
+      "note": "Extrem einsteigerfreundlich und verlässlich."
+    },
+    {
+      "name": "Ayato Soup",
+      "members": [
+        "Kamisato Ayato",
+        "Fischl",
+        "Bennett",
+        "Kazuha"
+      ],
+      "note": "Starker AoE-Schaden durch überlagerte Reaktionen."
+    }
+  ]
+}

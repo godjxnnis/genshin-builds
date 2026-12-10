@@ -1,0 +1,86 @@
+{
+  "id": "kuki_shinobu",
+  "name": "Kuki Shinobu",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Sword",
+  "role": "Hyperbloom Trigger / Healer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Key of Khaj-Nisut",
+      "note": "Best in Slot (5★ HP% + riesiger EM-Bonus)"
+    },
+    {
+      "rank": 2,
+      "name": "Freedom-Sworn",
+      "note": "Starke 5★ EM-Support-Option"
+    },
+    {
+      "rank": 3,
+      "name": "Xiphos' Moonlight (R5)",
+      "note": "Beste 4★ Gacha-Waffe (EM + Team-ER)"
+    },
+    {
+      "rank": 4,
+      "name": "Iron Sting / Toukabou Shigure",
+      "note": "Beste F2P-EM-Waffen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Flower of Paradise Lost",
+        "note": "Best in Slot für maximalen Hyperbloom-Schaden"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Gilded Dreams",
+        "note": "Fast gleichwertige und resin-effizientere Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "Elemental Mastery"
+      ]
+    },
+    "substats": [
+      "Elemental Mastery",
+      "HP%",
+      "Flat HP"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Level",
+      "target": "90/90 (zwingend erforderlich für Reaktionsschaden)"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "950 – 1.050+"
+    },
+    {
+      "stat": "HP",
+      "target": "26.000 – 32.000"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Alhaitham Quickbloom",
+      "members": [
+        "Alhaitham",
+        "Nahida",
+        "Xingqiu",
+        "Kuki Shinobu"
+      ],
+      "note": "Eines der stärksten und konsistentesten Meta-Teams."
+    }
+  ]
+}

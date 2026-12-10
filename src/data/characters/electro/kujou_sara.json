@@ -1,0 +1,83 @@
+{
+  "id": "kujou_sara",
+  "name": "Kujou Sara",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Bow",
+  "role": "Electro Buffer (C6) / Burst Sub-DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Skyward Harp / Elegy for the End",
+      "note": "Beste 5★ Optionen (hohe Base-ATK 674 / Team-Buff)"
+    },
+    {
+      "rank": 2,
+      "name": "Mouun's Moon (R5) / Alley Hunter",
+      "note": "Hohe Base-ATK (565) unter 4★-Waffen"
+    },
+    {
+      "rank": 3,
+      "name": "Favonius Warbow / Sacrificial Bow",
+      "note": "Beste F2P/Standard-4★-Optionen für Energie"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Best in Slot für persönlichen Burst-Schaden"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Falls niemand anderes im Team Noblesse trägt"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "ATK%"
+      ],
+      "goblet": [
+        "Electro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate / CRIT DMG",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "CRIT Rate",
+      "target": "65% – 75%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "130% – 170%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 210%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Raiden Hypercarry",
+      "members": [
+        "Raiden Shogun",
+        "Kujou Sara",
+        "Chevreuse",
+        "Bennett"
+      ],
+      "note": "Auf C6 gibt sie +60% Electro CRIT DMG."
+    }
+  ]
+}

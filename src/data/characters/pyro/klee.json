@@ -1,0 +1,101 @@
+{
+  "id": "klee",
+  "name": "Klee",
+  "rarity": 5,
+  "element": "Pyro",
+  "weaponType": "Catalyst",
+  "role": "On-Field Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Kagura's Verity / Lost Prayer",
+      "note": "Beste 5★ CRIT-Katalysatoren"
+    },
+    {
+      "rank": 2,
+      "name": "Tome of the Eternal Flow",
+      "note": "Sehr stark in Furina-Teams"
+    },
+    {
+      "rank": 3,
+      "name": "The Widsith (R5)",
+      "note": "Beste 4★ Option für hohe Burst-Fenster"
+    },
+    {
+      "rank": 4,
+      "name": "Dodoco Tales (R5) / Flowing Purity (R5)",
+      "note": "Beste F2P-Optionen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Best in Slot mit Furina"
+      },
+      {
+        "rank": 2,
+        "pieces": "2x Crimson Witch + 2x ATK% (18%)",
+        "note": "Flexibel und konstant in Mono Pyro"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Pyro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.000 – 2.300+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "70% – 80%+"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "150% – 190%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "115% – 130%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Mono Pyro",
+      "members": [
+        "Klee",
+        "Xiangling",
+        "Bennett",
+        "Kazuha"
+      ],
+      "note": "Klassisches Team, das Klees extrem hohe Pyro-Applikation optimal nutzt."
+    },
+    {
+      "name": "Kleerina Forward Vape",
+      "members": [
+        "Klee",
+        "Furina",
+        "Kazuha",
+        "Bennett"
+      ],
+      "note": "Klee ermöglicht Furina konstante Forward-Vaporize-Treffer."
+    }
+  ]
+}

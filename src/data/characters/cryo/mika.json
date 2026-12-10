@@ -1,0 +1,79 @@
+{
+  "id": "mika",
+  "name": "Mika",
+  "rarity": 4,
+  "element": "Cryo",
+  "weaponType": "Polearm",
+  "role": "Team Healer / ATK Speed & Physical Buffer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Lance",
+      "note": "Unangefochtener Best in Slot"
+    },
+    {
+      "rank": 2,
+      "name": "Dialogues of the Desert Sages (R5)",
+      "note": "Beste Event-Alternative (HP% + Energie)"
+    },
+    {
+      "rank": 3,
+      "name": "Rightful Reward (R5)",
+      "note": "Beste F2P-Schmiedewaffe"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot als Support"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Song of Days Past",
+        "note": "Gute Alternative für Normal-Attack-Carries"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "HP%"
+      ],
+      "goblet": [
+        "HP%"
+      ],
+      "circlet": [
+        "Healing Bonus",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "HP%",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "28.000 – 34.000+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "190% – 220%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Wanderer / Eula Furina Support",
+      "members": [
+        "Wanderer",
+        "Faruzan",
+        "Furina",
+        "Mika"
+      ],
+      "note": "Kombiniert Team-Heilung mit bis zu +25% ATK-Speed."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "zhongli",
+  "name": "Zhongli",
+  "rarity": 5,
+  "element": "Geo",
+  "weaponType": "Polearm",
+  "role": "Unbreakable Shielder / Universal RES Shredder",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Black Tassel (R5)",
+      "note": "Best in Slot für maximalen Schild (46.9% HP)"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Lance",
+      "note": "Beste Option für Team-Energie"
+    },
+    {
+      "rank": 3,
+      "name": "Staff of Homa",
+      "note": "Beste 5★ Option für Hybrid-Burst-Schaden"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Best in Slot (+20% ATK & +30% Schildstärke)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Archaic Petra",
+        "note": "Sehr stark in Mono-Element-Teams (z. B. Neuvillette/Arlecchino)"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%"
+      ],
+      "goblet": [
+        "HP%"
+      ],
+      "circlet": [
+        "HP%",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "HP%",
+      "Flat HP",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "48.000 – 56.000+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "45%+ (nur mit Favonius Lance)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Universeller Komfort-Shielder",
+      "members": [
+        "Arlecchino",
+        "Yelan",
+        "Bennett",
+        "Zhongli"
+      ],
+      "note": "Bietet den stärksten Schild im Spiel plus -20% All-RES-Shred."
+    }
+  ]
+}

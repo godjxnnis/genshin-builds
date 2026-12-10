@@ -1,0 +1,91 @@
+{
+  "id": "chasca",
+  "name": "Chasca",
+  "rarity": 5,
+  "element": "Anemo",
+  "weaponType": "Bow",
+  "role": "On-Field Multi-Elemental Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Astral Vulture's Crimson Plumage",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "The First Great Magic / Aqua Simulacra",
+      "note": "Sehr starke 5★ CRIT-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Scion of the Blazing Sun (R5)",
+      "note": "Beste 4★ Battle-Pass-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Chain Breaker (R5) / Song of Stillness (R5)",
+      "note": "Beste F2P-Schmiedebögen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Obsidian Codex",
+        "note": "Unangefochtener Best in Slot (+40% CRIT Rate)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Nur für Support/Driver-Varianten"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "ATK%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT DMG / CRIT Rate",
+      "ATK%",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.300 – 2.700+ (ATK% Goblet ist Pflicht, da ihre Kugeln PECH-Elemente sind)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "55% – 60% (mit Obsidian Codex 4pc)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "210% – 260%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "80 – 150"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Rainbow Melt/Vape Hypercarry",
+      "members": [
+        "Chasca",
+        "Furina",
+        "Bennett",
+        "Citlali"
+      ],
+      "note": "Erfordert 3 verschiedene Pyro/Hydro/Cryo/Electro-Teammates."
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "qiqi",
+  "name": "Qiqi",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Sword",
+  "role": "Healer / On-Field Clam Driver",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Sacrificial Sword",
+      "note": "Best in Slot für 100% Skill-Uptime und Partikel"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Sword",
+      "note": "Beste Option für Team-Energie"
+    },
+    {
+      "rank": 3,
+      "name": "Aquila Favonia / Skyward Blade",
+      "note": "5★ Optionen für hohe Heilung / Energie"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Ocean-Hued Clam",
+        "note": "Best in Slot (wandelt Overheal in AoE-Schaden um)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Für ATK-Support mit Sacrificial Sword"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "ATK%"
+      ],
+      "circlet": [
+        "Healing Bonus",
+        "ATK%"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "ATK%",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.200 – 2.600+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 220%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Clam Hyperbloom Driver",
+      "members": [
+        "Qiqi",
+        "Nahida",
+        "Xingqiu",
+        "Kuki Shinobu"
+      ],
+      "note": "Fridge-Hyperbloom-Variante mit enormer Überlebensfähigkeit."
+    }
+  ]
+}

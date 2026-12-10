@@ -1,0 +1,89 @@
+{
+  "id": "rosaria",
+  "name": "Rosaria",
+  "rarity": 4,
+  "element": "Cryo",
+  "weaponType": "Polearm",
+  "role": "Off-Field Sub-DPS / CRIT Rate Buffer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Staff of the Scarlet Sands",
+      "note": "Best in Slot für Reverse-Melt-Sub-DPS"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Lance",
+      "note": "Best in Slot für Freeze- & Energy-Support"
+    },
+    {
+      "rank": 3,
+      "name": "The Catch (R5)",
+      "note": "Beste F2P-Option für Burst-Schaden"
+    },
+    {
+      "rank": 4,
+      "name": "Deathmatch (R5)",
+      "note": "Maximiert ihren CRIT-Rate-Buff für das Team"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Best in Slot für Schaden"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot als Support in Freeze/Eula-Teams"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Elemental Mastery",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Cryo DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT Rate",
+      "CRIT DMG",
+      "Energy Recharge",
+      "ATK% / EM"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 88% (teilt bis zu 15% ihrer CRIT Rate mit dem Team)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "130% – 170%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "140% – 170%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "4★ Reverse Melt",
+      "members": [
+        "Rosaria",
+        "Kaeya",
+        "Xiangling",
+        "Bennett"
+      ],
+      "note": "Extrem starkes und günstiges Quickswap-Melt-Team."
+    }
+  ]
+}

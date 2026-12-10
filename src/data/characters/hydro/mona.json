@@ -1,0 +1,90 @@
+{
+  "id": "mona",
+  "name": "Mona",
+  "rarity": 5,
+  "element": "Hydro",
+  "weaponType": "Catalyst",
+  "role": "Burst Buffer / Hydro Applicator",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Thrilling Tales of Dragon Slayers (R5)",
+      "note": "Best in Slot für Hypercarry- und Freeze-Buffs"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Codex",
+      "note": "Beste Option für hohe Energie-Anforderungen"
+    },
+    {
+      "rank": 3,
+      "name": "Prototype Amber (R5)",
+      "note": "Macht Mona zum Heiler in Furina- oder Freeze-Teams"
+    },
+    {
+      "rank": 4,
+      "name": "The Widsith (R5)",
+      "note": "Für Burst-Nuke-Builds"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot als Support"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Gute Alternative in Freeze-Teams"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Für Sub-DPS / Burst-Nuke"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Hydro DMG%",
+        "HP%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "Healing Bonus"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate (für Favonius)",
+      "CRIT DMG",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Energy Recharge",
+      "target": "220% – 260%+ (als Solo-Hydro-Support)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "50%+ (mit Favonius Codex)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Morgana Freeze",
+      "members": [
+        "Ganyu",
+        "Mona",
+        "Venti",
+        "Diona"
+      ],
+      "note": "Klassisches Freeze-Team, das Monas Omen-Dauer verlängert."
+    }
+  ]
+}

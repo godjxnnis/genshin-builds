@@ -1,0 +1,88 @@
+{
+  "id": "aloy",
+  "name": "Aloy",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Bow",
+  "role": "Quickswap Burst DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Polar Star / Aqua Simulacra / Thundering Pulse",
+      "note": "Beste 5★ CRIT-Bögen"
+    },
+    {
+      "rank": 2,
+      "name": "The Stringless (R5)",
+      "note": "Beste 4★ Option für Melt-Burst-Schaden"
+    },
+    {
+      "rank": 3,
+      "name": "Favonius Warbow",
+      "note": "Für Support/Batterie-Rolle"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Best in Slot für Burst-Schaden"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Für Team-Support"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Cryo DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Elemental Mastery",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.700 – 2.000+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "65% – 75%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "140% – 180%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "130% – 150%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Reverse Melt Quickswap",
+      "members": [
+        "Aloy",
+        "Shenhe",
+        "Bennett",
+        "Kazuha"
+      ],
+      "note": "Kazuha zieht Aloys Bomben zusammen für sofortige Coil-Stacks."
+    }
+  ]
+}

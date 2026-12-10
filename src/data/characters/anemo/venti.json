@@ -1,0 +1,79 @@
+{
+  "id": "venti",
+  "name": "Venti",
+  "rarity": 5,
+  "element": "Anemo",
+  "weaponType": "Bow",
+  "role": "Crowd Control / Swirl Sub-DPS / Energy Refund",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Elegy for the End",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "The Stringless (R5)",
+      "note": "Beste 4★ Option für Swirl- und Burst-Schaden"
+    },
+    {
+      "rank": 3,
+      "name": "Favonius Warbow",
+      "note": "Für zusätzlichen Team-Energie-Support"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Unangefochtener Best in Slot"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Elemental Mastery",
+        "Anemo DMG%"
+      ],
+      "circlet": [
+        "Elemental Mastery",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Elemental Mastery",
+      "Energy Recharge",
+      "CRIT Rate / CRIT DMG"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Level",
+      "target": "90/90 (wichtig für Crowd Control und Swirl)"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "750 – 950+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "160% – 180%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Morgana Freeze",
+      "members": [
+        "Ganyu",
+        "Mona",
+        "Venti",
+        "Diona"
+      ],
+      "note": "Unschlagbar in Floors mit vielen leichten/mittelgroßen Gegnern."
+    }
+  ]
+}

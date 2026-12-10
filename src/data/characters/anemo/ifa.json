@@ -1,0 +1,80 @@
+{
+  "id": "ifa",
+  "name": "Ifa",
+  "rarity": 4,
+  "element": "Anemo",
+  "weaponType": "Catalyst",
+  "role": "On-Field Swirl & Nightsoul Driver / Team Healer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Sunny Morning Sleep-In / A Thousand Floating Dreams",
+      "note": "Beste 5★ EM-Katalysatoren"
+    },
+    {
+      "rank": 2,
+      "name": "Sacrificial Fragments (R5)",
+      "note": "Beste 4★ EM-Option"
+    },
+    {
+      "rank": 3,
+      "name": "Hakushin Ring (R5)",
+      "note": "Beste F2P-Option für Electro-Charged/Taser"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Best in Slot als Anemo-Driver"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Scroll of the Hero of Cinder City",
+        "note": "Für Nightsoul-Team-Support"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "Elemental Mastery"
+      ]
+    },
+    "substats": [
+      "Elemental Mastery",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Level",
+      "target": "90/90"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "850 – 1.000+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "140% – 165%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Natlan Taser Driver",
+      "members": [
+        "Ifa",
+        "Furina",
+        "Ororon",
+        "Fischl"
+      ],
+      "note": "Bufft Swirl- und Electro-Charged-Schaden basierend auf Nightsoul-Punkten."
+    }
+  ]
+}

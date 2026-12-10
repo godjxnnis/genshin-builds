@@ -1,0 +1,91 @@
+{
+  "id": "kinich",
+  "name": "Kinich",
+  "rarity": 5,
+  "element": "Dendro",
+  "weaponType": "Claymore",
+  "role": "On-Field Burning / Burgeon Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Fang of the Mountain King",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Beacon of the Reed Sea / Verdict",
+      "note": "Starke 5★ CRIT-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Serpent Spine (R5)",
+      "note": "Beste 4★ Battle-Pass-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Earth Shaker (R5)",
+      "note": "Beste F2P-Schmiedewaffe aus Natlan"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Obsidian Codex",
+        "note": "Unangefochtener Best in Slot (+40% CRIT Rate)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Unfinished Reverie",
+        "note": "Gute Alternative in Burning-Teams"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Dendro DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT DMG / CRIT Rate",
+      "ATK%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.100 – 2.500+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "55% – 60% (mit Obsidian Codex 4pc)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "200% – 240%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "110% – 125%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Kinich Burning Hypercarry",
+      "members": [
+        "Kinich",
+        "Emilie",
+        "Mavuika",
+        "Bennett"
+      ],
+      "note": "Maximiert die Anzahl seiner Loop-Shots durch konstantes Burning."
+    }
+  ]
+}

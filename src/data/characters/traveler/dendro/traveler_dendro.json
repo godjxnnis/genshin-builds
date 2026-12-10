@@ -1,0 +1,72 @@
+{
+  "id": "traveler_dendro",
+  "name": "Traveler (Dendro)",
+  "rarity": 5,
+  "element": "Dendro",
+  "weaponType": "Sword",
+  "role": "Off-Field Dendro Applicator / Bloom & Aggravate Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Sword",
+      "note": "Unangefochtener Best in Slot (löst hohen ER-Bedarf)"
+    },
+    {
+      "rank": 2,
+      "name": "Sacrificial Sword",
+      "note": "Für doppelten Skill und mehr Partikel"
+    },
+    {
+      "rank": 3,
+      "name": "Sapwood Blade",
+      "note": "Beste F2P-Schmiedewaffe (ER + EM-Blatt)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Deepwood Memories",
+        "note": "Unangefochtener Best in Slot"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Dendro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate (für Favonius)",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Energy Recharge",
+      "target": "220% – 250%+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "50%+ (mit Favonius Sword)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "F2P Hyperbloom / Nilou Bloom",
+      "members": [
+        "Nilou",
+        "Traveler (Dendro)",
+        "Collei",
+        "Barbara"
+      ],
+      "note": "Stärkste Traveler-Variante für Dendro-Teams ohne Nahida."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "fischl",
+  "name": "Fischl",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Bow",
+  "role": "Off-Field Sub-DPS / Electro Battery",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Polar Star / Aqua Simulacra",
+      "note": "Beste 5★ Optionen"
+    },
+    {
+      "rank": 2,
+      "name": "The Stringless (R5)",
+      "note": "Beste 4★ Option (oft besser als viele 5★-Bögen in Aggravate)"
+    },
+    {
+      "rank": 3,
+      "name": "Alley Hunter (R5)",
+      "note": "Sehr stark in Nicht-Reaktions-Teams"
+    },
+    {
+      "rank": 4,
+      "name": "Song of Stillness (R5)",
+      "note": "Beste F2P-Schmiedewaffe"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Golden Troupe",
+        "note": "Unangefochtener Best in Slot (+70% Oz-Schaden)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Nur für reine Support-Builds"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Electro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Elemental Mastery (in Aggravate)",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.800 – 2.200+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "70% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "150% – 190%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "100 – 250 (in Aggravate)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "110% – 130%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Aggravate Core",
+      "members": [
+        "Clorinde",
+        "Fischl",
+        "Nahida",
+        "Kazuha"
+      ],
+      "note": "Fischls A4-Passiv macht in Aggravate oft mehr Schaden als der Main-DPS."
+    }
+  ]
+}

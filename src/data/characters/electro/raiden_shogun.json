@@ -1,0 +1,107 @@
+{
+  "id": "raiden_shogun",
+  "name": "Raiden Shogun",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Polearm",
+  "role": "On-Field Burst DPS / Battery / Hyperbloom Trigger",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Engulfing Lightning",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Staff of Homa / Primordial Jade Winged-Spear",
+      "note": "Starke 5★ CRIT-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "The Catch (R5)",
+      "note": "Beste F2P-Waffe für Burst-DPS"
+    },
+    {
+      "rank": 4,
+      "name": "Dragon's Bane (R5)",
+      "note": "Best in Slot für Full-EM Hyperbloom"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Unangefochtener Best in Slot für Burst-DPS"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Flower of Paradise Lost / 4x Gilded Dreams",
+        "note": "Für Full-EM Off-Field Hyperbloom"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "ATK%"
+      ],
+      "goblet": [
+        "Electro DMG%",
+        "ATK%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "Energy Recharge",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.800 – 2.200+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "70% – 80%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "140% – 180%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "220% – 270% (270% mit Engulfing Lightning)"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "950 – 1.050+ (nur Hyperbloom Build)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Raiden Hypercarry",
+      "members": [
+        "Raiden Shogun",
+        "Kujou Sara",
+        "Chevreuse",
+        "Bennett"
+      ],
+      "note": "Maximiert Raidens Initial-Slash-Schaden (besonders ab C2)."
+    },
+    {
+      "name": "Raiden National",
+      "members": [
+        "Raiden Shogun",
+        "Xiangling",
+        "Xingqiu",
+        "Bennett"
+      ],
+      "note": "Klassisches, extrem konsistentes Allround-Team."
+    }
+  ]
+}

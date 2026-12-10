@@ -1,0 +1,87 @@
+{
+  "id": "nefer",
+  "name": "Nefer",
+  "rarity": 5,
+  "element": "Dendro",
+  "weaponType": "Catalyst",
+  "role": "On-Field Lunar-Bloom Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Reliquary of Truth",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "A Thousand Floating Dreams / Kagura's Verity",
+      "note": "Starke 5★ Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Blackmarrow Lantern (R5)",
+      "note": "Beste F2P-Schmiedewaffe aus Nod-Krai"
+    },
+    {
+      "rank": 4,
+      "name": "The Widsith (R5)",
+      "note": "Beste 4★ Gacha-Option"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Night of the Sky's Unveiling",
+        "note": "Best in Slot (+30% CRIT Rate & Lunar-Reaktions-DMG)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Gilded Dreams",
+        "note": "Gute Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "Elemental Mastery",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Elemental Mastery",
+      "target": "850 – 1.100+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "65% – 70% (mit Night of the Sky's Unveiling)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "200% – 250%+"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Lunar-Bloom Hypercarry",
+      "members": [
+        "Nefer",
+        "Lauma",
+        "Columbina",
+        "Nahida"
+      ],
+      "note": "Verbraucht Verdant Dew für extrem starke Lunar-Bloom-Treffer."
+    }
+  ]
+}

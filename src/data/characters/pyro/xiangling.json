@@ -1,0 +1,108 @@
+{
+  "id": "xiangling",
+  "name": "Xiangling",
+  "rarity": 4,
+  "element": "Pyro",
+  "weaponType": "Polearm",
+  "role": "Off-Field Sub-DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Engulfing Lightning",
+      "note": "Best in Slot (löst ER-Bedarf und gibt ATK)"
+    },
+    {
+      "rank": 2,
+      "name": "Staff of the Scarlet Sands / Staff of Homa",
+      "note": "Maximaler Schaden bei ausreichend ER"
+    },
+    {
+      "rank": 3,
+      "name": "The Catch (R5)",
+      "note": "Beste F2P-Waffe (Angeln in Inazuma)"
+    },
+    {
+      "rank": 4,
+      "name": "Favonius Lance",
+      "note": "Sehr gut bei extremem Energiebedarf"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Unangefochtener Best in Slot"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Crimson Witch of Flames",
+        "note": "Nur bei niedrigem ER-Bedarf sinnvoll"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "Elemental Mastery",
+        "ATK%"
+      ],
+      "goblet": [
+        "Pyro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate / CRIT DMG",
+      "Elemental Mastery",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.500 – 1.800+ (vor Bennett-Buff)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "65% – 75%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "130% – 170%"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "150 – 300 (in Vape/Melt)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 230% (je nach Team)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Raiden National",
+      "members": [
+        "Raiden Shogun",
+        "Xiangling",
+        "Xingqiu",
+        "Bennett"
+      ],
+      "note": "Eines der zuverlässigsten und stärksten 4★-Kern-Teams."
+    },
+    {
+      "name": "Childe International",
+      "members": [
+        "Tartaglia",
+        "Xiangling",
+        "Bennett",
+        "Kazuha"
+      ],
+      "note": "Extremer AoE-Schaden durch Pyronado-Vaporize."
+    }
+  ]
+}

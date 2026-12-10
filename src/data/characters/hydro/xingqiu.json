@@ -1,0 +1,92 @@
+{
+  "id": "xingqiu",
+  "name": "Xingqiu",
+  "rarity": 4,
+  "element": "Hydro",
+  "weaponType": "Sword",
+  "role": "Off-Field Sub-DPS / Hydro Enabler",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Sacrificial Sword (R3–R5)",
+      "note": "Best in Slot für doppelten Skill und eigene Energie"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Sword",
+      "note": "Beste Option für Team-Energie und kürzere Rotationen"
+    },
+    {
+      "rank": 3,
+      "name": "Primordial Jade Cutter / Mistsplitter Reforged",
+      "note": "Maximaler Schaden in Double-Hydro-Teams (ab C6)"
+    },
+    {
+      "rank": 4,
+      "name": "Fleuve Cendre Ferryman (R5)",
+      "note": "Starke F2P-ER-Alternative"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Unangefochtener Best in Slot"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Falls niemand anderes im Team Noblesse trägt"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Hydro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate / CRIT DMG",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.600 – 1.900+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "65% – 75%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "130% – 160%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 220% (160% mit C6 / Double Hydro)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Hyperbloom Core",
+      "members": [
+        "Nahida",
+        "Xingqiu",
+        "Kuki Shinobu",
+        "Yelan"
+      ],
+      "note": "Bietet Schadensreduktion, Unterbrechungsresistenz und schnelle Hydro-Applikation."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "mualani",
+  "name": "Mualani",
+  "rarity": 5,
+  "element": "Hydro",
+  "weaponType": "Catalyst",
+  "role": "On-Field Vaporize Nuke DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Surf's Up",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Sacrificial Jade (R5)",
+      "note": "Beste 4★ Option (Vorsicht wegen CRIT-Rate-Overcap)"
+    },
+    {
+      "rank": 3,
+      "name": "Ring of Yaxche (R5)",
+      "note": "Beste F2P-Schmiedewaffe aus Natlan"
+    },
+    {
+      "rank": 4,
+      "name": "The Widsith (R5)",
+      "note": "Extrem hoher Burst-Schaden bei gutem RNG-Buff"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Obsidian Codex",
+        "note": "Best in Slot (+40% CRIT Rate)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Heart of Depth",
+        "note": "Übergangsset"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%"
+      ],
+      "goblet": [
+        "Hydro DMG%",
+        "HP%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "HP%"
+      ]
+    },
+    "substats": [
+      "CRIT DMG / CRIT Rate",
+      "HP%",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "34.000 – 40.000+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "55% – 60% (mit Obsidian Codex 4pc)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "220% – 260%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "150 – 250"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Natlan Vaporize",
+      "members": [
+        "Mualani",
+        "Mavuika",
+        "Xilonen",
+        "Nahida"
+      ],
+      "note": "Maximiert den Schaden ihrer Sharky-Bites durch Forward-Vaporize."
+    },
+    {
+      "name": "Burn-Vape F2P",
+      "members": [
+        "Mualani",
+        "Xiangling",
+        "Sucrose",
+        "Yaoyao"
+      ],
+      "note": "Burning hält die Pyro-Aura stabil auf den Gegnern."
+    }
+  ]
+}

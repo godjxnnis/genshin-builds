@@ -1,0 +1,80 @@
+{
+  "id": "yumemizuki_mizuki",
+  "name": "Yumemizuki Mizuki",
+  "rarity": 5,
+  "element": "Anemo",
+  "weaponType": "Catalyst",
+  "role": "On-Field Swirl Driver / Healer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Sunny Morning Sleep-In",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "A Thousand Floating Dreams",
+      "note": "Sehr starke 5★ EM-Alternative"
+    },
+    {
+      "rank": 3,
+      "name": "Sacrificial Fragments (R5)",
+      "note": "Beste 4★ EM-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Magic Guide (R5) / Hakushin Ring (R5)",
+      "note": "Beste F2P-Optionen (Hakushin in Taser)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Unangefochtener Best in Slot"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "Elemental Mastery"
+      ]
+    },
+    "substats": [
+      "Elemental Mastery",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Level",
+      "target": "90/90 (zwingend für Swirl-Schaden)"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "950 – 1.150+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "140% – 165%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Off-Field Taser Driver",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Furina",
+        "Fischl",
+        "Ororon"
+      ],
+      "note": "Bufft Swirl-Schaden des gesamten Teams und heilt während des Schwebens."
+    }
+  ]
+}

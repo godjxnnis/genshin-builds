@@ -1,0 +1,92 @@
+{
+  "id": "noelle",
+  "name": "Noelle",
+  "rarity": 4,
+  "element": "Geo",
+  "weaponType": "Claymore",
+  "role": "On-Field Main DPS / Healer / Shielder (C6)",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Redhorn Stonethresher",
+      "note": "Best in Slot (5★ Signature von Itto)"
+    },
+    {
+      "rank": 2,
+      "name": "Serpent Spine (R5)",
+      "note": "Beste 4★ Battle-Pass-Option"
+    },
+    {
+      "rank": 3,
+      "name": "Whiteblind (R5)",
+      "note": "Beste F2P-Schmiedewaffe"
+    },
+    {
+      "rank": 4,
+      "name": "Favonius Greatsword",
+      "note": "Für Driver-Builds in Furina-Teams"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Unangefochtener Best in Slot in Teams mit Furina"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Husk of Opulent Dreams",
+        "note": "Best in Slot ohne Furina"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "DEF%"
+      ],
+      "goblet": [
+        "Geo DMG%",
+        "DEF%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "DEF%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "DEF",
+      "target": "2.100 – 2.500+ (ab C6 skaliert Burst stark mit DEF)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "55%–64% (MH) / 75%+ (Husk)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 210%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "130% – 150% (Noelle erzeugt selbst keine Partikel)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Noelle Wet Rock (Furina)",
+      "members": [
+        "Noelle",
+        "Furina",
+        "Yelan",
+        "Xilonen"
+      ],
+      "note": "Noelle heilt das gesamte Team während ihrer Angriffe und stackt Furina mühelos."
+    }
+  ]
+}

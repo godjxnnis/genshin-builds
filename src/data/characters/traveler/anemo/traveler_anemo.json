@@ -1,0 +1,68 @@
+{
+  "id": "traveler_anemo",
+  "name": "Traveler (Anemo)",
+  "rarity": 5,
+  "element": "Anemo",
+  "weaponType": "Sword",
+  "role": "VV Shredder / Swirl Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Sword",
+      "note": "Best in Slot"
+    },
+    {
+      "rank": 2,
+      "name": "Iron Sting / Toukabou Shigure",
+      "note": "Für EM-Swirl-Builds"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Unangefochtener Best in Slot"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "Elemental Mastery"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "Elemental Mastery",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Elemental Mastery",
+      "target": "700 – 900+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "170% – 200%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Early-Game VV Support",
+      "members": [
+        "Xiangling",
+        "Xingqiu",
+        "Bennett",
+        "Traveler (Anemo)"
+      ],
+      "note": "Senkt auf C6 zusätzlich gegnerische Elementar-RES um 20%."
+    }
+  ]
+}

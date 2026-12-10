@@ -1,0 +1,67 @@
+{
+  "id": "traveler_electro",
+  "name": "Traveler (Electro)",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Sword",
+  "role": "Universal Energy Battery",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Sword",
+      "note": "Unangefochtener Best in Slot"
+    },
+    {
+      "rank": 2,
+      "name": "Sacrificial Sword",
+      "note": "Für doppelte Amulette"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Emblem of Severed Fate / 4x Noblesse Oblige",
+        "note": "Best in Slot"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Electro DMG%",
+        "HP%"
+      ],
+      "circlet": [
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Energy Recharge",
+      "target": "240% – 280%+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "50%+ (mit Favonius Sword)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Eula / Xiao Energy Battery",
+      "members": [
+        "Eula",
+        "Traveler (Electro)",
+        "Rosaria",
+        "Zhongli"
+      ],
+      "note": "Lädt energiehungrige Carries gezielt auf."
+    }
+  ]
+}

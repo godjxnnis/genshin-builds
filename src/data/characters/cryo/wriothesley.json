@@ -1,0 +1,102 @@
+{
+  "id": "wriothesley",
+  "name": "Wriothesley",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Catalyst",
+  "role": "On-Field Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Cashflow Supervision",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Tulaytullah's Remembrance",
+      "note": "Sehr starke 5★ Normal-Attack-Alternative"
+    },
+    {
+      "rank": 3,
+      "name": "The Widsith (R5)",
+      "note": "Beste 4★ Option"
+    },
+    {
+      "rank": 4,
+      "name": "Flowing Purity (R5)",
+      "note": "Beste F2P-Schmiedewaffe"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Unangefochtener Best in Slot"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Blizzard Strayer",
+        "note": "Nur in reinen Freeze-Teams sinnvoll"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Cryo DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT DMG / CRIT Rate",
+      "ATK%",
+      "Elemental Mastery (in Melt)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.000 – 2.300+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "55% – 64% (mit MH 4pc)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "200% – 240%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "100 – 200 (in Burn-Melt)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Burn-Melt Carry",
+      "members": [
+        "Wriothesley",
+        "Nahida",
+        "Bennett",
+        "Thoma"
+      ],
+      "note": "Höchstes Schadenspotenzial durch Reverse-Melt auf Charged Attacks."
+    },
+    {
+      "name": "Escoffier Freeze",
+      "members": [
+        "Wriothesley",
+        "Escoffier",
+        "Furina",
+        "Shenhe"
+      ],
+      "note": "Sehr komfortabel und stark gegen einfrierbare Gegner."
+    }
+  ]
+}

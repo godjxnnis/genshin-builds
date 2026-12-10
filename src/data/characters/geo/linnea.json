@@ -1,0 +1,93 @@
+{
+  "id": "linnea",
+  "name": "Linnea",
+  "rarity": 5,
+  "element": "Geo",
+  "weaponType": "Bow",
+  "role": "Off-Field Geo Sub-DPS / Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Golden Frostbound Oath",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Aqua Simulacra / Elegy for the End",
+      "note": "Starke 5★ Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Favonius Warbow",
+      "note": "Beste 4★ Energie-Option"
+    },
+    {
+      "rank": 4,
+      "name": "The Stringless (R5)",
+      "note": "Für Sub-DPS-Builds"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Golden Troupe",
+        "note": "Best in Slot für Off-Field-Schaden"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Silken Moon's Serenade / 4x Noblesse Oblige",
+        "note": "Für Team-Support"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "DEF%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Geo DMG%",
+        "DEF%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "DEF%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "DEF",
+      "target": "2.100 – 2.500+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "70% – 80%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 200%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "140% – 170%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Lunar-Crystallize Support",
+      "members": [
+        "Zibai",
+        "Linnea",
+        "Columbina",
+        "Illuga"
+      ],
+      "note": "Verstärkt Geo- und Lunar-Crystallize-Teams."
+    }
+  ]
+}

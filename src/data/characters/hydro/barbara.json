@@ -1,0 +1,80 @@
+{
+  "id": "barbara",
+  "name": "Barbara",
+  "rarity": 4,
+  "element": "Hydro",
+  "weaponType": "Catalyst",
+  "role": "Healer / Bloom Driver",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Thrilling Tales of Dragon Slayers (R5)",
+      "note": "Best in Slot für Support (+48% ATK-Buff)"
+    },
+    {
+      "rank": 2,
+      "name": "Prototype Amber (R5)",
+      "note": "Für extra Heilung und Energie"
+    },
+    {
+      "rank": 3,
+      "name": "Sacrificial Fragments (R5)",
+      "note": "Best in Slot als On-Field-Driver in Nilou-Bloom"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Ocean-Hued Clam",
+        "note": "Best in Slot für Heilung und passiven Schaden"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Flower of Paradise Lost",
+        "note": "Für Full-EM in Nilou-Bloom"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "HP%",
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "Healing Bonus",
+        "Elemental Mastery"
+      ]
+    },
+    "substats": [
+      "HP%",
+      "Energy Recharge",
+      "Elemental Mastery (in Bloom)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "32.000 – 40.000+ (Healer)"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "700 – 900+ (Nilou Bloom)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "F2P Nilou Bloom",
+      "members": [
+        "Nilou",
+        "Dendro Traveler",
+        "Collei",
+        "Barbara"
+      ],
+      "note": "Preiswerte Alternative zu Kokomi in Bloom-Teams."
+    }
+  ]
+}

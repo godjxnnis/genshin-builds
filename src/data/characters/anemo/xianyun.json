@@ -1,0 +1,85 @@
+{
+  "id": "xianyun",
+  "name": "Xianyun",
+  "rarity": 5,
+  "element": "Anemo",
+  "weaponType": "Catalyst",
+  "role": "Plunge Attack Enabler & Buffer / Team Healer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Crane's Echoing Call",
+      "note": "Best in Slot (Signature, massiver Plunge-Buff + Energie)"
+    },
+    {
+      "rank": 2,
+      "name": "Oathsworn Eye (R5)",
+      "note": "Beste 4★ Event-Waffe (ATK% + 48% ER)"
+    },
+    {
+      "rank": 3,
+      "name": "Favonius Codex",
+      "note": "Beste dauerhafte 4★ Option für Team-Energie"
+    },
+    {
+      "rank": 4,
+      "name": "Flowing Purity (R5) / Skyward Atlas",
+      "note": "Hohe Base-ATK für maximalen Plunge-Buff"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Best in Slot für Pyro/Hydro/Cryo/Electro Plunge-Carries"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Song of Days Past / 4x Noblesse Oblige",
+        "note": "Best in Slot für Anemo/Geo/Dendro Carries (Xiao, Gaming mit VV-Support)"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "ATK%"
+      ],
+      "circlet": [
+        "ATK%",
+        "Healing Bonus"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "ATK%",
+      "Flat ATK",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "3.500 – 4.500 (Cap für ihren Plunge-Buff liegt bei 4.500 ATK)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "160% – 200% (140% mit Signature)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Plunge Enabler",
+      "members": [
+        "Gaming",
+        "Xianyun",
+        "Furina",
+        "Bennett"
+      ],
+      "note": "Ermöglicht jedem Nahkämpfer Plunge-Spam und heilt Furinas Drain."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "kachina",
+  "name": "Kachina",
+  "rarity": 4,
+  "element": "Geo",
+  "weaponType": "Polearm",
+  "role": "Cinder City Buffer / Off-Field Geo",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Lance",
+      "note": "Best in Slot für Team-Energie"
+    },
+    {
+      "rank": 2,
+      "name": "Footprint of the Rainbow (R5)",
+      "note": "Beste F2P-DEF%-Schmiedewaffe"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Scroll of the Hero of Cinder City",
+        "note": "Unangefochtener Best in Slot (+40% Elemental DMG)"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "DEF%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Geo DMG%",
+        "DEF%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "DEF%"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate (für Favonius)",
+      "DEF%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "DEF",
+      "target": "2.000 – 2.400+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "140% – 170%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "F2P Navia / Mualani Support",
+      "members": [
+        "Navia",
+        "Kachina",
+        "Xiangling",
+        "Bennett"
+      ],
+      "note": "Gratis-Natlan-Charakter, der das 4pc Cinder City Set voll ausnutzen kann."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "emilie",
+  "name": "Emilie",
+  "rarity": 5,
+  "element": "Dendro",
+  "weaponType": "Polearm",
+  "role": "Off-Field Burning Sub-DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Lumidouce Elegy",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Calamity Queller / Staff of Homa",
+      "note": "Sehr starke 5★ Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Deathmatch (R5)",
+      "note": "Beste 4★ Battle-Pass-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Missive Windspear (R5) / Tamayuratei no Ohanashi (R5)",
+      "note": "Beste F2P-Optionen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Unfinished Reverie",
+        "note": "Unangefochtener Best in Slot (+50% DMG bei Burning)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Deepwood Memories",
+        "note": "Falls sie den Dendro-DPS allein unterstützt"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Dendro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.400+ (Cap für ihren Passiv-Bonus)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 210%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "115% – 135%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Kinich / Lyney Burning",
+      "members": [
+        "Kinich",
+        "Emilie",
+        "Xiangling",
+        "Bennett"
+      ],
+      "note": "Liefert enormen Off-Field-Dendro-Schaden ohne auf Gegner-Wellen angewiesen zu sein."
+    }
+  ]
+}

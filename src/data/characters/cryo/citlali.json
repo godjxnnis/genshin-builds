@@ -1,0 +1,93 @@
+{
+  "id": "citlali",
+  "name": "Citlali",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Catalyst",
+  "role": "Shielder / Melt & Freeze Buffer / Off-Field Cryo",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Starcaller's Watch",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Thrilling Tales of Dragon Slayers (R5)",
+      "note": "Best in Slot für Pyro/Hydro-Hypercarries (+48% ATK)"
+    },
+    {
+      "rank": 3,
+      "name": "A Thousand Floating Dreams",
+      "note": "Starke 5★ EM-Alternative"
+    },
+    {
+      "rank": 4,
+      "name": "Sacrificial Fragments (R5)",
+      "note": "Beste 4★ EM-Option für stärkere Schilde"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Scroll of the Hero of Cinder City",
+        "note": "Unangefochtener Best in Slot (+40% Elemental DMG)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Nur falls bereits ein anderer Natlan-Support Cinder City trägt"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "Elemental Mastery"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "Elemental Mastery",
+      "CRIT Rate (optional)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Elemental Mastery",
+      "target": "850 – 1.100+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "165% – 195%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Mavuika Melt Hypercarry",
+      "members": [
+        "Mavuika",
+        "Citlali",
+        "Xilonen",
+        "Bennett"
+      ],
+      "note": "Bietet Pyro/Hydro-RES-Shred, Schild, Cinder City und Melt-Setup."
+    },
+    {
+      "name": "Arlecchino Melt",
+      "members": [
+        "Arlecchino",
+        "Citlali",
+        "Bennett",
+        "Kazuha"
+      ],
+      "note": "Ermöglicht verlässliche Melt-Treffer mit eingebautem Schild."
+    }
+  ]
+}

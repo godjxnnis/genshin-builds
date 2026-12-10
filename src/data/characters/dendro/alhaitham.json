@@ -1,0 +1,92 @@
+{
+  "id": "alhaitham",
+  "name": "Alhaitham",
+  "rarity": 5,
+  "element": "Dendro",
+  "weaponType": "Sword",
+  "role": "On-Field Spread / Quickbloom Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Light of Foliar Incision",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Primordial Jade Cutter / Mistsplitter Reforged",
+      "note": "Sehr starke 5★ CRIT-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Wolf-Fang (R5)",
+      "note": "Beste 4★ Battle-Pass-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Iron Sting / Toukabou Shigure / Harbinger of Dawn (R5)",
+      "note": "Beste F2P-Optionen (Harbinger mit Schild/Heiler)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Gilded Dreams",
+        "note": "Best in Slot (wenn ein Support Deepwood trägt)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Deepwood Memories",
+        "note": "Best in Slot, falls niemand anderes Deepwood trägt"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Dendro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "Elemental Mastery",
+      "Energy Recharge",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Elemental Mastery",
+      "target": "350 – 500+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 210%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "120% – 135%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Alhaitham Quickbloom",
+      "members": [
+        "Alhaitham",
+        "Nahida",
+        "Furina",
+        "Kuki Shinobu"
+      ],
+      "note": "Höchstes Schadenspotenzial durch kombinierte Spread- und Hyperbloom-Reaktionen."
+    }
+  ]
+}

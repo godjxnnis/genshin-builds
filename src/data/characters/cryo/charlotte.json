@@ -1,0 +1,78 @@
+{
+  "id": "charlotte",
+  "name": "Charlotte",
+  "rarity": 4,
+  "element": "Cryo",
+  "weaponType": "Catalyst",
+  "role": "Team Healer / Off-Field Cryo",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Codex",
+      "note": "Best in Slot (löst ihren hohen ER-Bedarf)"
+    },
+    {
+      "rank": 2,
+      "name": "Thrilling Tales of Dragon Slayers (R5)",
+      "note": "Best in Slot für ATK-Hypercarries bei genug ER"
+    },
+    {
+      "rank": 3,
+      "name": "Prototype Amber (R5)",
+      "note": "Zusätzliche Heilung und Energie"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot als Support"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Gute Alternative mit Hold-Skill"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "ATK%"
+      ],
+      "circlet": [
+        "Healing Bonus",
+        "ATK%"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "ATK%",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.800 – 2.200+ (skaliert Heilung)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "210% – 250% (180% ab C4)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Neuvillette / Wriothesley Furina Healer",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Kazuha",
+        "Charlotte"
+      ],
+      "note": "Sofortige Team-Vollheilung für maximale Furina-Fanfare-Stacks."
+    }
+  ]
+}

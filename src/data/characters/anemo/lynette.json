@@ -1,0 +1,83 @@
+{
+  "id": "lynette",
+  "name": "Lynette",
+  "rarity": 4,
+  "element": "Anemo",
+  "weaponType": "Sword",
+  "role": "Off-Field Anemo Sub-DPS / VV Support / C6 Driver",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Sword",
+      "note": "Best in Slot für Support"
+    },
+    {
+      "rank": 2,
+      "name": "Sacrificial Sword",
+      "note": "Für doppelten Skill und mehr Partikel"
+    },
+    {
+      "rank": 3,
+      "name": "Mistsplitter Reforged / Wolf-Fang (R5)",
+      "note": "Für C6 On-Field DPS"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Best in Slot als Support"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Für C6 On-Field Carry mit Furina"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "ATK%"
+      ],
+      "goblet": [
+        "Anemo DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate / CRIT DMG",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "CRIT Rate",
+      "target": "65% – 75%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "130% – 170%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 210% (Support)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "F2P Arlecchino / Neuvillette VV",
+      "members": [
+        "Arlecchino",
+        "Xingqiu",
+        "Bennett",
+        "Lynette"
+      ],
+      "note": "Gratis-Anemo-Support mit Taunt-Burst und ATK-Buff."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "id": "kaedehara_kazuha",
+  "name": "Kaedehara Kazuha",
+  "rarity": 5,
+  "element": "Anemo",
+  "weaponType": "Sword",
+  "role": "Crowd Control / Elemental DMG Buffer / Swirl Sub-DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Freedom-Sworn",
+      "note": "Best in Slot (Signature, +16% NA/CA DMG & +20% ATK)"
+    },
+    {
+      "rank": 2,
+      "name": "Xiphos' Moonlight (R5)",
+      "note": "Beste 4★ Gacha-Waffe (EM + Team-Energy-Recharge)"
+    },
+    {
+      "rank": 3,
+      "name": "Favonius Sword",
+      "note": "Beste Allround-Option bei hohem Energiebedarf"
+    },
+    {
+      "rank": 4,
+      "name": "Iron Sting / Toukabou Shigure",
+      "note": "Beste F2P-EM-Schwerter"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Unangefochtener Best in Slot (-40% Elemental RES)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Instructor",
+        "note": "Nischen-Option für reine Reaktions-Teams"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "Elemental Mastery"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "Elemental Mastery",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Elemental Mastery",
+      "target": "900 – 1.050+ (gibt +36% bis +42% Elemental DMG Bonus)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "160% – 200% (140% ab C1)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Universeller Elementar-Support",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Kazuha",
+        "Xilonen"
+      ],
+      "note": "Einer der wertvollsten Supports für jedes Pyro/Hydro/Cryo/Electro-Team."
+    }
+  ]
+}

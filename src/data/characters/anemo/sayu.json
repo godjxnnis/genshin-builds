@@ -1,0 +1,76 @@
+{
+  "id": "sayu",
+  "name": "Sayu",
+  "rarity": 4,
+  "element": "Anemo",
+  "weaponType": "Claymore",
+  "role": "Team Healer / VV Shredder / Exploration",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Greatsword",
+      "note": "Best in Slot für Team-Energie"
+    },
+    {
+      "rank": 2,
+      "name": "Mailed Flower (R5) / Rainslasher (R5)",
+      "note": "Für C6 Full-EM Swirl/Heiler-Builds"
+    },
+    {
+      "rank": 3,
+      "name": "Skyward Pride / Wolf's Gravestone",
+      "note": "Beste 5★ Optionen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Unangefochtener Best in Slot"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Elemental Mastery",
+        "ATK%"
+      ],
+      "circlet": [
+        "Healing Bonus",
+        "Elemental Mastery"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "Elemental Mastery",
+      "ATK%",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Elemental Mastery",
+      "target": "600 – 850+ (besonders ab C6)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 220%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Furina Budget VV Healer",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Fischl",
+        "Sayu"
+      ],
+      "note": "Gute 4★-Alternative zu Jean für Furina-Teams."
+    }
+  ]
+}

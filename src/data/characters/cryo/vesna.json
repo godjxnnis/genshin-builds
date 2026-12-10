@@ -1,0 +1,91 @@
+{
+  "id": "vesna",
+  "name": "Vesna",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Polearm",
+  "role": "On-Field Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Staff of Homa / Crimson Moon's Semblance",
+      "note": "Beste 5★ CRIT-Stangenwaffen"
+    },
+    {
+      "rank": 2,
+      "name": "Primordial Jade Winged-Spear",
+      "note": "Sehr starke 5★ Alternative"
+    },
+    {
+      "rank": 3,
+      "name": "Deathmatch (R5)",
+      "note": "Beste 4★ Battle-Pass-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Blackcliff Pole / Tamayuratei no Ohanashi",
+      "note": "Beste F2P-Optionen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Blizzard Strayer",
+        "note": "Best in Slot in Freeze-Teams"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Best in Slot in Furina-Teams"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Cryo DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT DMG / CRIT Rate",
+      "ATK%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.000 – 2.400+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "40%–45% (BS) / 60% (MH)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "200% – 240%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "120% – 140%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Snezhnaya Freeze",
+      "members": [
+        "Vesna",
+        "Escoffier",
+        "Furina",
+        "Shenhe"
+      ],
+      "note": "Nutzt volle Cryo/Hydro-Synergien."
+    }
+  ]
+}

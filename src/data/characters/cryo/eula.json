@@ -1,0 +1,91 @@
+{
+  "id": "eula",
+  "name": "Eula",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Claymore",
+  "role": "On-Field Physical Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Beacon of the Reed Sea",
+      "note": "Best in Slot für konstante CRIT-Rate auf dem Burst"
+    },
+    {
+      "rank": 2,
+      "name": "Song of Broken Pines",
+      "note": "Signature-Waffe mit ATK-Speed-Buff"
+    },
+    {
+      "rank": 3,
+      "name": "Serpent Spine (R5)",
+      "note": "Beste 4★ Option (Battle Pass)"
+    },
+    {
+      "rank": 4,
+      "name": "Tidal Shadow (R5) / Snow-Tombed Starsilver",
+      "note": "Beste F2P-Schmiedewaffen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Pale Flame",
+        "note": "Unangefochtener Best in Slot"
+      },
+      {
+        "rank": 2,
+        "pieces": "2x Pale Flame + 2x Bloodstained Chivalry",
+        "note": "Konstante Alternative ohne Stack-Management"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Physical DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.000 – 2.400+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%+ (kritisch für den einen Burst-Hit)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 200%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "130% – 150%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Furina Physical Carry",
+      "members": [
+        "Eula",
+        "Raiden Shogun",
+        "Furina",
+        "Mika"
+      ],
+      "note": "Mika (besonders C6) heilt Furinas Drain und bufft Physical CRIT DMG."
+    }
+  ]
+}

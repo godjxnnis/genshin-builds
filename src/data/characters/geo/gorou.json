@@ -1,0 +1,73 @@
+{
+  "id": "gorou",
+  "name": "Gorou",
+  "rarity": 4,
+  "element": "Geo",
+  "weaponType": "Bow",
+  "role": "Dedicated DEF & Geo Buffer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Warbow",
+      "note": "Unangefochtener Best in Slot (einzige wirklich relevante Waffe)"
+    },
+    {
+      "rank": 2,
+      "name": "Elegy for the End",
+      "note": "Nur bei extrem hohen ER-Substats"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x The Exile",
+        "note": "Best in Slot um Ittos und Chioris Energiebedarf zu senken"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Noblesse Oblige / 4x Husk of Opulent Dreams",
+        "note": "5★-Alternative (DEF% erhöht C4-Heilung)"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "DEF%",
+        "Geo DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate (für Favonius)",
+      "DEF%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Energy Recharge",
+      "target": "220% – 260%"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "55% – 70% (für zuverlässige Favonius-Procs)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Mono Geo Core",
+      "members": [
+        "Arataki Itto",
+        "Gorou",
+        "Chiori",
+        "Zhongli"
+      ],
+      "note": "Benötigt 3 Geo-Charaktere im Team für volle Buffs (ab C6 +40% Geo CRIT DMG)."
+    }
+  ]
+}

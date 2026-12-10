@@ -1,0 +1,84 @@
+{
+  "id": "yaoyao",
+  "name": "Yaoyao",
+  "rarity": 4,
+  "element": "Dendro",
+  "weaponType": "Polearm",
+  "role": "Healer / Off-Field Dendro Applicator",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Lance",
+      "note": "Best in Slot für Team-Energie"
+    },
+    {
+      "rank": 2,
+      "name": "Dialogues of the Desert Sages (R5)",
+      "note": "Beste Event-Heiler-Waffe (HP% + Energie)"
+    },
+    {
+      "rank": 3,
+      "name": "Rightful Reward (R5) / Black Tassel",
+      "note": "Beste F2P HP%-Optionen"
+    },
+    {
+      "rank": 4,
+      "name": "Kitain Cross Spear (R5)",
+      "note": "Für Nilou-Bloom-Teams"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Deepwood Memories",
+        "note": "Best in Slot als alleiniger Dendro-Support"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Tenacity of the Millelith / 4x Instructor",
+        "note": "Sehr stark in Aggravate-Teams"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "HP%"
+      ],
+      "circlet": [
+        "Healing Bonus",
+        "HP%"
+      ]
+    },
+    "substats": [
+      "HP%",
+      "Energy Recharge",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "30.000 – 38.000+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "150% – 180%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Keqing Aggravate",
+      "members": [
+        "Keqing",
+        "Fischl",
+        "Yaoyao",
+        "Kazuha"
+      ],
+      "note": "Komfortable 4★-Heiler-Option für Aggravate."
+    }
+  ]
+}

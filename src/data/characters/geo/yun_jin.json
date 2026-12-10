@@ -1,0 +1,79 @@
+{
+  "id": "yun_jin",
+  "name": "Yun Jin",
+  "rarity": 4,
+  "element": "Geo",
+  "weaponType": "Polearm",
+  "role": "Normal Attack Buffer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Lance",
+      "note": "Unangefochtener Best in Slot"
+    },
+    {
+      "rank": 2,
+      "name": "Footprint of the Rainbow (R5)",
+      "note": "Beste F2P-DEF%-Schmiedewaffe aus Natlan"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Husk of Opulent Dreams",
+        "note": "Unangefochtener Best in Slot (+54% DEF)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Archaic Petra",
+        "note": "Für zusätzlichen Elemental-DMG-Buff"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "DEF%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "DEF%"
+      ],
+      "circlet": [
+        "DEF%",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "DEF%",
+      "CRIT Rate (für Favonius)",
+      "Flat DEF"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "DEF",
+      "target": "2.400 – 2.800+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "190% – 230%"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "45%+ (mit Favonius Lance)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Yoimiya / Ayato Normal Attack Hypercarry",
+      "members": [
+        "Yoimiya",
+        "Yelan",
+        "Yun Jin",
+        "Zhongli"
+      ],
+      "note": "Verstärkt Normal Attacks massiv (auf C6 +12% ATK-Speed)."
+    }
+  ]
+}

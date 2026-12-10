@@ -1,0 +1,83 @@
+{
+  "id": "bennett",
+  "name": "Bennett",
+  "rarity": 4,
+  "element": "Pyro",
+  "weaponType": "Sword",
+  "role": "Healer / ATK Buffer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Aquila Favonia / Mistsplitter Reforged",
+      "note": "Höchste Base-ATK (674) für maximalen ATK-Buff"
+    },
+    {
+      "rank": 2,
+      "name": "Skyward Blade",
+      "note": "Hohe Base-ATK (608) + 55.1% ER"
+    },
+    {
+      "rank": 3,
+      "name": "The Alley Flash",
+      "note": "Höchste Base-ATK unter 4★-Waffen (620)"
+    },
+    {
+      "rank": 4,
+      "name": "Sapwood Blade",
+      "note": "Beste F2P-Schmiedewaffe (565 Base-ATK + ER)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot in fast jedem Team"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Instructor",
+        "note": "Best in Slot in Reaktions-Teams (Vape/Melt)"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "HP%"
+      ],
+      "circlet": [
+        "Healing Bonus",
+        "HP%"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "HP%",
+      "Flat HP"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "25.000 – 32.000+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "220% – 260%+"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Universeller Hypercarry Support",
+      "members": [
+        "Arlecchino",
+        "Yelan",
+        "Bennett",
+        "Kazuha"
+      ],
+      "note": "Passt in nahezu jedes ATK-skalierende Team."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "id": "collei",
+  "name": "Collei",
+  "rarity": 4,
+  "element": "Dendro",
+  "weaponType": "Bow",
+  "role": "Off-Field Dendro Applicator / Bloom Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Elegy for the End",
+      "note": "Best in Slot für Team-Support"
+    },
+    {
+      "rank": 2,
+      "name": "Sacrificial Bow (R3–R5)",
+      "note": "Beste 4★ Option für doppelte Dendro-Applikation"
+    },
+    {
+      "rank": 3,
+      "name": "Favonius Warbow",
+      "note": "Beste F2P-Option für Team-Energie"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Deepwood Memories",
+        "note": "Best in Slot"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Instructor",
+        "note": "Sehr stark in Nilou-Bloom (wenn jemand anderes Deepwood trägt)"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "ATK%"
+      ],
+      "goblet": [
+        "Dendro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate (für Favonius)",
+      "ATK%",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 220%"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "50%+ (mit Favonius)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Nilou Superbloom",
+      "members": [
+        "Nilou",
+        "Nahida",
+        "Sangonomiya Kokomi",
+        "Collei"
+      ],
+      "note": "Schnelle Frontloaded-Dendro-Applikation für maximale Bloom-Kerne."
+    }
+  ]
+}

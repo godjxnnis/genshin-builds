@@ -1,0 +1,79 @@
+{
+  "id": "kirara",
+  "name": "Kirara",
+  "rarity": 4,
+  "element": "Dendro",
+  "weaponType": "Sword",
+  "role": "Shielder / Dendro Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Key of Khaj-Nisut",
+      "note": "Best in Slot (5★ HP% + Team-EM)"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Sword / Sacrificial Sword",
+      "note": "Beste 4★ Utility-Optionen"
+    },
+    {
+      "rank": 3,
+      "name": "Serenity's Call (R5) / Dockhand's Assistant",
+      "note": "Beste 4★ HP%-Schwerter"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Deepwood Memories",
+        "note": "Best in Slot in Spread/Bloom-Teams"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Instructor / 4x Noblesse Oblige",
+        "note": "Best in Slot in Aggravate-Teams"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%"
+      ],
+      "goblet": [
+        "HP%"
+      ],
+      "circlet": [
+        "HP%",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "HP%",
+      "Flat HP",
+      "Energy Recharge",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "35.000 – 42.000+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "130% – 160%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Clorinde / Keqing Aggravate",
+      "members": [
+        "Clorinde",
+        "Fischl",
+        "Kirara",
+        "Kazuha"
+      ],
+      "note": "Starker Schild plus +12% Elemental DMG auf C6."
+    }
+  ]
+}

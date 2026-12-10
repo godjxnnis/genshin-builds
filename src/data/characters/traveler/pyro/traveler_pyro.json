@@ -1,0 +1,81 @@
+{
+  "id": "traveler_pyro",
+  "name": "Traveler (Pyro)",
+  "rarity": 5,
+  "element": "Pyro",
+  "weaponType": "Sword",
+  "role": "Off-Field Pyro Applicator / Cinder City Buffer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Sword",
+      "note": "Best in Slot für Team-Energie"
+    },
+    {
+      "rank": 2,
+      "name": "Sacrificial Sword",
+      "note": "Für verlängerte Nightsoul-Skill-Uptime"
+    },
+    {
+      "rank": 3,
+      "name": "Freedom-Sworn",
+      "note": "Beste 5★ Support-Option"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Scroll of the Hero of Cinder City",
+        "note": "Unangefochtener Best in Slot (+40% Elemental DMG)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Obsidian Codex",
+        "note": "Für C6 On-Field Pyro Infusion DPS"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "ATK%"
+      ],
+      "goblet": [
+        "Pyro DMG%",
+        "ATK%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate (für Favonius)",
+      "ATK%",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 210%"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "55%+ (mit Favonius Sword)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Mualani / Kinich Support",
+      "members": [
+        "Mualani",
+        "Traveler (Pyro)",
+        "Xilonen",
+        "Nahida"
+      ],
+      "note": "Kostenlose Alternative zu Mavuika für Off-Field-Pyro und Cinder City."
+    }
+  ]
+}

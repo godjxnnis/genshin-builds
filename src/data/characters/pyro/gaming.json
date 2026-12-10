@@ -1,0 +1,107 @@
+{
+  "id": "gaming",
+  "name": "Gaming",
+  "rarity": 4,
+  "element": "Pyro",
+  "weaponType": "Claymore",
+  "role": "On-Field Plunge DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Fruitful Hook (R5)",
+      "note": "Best in Slot (Plunge-CRIT-Rate + DMG)"
+    },
+    {
+      "rank": 2,
+      "name": "Beacon of the Reed Sea / Verdict",
+      "note": "Beste 5★ Stat-Sticks"
+    },
+    {
+      "rank": 3,
+      "name": "Serpent Spine (R5)",
+      "note": "Sehr starke 4★ Battle-Pass-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Rainslasher (R5) / Mailed Flower (R5)",
+      "note": "Beste F2P/Gacha-4★-Optionen für Vape/Melt"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Best in Slot durch eigene HP-Mechanik"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Crimson Witch of Flames",
+        "note": "Gute Alternative, wenn CRIT Rate bereits gecappt ist"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery",
+        "ATK%"
+      ],
+      "goblet": [
+        "Pyro DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT DMG / CRIT Rate",
+      "Elemental Mastery",
+      "ATK%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.800 – 2.100+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "44% – 64% (mit MH 4pc + C6)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "180% – 220%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "200 – 300+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "120% – 140% (110% mit C4)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Premium Melt Plunge",
+      "members": [
+        "Gaming",
+        "Xianyun",
+        "Citlali",
+        "Bennett"
+      ],
+      "note": "Auf C6 auf Augenhöhe mit Top-5★-Carries."
+    },
+    {
+      "name": "Furina Vaporize Plunge",
+      "members": [
+        "Gaming",
+        "Xianyun",
+        "Furina",
+        "Bennett"
+      ],
+      "note": "Extrem hoher AoE- und Single-Target-Schaden."
+    }
+  ]
+}

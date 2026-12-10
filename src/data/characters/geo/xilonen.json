@@ -1,0 +1,85 @@
+{
+  "id": "xilonen",
+  "name": "Xilonen",
+  "rarity": 5,
+  "element": "Geo",
+  "weaponType": "Sword",
+  "role": "Universal RES Shredder / Healer / Cinder City Buffer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Peak Patrol Song",
+      "note": "Best in Slot (Signature, bis zu +25.6% All Elemental DMG für das Team)"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Sword",
+      "note": "Beste 4★ Allround-Option (löst Energie für das ganze Team)"
+    },
+    {
+      "rank": 3,
+      "name": "Flute of Ezpitzal (R5)",
+      "note": "Beste F2P-Schmiedewaffe (DEF% für Heilung und Signature-Passiv)"
+    },
+    {
+      "rank": 4,
+      "name": "Freedom-Sworn",
+      "note": "Starke 5★ Support-Alternative"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Scroll of the Hero of Cinder City",
+        "note": "Unangefochtener Best in Slot (+40% Elemental DMG)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Archaic Petra",
+        "note": "Nur falls bereits ein anderer Natlan-Charakter Cinder City trägt"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "DEF%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "DEF%"
+      ],
+      "circlet": [
+        "Healing Bonus",
+        "DEF%",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "DEF%",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "DEF",
+      "target": "2.800 – 3.400+ (3.200+ nötig für vollen Signature-Buff)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "160% – 190%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Universeller Meta-Support",
+      "members": [
+        "Mavuika",
+        "Citlali",
+        "Xilonen",
+        "Bennett"
+      ],
+      "note": "Funktioniert in jedem Team mit mindestens 2 Pyro/Hydro/Cryo/Electro-Charakteren."
+    }
+  ]
+}

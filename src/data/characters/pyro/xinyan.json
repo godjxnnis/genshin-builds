@@ -1,0 +1,90 @@
+{
+  "id": "xinyan",
+  "name": "Xinyan",
+  "rarity": 4,
+  "element": "Pyro",
+  "weaponType": "Claymore",
+  "role": "Physical Burst DPS / Shielder",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Redhorn Stonethresher",
+      "note": "Best in Slot für CRIT DMG und DEF-Skalierung"
+    },
+    {
+      "rank": 2,
+      "name": "Song of Broken Pines / Wolf's Gravestone",
+      "note": "Starke 5★ Physical/ATK-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Serpent Spine (R5)",
+      "note": "Beste 4★ DPS-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Favonius Greatsword / Sacrificial Greatsword",
+      "note": "Für Support/Schild-Builds"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "2x Pale Flame + 2x Bloodstained Chivalry",
+        "note": "Best in Slot für Physical Burst DPS"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Für reinen Schild-Support"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "DEF%"
+      ],
+      "goblet": [
+        "Physical DMG%",
+        "DEF%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "DEF%"
+      ]
+    },
+    "substats": [
+      "CRIT DMG",
+      "ATK%",
+      "Energy Recharge",
+      "DEF%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.800 – 2.200+"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "180% – 220%+ (C2 gibt 100% Burst-CRIT-Rate)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "140% – 170%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Physical Burst Quickswap",
+      "members": [
+        "Xinyan",
+        "Raiden Shogun",
+        "Rosaria",
+        "Bennett"
+      ],
+      "note": "Nutzt Superconduct und C2-Burst-Crit."
+    }
+  ]
+}

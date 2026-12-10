@@ -1,0 +1,88 @@
+{
+  "id": "sigewinne",
+  "name": "Sigewinne",
+  "rarity": 5,
+  "element": "Hydro",
+  "weaponType": "Bow",
+  "role": "Team Healer / Off-Field Skill Buffer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Silvershower Heartstrings",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Recurve Bow (R5)",
+      "note": "Beste 3★ F2P-Option (HP%-Substat)"
+    },
+    {
+      "rank": 3,
+      "name": "Sacrificial Bow",
+      "note": "Für doppelte Skill-Nutzung"
+    },
+    {
+      "rank": 4,
+      "name": "Favonius Warbow",
+      "note": "Für Team-Energie"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Song of Days Past",
+        "note": "Best in Slot für Team-Schadensbuff"
+      },
+      {
+        "rank": 2,
+        "pieces": "2x Tenacity + 2x Vourukasha's Glow",
+        "note": "Für maximale HP und Skill-Buff-Skalierung"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Ocean-Hued Clam",
+        "note": "Starke Heilungs- und AoE-Schadens-Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%"
+      ],
+      "goblet": [
+        "HP%"
+      ],
+      "circlet": [
+        "HP%",
+        "Healing Bonus"
+      ]
+    },
+    "substats": [
+      "HP%",
+      "Flat HP",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "55.000 – 65.000 (Cap für ihren Off-Field-Skill-Buff)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "110% – 140% (Support, Burst optional)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Furina Skill-Damage Core",
+      "members": [
+        "Furina",
+        "Sigewinne",
+        "Fischl",
+        "Kazuha"
+      ],
+      "note": "Bufft Off-Field-Elementalskills wie Furinas Salon-Mitglieder."
+    }
+  ]
+}

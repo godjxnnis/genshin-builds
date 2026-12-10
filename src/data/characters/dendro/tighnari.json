@@ -1,0 +1,92 @@
+{
+  "id": "tighnari",
+  "name": "Tighnari",
+  "rarity": 5,
+  "element": "Dendro",
+  "weaponType": "Bow",
+  "role": "Quickswap Spread Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Hunter's Path",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Aqua Simulacra / The First Great Magic / Polar Star",
+      "note": "Sehr starke 5★ CRIT-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Slingshot (R5)",
+      "note": "Beste F2P-Waffe (3★, schlägt alle 4★-Bögen)"
+    },
+    {
+      "rank": 4,
+      "name": "Scion of the Blazing Sun (R5)",
+      "note": "Beste 4★ Battle-Pass-Option"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Wanderer's Troupe",
+        "note": "Best in Slot (sehr leicht über Strongbox farmbar)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Gilded Dreams",
+        "note": "Gleichwertige Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery",
+        "ATK%"
+      ],
+      "goblet": [
+        "Dendro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "Elemental Mastery",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.500 – 1.800+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 200%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "350 – 500+"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Tighnari Spread Quickswap",
+      "members": [
+        "Tighnari",
+        "Yae Miko",
+        "Nahida",
+        "Zhongli"
+      ],
+      "note": "Kurze 12-Sekunden-Rotationen mit extrem hohem Single-Target-Schaden."
+    }
+  ]
+}

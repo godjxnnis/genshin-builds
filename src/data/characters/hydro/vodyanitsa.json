@@ -1,0 +1,80 @@
+{
+  "id": "vodyanitsa",
+  "name": "Vodyanitsa",
+  "rarity": 4,
+  "element": "Hydro",
+  "weaponType": "Catalyst",
+  "role": "Hydro Applicator / Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Thrilling Tales of Dragon Slayers (R5)",
+      "note": "Best in Slot für ATK-Hypercarries"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Codex",
+      "note": "Für hohen Energiebedarf im Team"
+    },
+    {
+      "rank": 3,
+      "name": "Prototype Amber (R5)",
+      "note": "F2P-Option für zusätzliche Team-Heilung"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot als Support"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Silken Moon's Serenade",
+        "note": "Starke Support-Alternative in Nod-Krai-Teams"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "HP%"
+      ],
+      "goblet": [
+        "HP%",
+        "Hydro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "HP%"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "HP%",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "28.000 – 35.000+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "190% – 230%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Snezhnaya Freeze / Lunar-Charged",
+      "members": [
+        "Vesna",
+        "Vodyanitsa",
+        "Kazuha",
+        "Layla"
+      ],
+      "note": "Solide 4★-Hydro-Option für Freeze und Lunar-Reaktionen."
+    }
+  ]
+}

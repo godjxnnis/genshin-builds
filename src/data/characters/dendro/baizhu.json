@@ -1,0 +1,84 @@
+{
+  "id": "baizhu",
+  "name": "Baizhu",
+  "rarity": 5,
+  "element": "Dendro",
+  "weaponType": "Catalyst",
+  "role": "Team Healer / Dendro Reaction Buffer / Shielder",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Prototype Amber (R5)",
+      "note": "Best in Slot für fast alle Teams (HP% + Energie + Team-Heal)"
+    },
+    {
+      "rank": 2,
+      "name": "Jadefall's Splendor",
+      "note": "Signature-Waffe (nur leicht besser als Prototype Amber)"
+    },
+    {
+      "rank": 3,
+      "name": "Favonius Codex",
+      "note": "Für zusätzlichen Team-Energie-Support"
+    },
+    {
+      "rank": 4,
+      "name": "Thrilling Tales of Dragon Slayers (R5)",
+      "note": "Für ATK-Carries bei sehr hohem ER aus Substats"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Deepwood Memories",
+        "note": "Best in Slot, falls niemand anderes Deepwood trägt"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Song of Days Past / 4x Ocean-Hued Clam",
+        "note": "Best in Slot in Furina-Teams"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "HP%"
+      ],
+      "goblet": [
+        "HP%"
+      ],
+      "circlet": [
+        "HP%",
+        "Healing Bonus"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "HP%",
+      "Flat HP"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "45.000 – 50.000 (Cap für seinen Reaktions-Buff)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 220% (160% ab C1)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Neuvillette / Cyno Furina Support",
+      "members": [
+        "Cyno",
+        "Furina",
+        "Nahida",
+        "Baizhu"
+      ],
+      "note": "Deckt Team-Heilung, Dendro-Resonanz und Unterbrechungsresistenz ab."
+    }
+  ]
+}

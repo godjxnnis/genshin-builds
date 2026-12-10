@@ -1,0 +1,107 @@
+{
+  "id": "yae_miko",
+  "name": "Yae Miko",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Catalyst",
+  "role": "Off-Field Sub-DPS / On-Field Aggravate Driver",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Kagura's Verity",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "A Thousand Floating Dreams / Skyward Atlas",
+      "note": "Starke 5★ Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "The Widsith (R5)",
+      "note": "Beste 4★ Option"
+    },
+    {
+      "rank": 4,
+      "name": "Oathsworn Eye (R5)",
+      "note": "Gute F2P-Event-Waffe (ATK% + ER)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Golden Troupe",
+        "note": "Best in Slot als Off-Field Sub-DPS"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Gilded Dreams",
+        "note": "Best in Slot als On-Field Aggravate Driver"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Electro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Elemental Mastery",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.800 – 2.200+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 210%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "100 – 250 (in Aggravate)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "110% – 145% (je nachdem ob Burst jede Rotation genutzt wird)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Tighnari Spread",
+      "members": [
+        "Tighnari",
+        "Yae Miko",
+        "Nahida",
+        "Zhongli"
+      ],
+      "note": "Perfekte Cooldown-Abstimmung für schnelles Quickswap-Gameplay."
+    },
+    {
+      "name": "Yae Aggravate",
+      "members": [
+        "Yae Miko",
+        "Fischl",
+        "Nahida",
+        "Kazuha"
+      ],
+      "note": "Extremer Einzelziel- und Multi-Target-Schaden."
+    }
+  ]
+}

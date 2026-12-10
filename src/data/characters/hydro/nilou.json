@@ -1,0 +1,83 @@
+{
+  "id": "nilou",
+  "name": "Nilou",
+  "rarity": 5,
+  "element": "Hydro",
+  "weaponType": "Sword",
+  "role": "Bountiful Core (Bloom) Enabler",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Key of Khaj-Nisut",
+      "note": "Best in Slot (Signature, einziges HP%-Schwert mit massivem Team-EM)"
+    },
+    {
+      "rank": 2,
+      "name": "Serenity's Call (R5)",
+      "note": "Beste F2P HP%-Schmiedewaffe"
+    },
+    {
+      "rank": 3,
+      "name": "Dockhand's Assistant (R5)",
+      "note": "Beste 4★ Gacha-HP%-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Iron Sting / Xiphos' Moonlight",
+      "note": "Fallback-EM-Schwerter"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "2x Tenacity of the Millelith + 2x Vourukasha's Glow",
+        "note": "Unangefochtener Best in Slot (+40% HP)"
+      },
+      {
+        "rank": 2,
+        "pieces": "2x Tenacity + 2x Wanderer's Troupe",
+        "note": "Gute Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%"
+      ],
+      "goblet": [
+        "HP%"
+      ],
+      "circlet": [
+        "HP%"
+      ]
+    },
+    "substats": [
+      "HP%",
+      "Flat HP",
+      "Elemental Mastery",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "65.000 – 74.444 (Cap für ihren Passiv-Buff)"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "200 – 400+"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Nilou Bountiful Bloom",
+      "members": [
+        "Nilou",
+        "Nahida",
+        "Sangonomiya Kokomi",
+        "Lauma"
+      ],
+      "note": "Erfordert ausschließlich Hydro- und Dendro-Charaktere im Team."
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "escoffier",
+  "name": "Escoffier",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Polearm",
+  "role": "Off-Field Sub-DPS / Healer / Freeze Shredder",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Symphonist of Scents",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Staff of Homa / Calamity Queller",
+      "note": "Sehr starke 5★ ATK/CRIT-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Deathmatch (R5)",
+      "note": "Beste 4★ Option (Battle Pass)"
+    },
+    {
+      "rank": 4,
+      "name": "Favonius Lance / Tamayuratei no Ohanashi",
+      "note": "Beste F2P-Optionen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Golden Troupe",
+        "note": "Best in Slot für maximalen Off-Field-Skill-Schaden"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Gute Team-Buff-Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Cryo DMG%",
+        "ATK%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.000 – 2.400+ (skaliert Heilung und Schaden)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 200%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "135% – 165%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Skirk Freeze Meta",
+      "members": [
+        "Skirk",
+        "Escoffier",
+        "Furina",
+        "Yelan"
+      ],
+      "note": "Senkt Cryo- & Hydro-RES um bis zu 55% in reinen Freeze-Teams."
+    },
+    {
+      "name": "Ayaka Revival Freeze",
+      "members": [
+        "Kamisato Ayaka",
+        "Escoffier",
+        "Furina",
+        "Shenhe"
+      ],
+      "note": "Heilt Furinas HP-Drain und liefert hohen Sub-DPS-Schaden."
+    }
+  ]
+}

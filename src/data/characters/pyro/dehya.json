@@ -1,0 +1,108 @@
+{
+  "id": "dehya",
+  "name": "Dehya",
+  "rarity": 5,
+  "element": "Pyro",
+  "weaponType": "Claymore",
+  "role": "Defensive Utility / Off-Field Pyro / Burst DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Beacon of the Reed Sea",
+      "note": "Best in Slot für persönlichen Schaden"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Greatsword",
+      "note": "Best in Slot als Support / Energie-Batterie"
+    },
+    {
+      "rank": 3,
+      "name": "Sacrificial Greatsword",
+      "note": "Für 100% Uptime des Elementalskills"
+    },
+    {
+      "rank": 4,
+      "name": "Mailed Flower (R5)",
+      "note": "Beste Option für Burgeon-Builds"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Best in Slot als Support"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Best in Slot als Burst DPS (ab C1/C2)"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Flower of Paradise Lost",
+        "note": "Für Full-EM Burgeon"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%",
+        "Energy Recharge",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "HP%",
+        "Pyro DMG%",
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "HP%",
+        "CRIT Rate",
+        "Elemental Mastery"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "HP%",
+      "CRIT Rate / CRIT DMG",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "35.000 – 45.000+ (Support)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 220% (Burst DPS)"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "800 – 1.000+ (Burgeon)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Neuvillette Vape/Burn",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Kazuha",
+        "Dehya"
+      ],
+      "note": "Bietet Unterbrechungsresistenz und gelegentliche Vapes."
+    },
+    {
+      "name": "Ganyu Burn-Melt",
+      "members": [
+        "Ganyu",
+        "Nahida",
+        "Bennett",
+        "Dehya"
+      ],
+      "note": "Hält Burning-Aura stabil für Ganyus Charged Shots."
+    }
+  ]
+}

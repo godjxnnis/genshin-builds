@@ -1,0 +1,75 @@
+{
+  "id": "jean",
+  "name": "Jean",
+  "rarity": 5,
+  "element": "Anemo",
+  "weaponType": "Sword",
+  "role": "Team Healer / VV Shredder / Sunfire Enabler",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Sword",
+      "note": "Best in Slot für Team-Energie"
+    },
+    {
+      "rank": 2,
+      "name": "Amenoma Kageuchi (R5)",
+      "note": "Beste F2P-Schmiedewaffe (löst ER-Bedarf)"
+    },
+    {
+      "rank": 3,
+      "name": "Freedom-Sworn",
+      "note": "Beste 5★ Support-Option"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Unangefochtener Best in Slot"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "ATK%"
+      ],
+      "goblet": [
+        "ATK%",
+        "Anemo DMG%"
+      ],
+      "circlet": [
+        "Healing Bonus",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "ATK%",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.800 – 2.200+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 210%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Furina VV Healer",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Jean",
+        "Fischl"
+      ],
+      "note": "Kombiniert VV-RES-Shred und Team-Vollheilung in einem Slot."
+    }
+  ]
+}

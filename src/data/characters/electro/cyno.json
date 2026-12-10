@@ -1,0 +1,97 @@
+{
+  "id": "cyno",
+  "name": "Cyno",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Polearm",
+  "role": "On-Field Quickbloom Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Staff of the Scarlet Sands",
+      "note": "Best in Slot (Signature, massiver Vorsprung)"
+    },
+    {
+      "rank": 2,
+      "name": "Staff of Homa / Primordial Jade Winged-Spear",
+      "note": "Starke 5★ Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Ballad of the Fjords (R5) / Deathmatch (R5)",
+      "note": "Beste 4★ Battle-Pass-Optionen"
+    },
+    {
+      "rank": 4,
+      "name": "White Tassel (R5)",
+      "note": "Beste F2P-Option"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Thundering Fury",
+        "note": "Best in Slot für häufigere Skills und geringeren ER-Bedarf"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Gilded Dreams",
+        "note": "Fast gleichwertig, besonders mit Signature-Waffe"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery",
+        "ATK%"
+      ],
+      "goblet": [
+        "Electro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "Elemental Mastery",
+      "Energy Recharge",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.500 – 1.800+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 210%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "300 – 450+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "120% – 140%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Cyno Premium Quickbloom",
+      "members": [
+        "Cyno",
+        "Furina",
+        "Nahida",
+        "Baizhu"
+      ],
+      "note": "Löst alle Multi-Wave- und Energie-Probleme perfekt."
+    }
+  ]
+}

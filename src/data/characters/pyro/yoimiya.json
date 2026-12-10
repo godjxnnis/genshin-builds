@@ -1,0 +1,102 @@
+{
+  "id": "yoimiya",
+  "name": "Yoimiya",
+  "rarity": 5,
+  "element": "Pyro",
+  "weaponType": "Bow",
+  "role": "On-Field Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Thundering Pulse",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Aqua Simulacra",
+      "note": "Sehr starke 5★ Alternative"
+    },
+    {
+      "rank": 3,
+      "name": "Rust (R5)",
+      "note": "Beste 4★ Option, oft besser als 5★-Bögen"
+    },
+    {
+      "rank": 4,
+      "name": "Slingshot (R5)",
+      "note": "Überraschend starke 3★ F2P-Option mit Bennett"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Shimenawa's Reminiscence",
+        "note": "Best in Slot für Normal-Attack-Schaden"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Crimson Witch of Flames",
+        "note": "Gut für Vaporize und regelmäßige Bursts"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Pyro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Elemental Mastery (in Vape)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.000 – 2.400+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%+"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 200%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "100 – 200 (in Vaporize)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Double Hydro Vape",
+      "members": [
+        "Yoimiya",
+        "Yelan",
+        "Xingqiu",
+        "Zhongli"
+      ],
+      "note": "Unterbrechungsresistenz ist entscheidend für ihre N5-Kombo."
+    },
+    {
+      "name": "Overvape",
+      "members": [
+        "Yoimiya",
+        "Yelan",
+        "Fischl",
+        "Bennett"
+      ],
+      "note": "Kombiniert Vaporize und Overload gegen Bosse."
+    }
+  ]
+}

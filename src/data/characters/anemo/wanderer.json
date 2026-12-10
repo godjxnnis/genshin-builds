@@ -1,0 +1,87 @@
+{
+  "id": "wanderer",
+  "name": "Wanderer",
+  "rarity": 5,
+  "element": "Anemo",
+  "weaponType": "Catalyst",
+  "role": "On-Field Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Tulaytullah's Remembrance",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Cashflow Supervision / Lost Prayer",
+      "note": "Sehr starke 5★ Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "The Widsith (R5)",
+      "note": "Beste 4★ Option"
+    },
+    {
+      "rank": 4,
+      "name": "Flowing Purity (R5)",
+      "note": "Beste F2P-Schmiedewaffe"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Desert Pavilion Chronicle",
+        "note": "Best in Slot (ATK Speed + Normal Attack DMG)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Best in Slot in Teams mit Furina"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Anemo DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Energy Recharge (nur ab C2)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.000 – 2.400+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85% (55–64% mit MH)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "180% – 230%+"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Wanderer Hypercarry",
+      "members": [
+        "Wanderer",
+        "Faruzan",
+        "Bennett",
+        "Layla"
+      ],
+      "note": "Schild verhindert lästiges Zurückstoßen in der Luft."
+    }
+  ]
+}

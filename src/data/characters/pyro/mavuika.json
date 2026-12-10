@@ -1,0 +1,106 @@
+{
+  "id": "mavuika",
+  "name": "Mavuika",
+  "rarity": 5,
+  "element": "Pyro",
+  "weaponType": "Claymore",
+  "role": "On-Field Main DPS / Off-Field Sub-DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "A Thousand Blazing Suns",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Beacon of the Reed Sea",
+      "note": "Sehr starke 5★ CRIT-Alternative"
+    },
+    {
+      "rank": 3,
+      "name": "Serpent Spine (R5)",
+      "note": "Beste 4★ Option (Battle Pass)"
+    },
+    {
+      "rank": 4,
+      "name": "Tidal Shadow (R5) / Mailed Flower (R5)",
+      "note": "Beste F2P-Optionen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Obsidian Codex",
+        "note": "Best in Slot als On-Field Main DPS"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Scroll of the Hero of Cinder City",
+        "note": "Best in Slot als Off-Field Support/Sub-DPS"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Pyro DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.100 – 2.500+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "55% – 60% (mit Obsidian Codex 4pc)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "180% – 230%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "100 – 250 (Melt/Vape)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "0% (nutzt Fighting Spirit statt Energie)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Natlan Melt Hypercarry",
+      "members": [
+        "Mavuika",
+        "Citlali",
+        "Xilonen",
+        "Bennett"
+      ],
+      "note": "Stärkstes Meta-Team für maximale Burst- und Charged-Attack-Zahlen."
+    },
+    {
+      "name": "Double Hydro Vaporize",
+      "members": [
+        "Mavuika",
+        "Furina",
+        "Yelan",
+        "Xilonen"
+      ],
+      "note": "Konstante Hydro-Aura für verlässliche Verdampfen-Reaktionen."
+    }
+  ]
+}

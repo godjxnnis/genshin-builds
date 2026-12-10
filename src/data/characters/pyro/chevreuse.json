@@ -1,0 +1,94 @@
+{
+  "id": "chevreuse",
+  "name": "Chevreuse",
+  "rarity": 4,
+  "element": "Pyro",
+  "weaponType": "Polearm",
+  "role": "Overload Support / Healer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Dialogues of the Desert Sages (R5)",
+      "note": "Best in Slot Event-Waffe (HP% + Energie)"
+    },
+    {
+      "rank": 2,
+      "name": "Black Tassel (R5)",
+      "note": "Beste 3★ F2P-Option um leicht 40.000 HP zu erreichen"
+    },
+    {
+      "rank": 3,
+      "name": "Rightful Reward (R5)",
+      "note": "Sehr gute Fontaine-Schmiedewaffe (HP% + Energie)"
+    },
+    {
+      "rank": 4,
+      "name": "Favonius Lance",
+      "note": "Für Team-Energie (benötigt CRIT Rate)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot für zusätzlichen +20% ATK-Buff"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Song of Days Past",
+        "note": "Gute Alternative, falls bereits jemand Noblesse trägt"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%"
+      ],
+      "goblet": [
+        "HP%"
+      ],
+      "circlet": [
+        "HP%",
+        "Healing Bonus"
+      ]
+    },
+    "substats": [
+      "HP%",
+      "Energy Recharge",
+      "Flat HP",
+      "CRIT Rate (nur mit Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "40.000 (Maximum für ihren +40% ATK-Passivbuff)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "150% – 180%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Raiden Overload",
+      "members": [
+        "Raiden Shogun",
+        "Sara",
+        "Chevreuse",
+        "Bennett"
+      ],
+      "note": "Ersetzt Kazuha in reinen Pyro/Electro-Teams."
+    },
+    {
+      "name": "Clorinde Overload",
+      "members": [
+        "Clorinde",
+        "Fischl",
+        "Chevreuse",
+        "Thoma"
+      ],
+      "note": "Extrem starkes und flüssiges Aggravate-freies Team."
+    }
+  ]
+}

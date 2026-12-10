@@ -1,0 +1,101 @@
+{
+  "id": "skirk",
+  "name": "Skirk",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Sword",
+  "role": "On-Field Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Azurelight",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Mistsplitter Reforged / Haran Geppaku Futsu",
+      "note": "Sehr starke 5★ CRIT-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "The Black Sword (R5)",
+      "note": "Beste 4★ Option (Battle Pass)"
+    },
+    {
+      "rank": 4,
+      "name": "Finale of the Deep (R5) / Calamity of Eshu (R5)",
+      "note": "Beste F2P-Optionen (Calamity mit Schild)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Finale of the Deep Galleries",
+        "note": "Best in Slot für Normal-Attack- & Burst-Schaden"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Nahezu gleichwertig in Teams mit Furina"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Cryo DMG%",
+        "ATK%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.100 – 2.500+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85% (55–64% mit MH)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "200% – 250%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "0% (nutzt Serpent's Subtlety statt Energie)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Skirk Freeze Premium",
+      "members": [
+        "Skirk",
+        "Escoffier",
+        "Furina",
+        "Shenhe"
+      ],
+      "note": "Reines Cryo/Hydro-Team für maximale Passiv-Stacks."
+    },
+    {
+      "name": "Skirk Shielded F2P",
+      "members": [
+        "Skirk",
+        "Xingqiu",
+        "Layla",
+        "Yelan"
+      ],
+      "note": "Aktiviert Calamity of Eshu und bietet volle Unterbrechungsresistenz."
+    }
+  ]
+}

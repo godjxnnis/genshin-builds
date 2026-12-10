@@ -1,0 +1,93 @@
+{
+  "id": "yelan",
+  "name": "Yelan",
+  "rarity": 5,
+  "element": "Hydro",
+  "weaponType": "Bow",
+  "role": "Off-Field Sub-DPS / Hydro Enabler",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Aqua Simulacra",
+      "note": "Best in Slot (Signature, bei ausreichend ER)"
+    },
+    {
+      "rank": 2,
+      "name": "Elegy for the End",
+      "note": "Best in Slot für Team-Support (EM + ATK-Buff)"
+    },
+    {
+      "rank": 3,
+      "name": "Favonius Warbow",
+      "note": "Beste 4★ Allround-Option (löst ER komplett)"
+    },
+    {
+      "rank": 4,
+      "name": "Slingshot (R5)",
+      "note": "Starke 3★ CRIT-Option bei niedrigem ER-Bedarf"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Unangefochtener Best in Slot"
+      },
+      {
+        "rank": 2,
+        "pieces": "2x Tenacity + 2x Heart of Depth",
+        "note": "Nur übergangsweise"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Hydro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG",
+        "HP%"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate / CRIT DMG",
+      "HP%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "30.000 – 36.000+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "70% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "150% – 210%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "160% – 210% (140% ab C1)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Double Hydro Core",
+      "members": [
+        "Hu Tao",
+        "Yelan",
+        "Xingqiu",
+        "Zhongli"
+      ],
+      "note": "Der goldene Standard für Single-Target-Hydro-Applikation."
+    }
+  ]
+}

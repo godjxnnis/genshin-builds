@@ -1,0 +1,96 @@
+{
+  "id": "tartaglia",
+  "name": "Tartaglia",
+  "rarity": 5,
+  "element": "Hydro",
+  "weaponType": "Bow",
+  "role": "On-Field Hydro Enabler / Nuke DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Polar Star",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Aqua Simulacra / Thundering Pulse",
+      "note": "Sehr starke 5★ Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "The Viridescent Hunt (R5)",
+      "note": "Beste 4★ Option (Battle Pass, gruppiert Gegner für Riptide)"
+    },
+    {
+      "rank": 4,
+      "name": "Rust (R5) / Stringless (R5)",
+      "note": "Gute 4★ Gacha-Optionen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Nymph's Dream",
+        "note": "Best in Slot für Gesamtschaden"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Heart of Depth",
+        "note": "Fast gleichwertige und leicht farmbare Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Hydro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Elemental Mastery",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.900 – 2.200+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 200%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "80 – 150 (für Burst-Vape)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "115% – 130%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Childe International",
+      "members": [
+        "Tartaglia",
+        "Xiangling",
+        "Bennett",
+        "Kazuha"
+      ],
+      "note": "Eines der zeitlosesten Meta-Teams für AoE-Content."
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "kaveh",
+  "name": "Kaveh",
+  "rarity": 4,
+  "element": "Dendro",
+  "weaponType": "Claymore",
+  "role": "On-Field Bloom Driver / Shatterbloom DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Greatsword",
+      "note": "Best in Slot (löst seinen enormen ER-Bedarf)"
+    },
+    {
+      "rank": 2,
+      "name": "Mailed Flower (R5) / Forest Regalia (R5)",
+      "note": "Beste F2P/Event-Optionen für EM und Energie"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Deepwood Memories",
+        "note": "Best in Slot als Solo-Dendro"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Flower of Paradise Lost / 4x Ocean-Hued Clam",
+        "note": "In Nilou-Bloom-Teams"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "Elemental Mastery",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "Elemental Mastery",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Elemental Mastery",
+      "target": "700 – 900+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "200% – 240%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Kaveh Shatterbloom",
+      "members": [
+        "Kaveh",
+        "Xingqiu",
+        "Yelan",
+        "Kaeya"
+      ],
+      "note": "Heilt sich selbst durch Bloom-Explosionen."
+    }
+  ]
+}

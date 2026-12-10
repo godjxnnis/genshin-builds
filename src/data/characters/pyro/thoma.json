@@ -1,0 +1,104 @@
+{
+  "id": "thoma",
+  "name": "Thoma",
+  "rarity": 4,
+  "element": "Pyro",
+  "weaponType": "Polearm",
+  "role": "Shielder / Burgeon Trigger",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Kitain Cross Spear (R5)",
+      "note": "Best in Slot für Burgeon (EM + Energie)"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Lance",
+      "note": "Best in Slot für Shield-Support"
+    },
+    {
+      "rank": 3,
+      "name": "Dragon's Bane (R5)",
+      "note": "Maximaler EM-Wert für Burgeon bei hohem ER-Roll"
+    },
+    {
+      "rank": 4,
+      "name": "Rightful Reward / Black Tassel",
+      "note": "Für reine HP-Schild-Builds"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Flower of Paradise Lost",
+        "note": "Best in Slot für Burgeon"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Gilded Dreams",
+        "note": "Fast gleichwertige Burgeon-Alternative"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Noblesse Oblige / 2pc Emblem + 2pc Tenacity",
+        "note": "Für Schild-Support"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Elemental Mastery",
+        "HP%"
+      ],
+      "circlet": [
+        "Elemental Mastery",
+        "HP%"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "Elemental Mastery",
+      "HP%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "28.000 – 35.000+ (Shield Build)"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "850 – 1.000+ (Burgeon Build)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 220% (160%+ mit C4)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Nahida Burgeon",
+      "members": [
+        "Nahida",
+        "Xingqiu",
+        "Thoma",
+        "Baizhu"
+      ],
+      "note": "Starker AoE-Dendro-Teamschaden mit integriertem Schild."
+    },
+    {
+      "name": "Wanderer Hypercarry",
+      "members": [
+        "Wanderer",
+        "Faruzan",
+        "Bennett",
+        "Thoma"
+      ],
+      "note": "Aktiviert Pyro-Resonanz und schützt Wanderer in der Luft."
+    }
+  ]
+}

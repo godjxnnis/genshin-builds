@@ -1,0 +1,103 @@
+{
+  "id": "durin",
+  "name": "Durin",
+  "rarity": 5,
+  "element": "Pyro",
+  "weaponType": "Sword",
+  "role": "Off-Field Sub-DPS / Pyro Enabler",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Athame Artis",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Mistsplitter Reforged / Primordial Jade Cutter",
+      "note": "Starke 5★ CRIT-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "Wolf-Fang (R5)",
+      "note": "Beste 4★ Option (Battle Pass)"
+    },
+    {
+      "rank": 4,
+      "name": "Favonius Sword / Fleuve Cendre Ferryman",
+      "note": "Beste F2P-Optionen für Energie"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Best in Slot für Off-Field Burst-Schaden"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Starke Team-Support-Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "ATK%"
+      ],
+      "goblet": [
+        "Pyro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.800 – 2.200+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "70% – 80%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "150% – 190%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "170% – 200%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Reverse Melt Carry",
+      "members": [
+        "Wriothesley",
+        "Durin",
+        "Xilonen",
+        "Bennett"
+      ],
+      "note": "Konstante Off-Field-Pyro-Applikation ohne Nahbereichs-Zwang."
+    },
+    {
+      "name": "Forward Vaporize",
+      "members": [
+        "Mualani",
+        "Durin",
+        "Xilonen",
+        "Nahida"
+      ],
+      "note": "Ermöglicht verlässliche Pyro-Auren für Hydro-Nukes."
+    }
+  ]
+}

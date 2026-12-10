@@ -1,0 +1,86 @@
+{
+  "id": "amber",
+  "name": "Amber",
+  "rarity": 4,
+  "element": "Pyro",
+  "weaponType": "Bow",
+  "role": "Pyro Enabler / Burst Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Elegy for the End",
+      "note": "Best in Slot für Support (EM + ATK-Buff)"
+    },
+    {
+      "rank": 2,
+      "name": "The First Great Magic / Aqua Simulacra",
+      "note": "Beste Optionen für Charged-Shot-DPS"
+    },
+    {
+      "rank": 3,
+      "name": "Favonius Warbow",
+      "note": "Beste 4★ Support-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Sharpshooter's Oath (R5)",
+      "note": "Beste 3★ F2P-Option für Weakspot-Sniping"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Instructor",
+        "note": "Best in Slot als Support in Hu Tao / Melt Teams"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Gute Alternative, wenn Instructor bereits vergeben ist"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "ATK%"
+      ],
+      "goblet": [
+        "Pyro DMG%",
+        "HP%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate (für Favonius)",
+      "CRIT DMG",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Energy Recharge",
+      "target": "200% – 240% (Support)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "50%+ (mit Favonius)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Hu Tao Elegy VV Vape",
+      "members": [
+        "Hu Tao",
+        "Xingqiu",
+        "Kazuha",
+        "Amber"
+      ],
+      "note": "Schneller 40-Energie-Burst für Pyro-Swirl und Elegy-Buff."
+    }
+  ]
+}

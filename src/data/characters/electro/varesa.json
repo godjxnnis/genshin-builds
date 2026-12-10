@@ -1,0 +1,101 @@
+{
+  "id": "varesa",
+  "name": "Varesa",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Catalyst",
+  "role": "On-Field Plunge Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Vivid Notions",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Kagura's Verity / Lost Prayer",
+      "note": "Starke 5★ CRIT-Alternativen"
+    },
+    {
+      "rank": 3,
+      "name": "The Widsith (R5)",
+      "note": "Beste 4★ Option"
+    },
+    {
+      "rank": 4,
+      "name": "Flowing Purity (R5)",
+      "note": "Beste F2P-Schmiedewaffe"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Long Night's Oath",
+        "note": "Best in Slot für Plunge-Angriffe (+100% Plunge DMG)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Obsidian Codex",
+        "note": "Sehr starke CRIT-Rate-Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Electro DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.100 – 2.500+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85% (55–60% mit Obsidian)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "190% – 240%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "115% – 130%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Overload Plunge",
+      "members": [
+        "Varesa",
+        "Iansan",
+        "Chevreuse",
+        "Mavuika"
+      ],
+      "note": "Extrem hoher Plunge-Schaden ohne auf Xianyun angewiesen zu sein."
+    },
+    {
+      "name": "Hypercarry Plunge",
+      "members": [
+        "Varesa",
+        "Xianyun",
+        "Furina",
+        "Iansan"
+      ],
+      "note": "Maximiert Plunge-Multiplikatoren und Team-Buffs."
+    }
+  ]
+}

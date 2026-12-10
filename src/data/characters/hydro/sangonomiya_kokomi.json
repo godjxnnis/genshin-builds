@@ -1,0 +1,106 @@
+{
+  "id": "sangonomiya_kokomi",
+  "name": "Sangonomiya Kokomi",
+  "rarity": 5,
+  "element": "Hydro",
+  "weaponType": "Catalyst",
+  "role": "Healer / Hydro Applicator / Bloom Driver",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Thrilling Tales of Dragon Slayers (R5)",
+      "note": "Best in Slot für Freeze-Support (+48% ATK-Buff)"
+    },
+    {
+      "rank": 2,
+      "name": "Everlasting Moonglow",
+      "note": "Signature-Waffe für On-Field-Driver-Builds"
+    },
+    {
+      "rank": 3,
+      "name": "Sacrificial Fragments (R5)",
+      "note": "Best in Slot für Nilou-Bloom-Teams"
+    },
+    {
+      "rank": 4,
+      "name": "Prototype Amber (R5)",
+      "note": "Beste F2P-Option für On-Field-Heilung und Energie"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Best in Slot in Freeze-Teams"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Ocean-Hued Clam",
+        "note": "Best in Slot als On-Field-Driver (Mono Hydro / Taser)"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Flower of Paradise Lost",
+        "note": "Für Full-EM in Nilou-Bloom"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%",
+        "Energy Recharge",
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "HP%",
+        "Hydro DMG%",
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "Healing Bonus",
+        "Elemental Mastery"
+      ]
+    },
+    "substats": [
+      "HP%",
+      "Energy Recharge",
+      "Elemental Mastery (in Bloom)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "36.000 – 44.000+ (Support/Driver)"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "700 – 950+ (Nilou Bloom)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "160% – 200%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Nilou Superbloom",
+      "members": [
+        "Nilou",
+        "Nahida",
+        "Sangonomiya Kokomi",
+        "Collei"
+      ],
+      "note": "Eines der besten AoE-Teams im Spiel."
+    },
+    {
+      "name": "Ayaka Freeze",
+      "members": [
+        "Kamisato Ayaka",
+        "Shenhe",
+        "Kazuha",
+        "Sangonomiya Kokomi"
+      ],
+      "note": "Bietet Heilung, Hydro-Aura und TTDS-Buff in einem Slot."
+    }
+  ]
+}

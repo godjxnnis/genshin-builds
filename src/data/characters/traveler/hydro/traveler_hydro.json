@@ -1,0 +1,68 @@
+{
+  "id": "traveler_hydro",
+  "name": "Traveler (Hydro)",
+  "rarity": 5,
+  "element": "Hydro",
+  "weaponType": "Sword",
+  "role": "Sourcewater Droplet Generator / Off-Field Hydro",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Sword",
+      "note": "Unangefochtener Best in Slot"
+    },
+    {
+      "rank": 2,
+      "name": "Sacrificial Sword",
+      "note": "Für mehr Sourcewater Droplets"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige / 4x Emblem of Severed Fate",
+        "note": "Best in Slot"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Hydro DMG%",
+        "HP%"
+      ],
+      "circlet": [
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate (für Favonius)",
+      "HP%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Energy Recharge",
+      "target": "220% – 250%+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "50%+ (mit Favonius Sword)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Neuvillette Droplet Support",
+      "members": [
+        "Neuvillette",
+        "Traveler (Hydro)",
+        "Kazuha",
+        "Layla"
+      ],
+      "note": "Erzeugt Sourcewater Droplets, die Neuvillette für schnelle Charged Attacks absorbieren kann."
+    }
+  ]
+}

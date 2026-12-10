@@ -1,0 +1,83 @@
+{
+  "id": "mitya",
+  "name": "Mitya",
+  "rarity": 4,
+  "element": "Cryo",
+  "weaponType": "Bow",
+  "role": "Off-Field Cryo Sub-DPS / Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Elegy for the End",
+      "note": "Best in Slot für Team-Buffs"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Warbow",
+      "note": "Beste 4★ Support-Option"
+    },
+    {
+      "rank": 3,
+      "name": "The Stringless (R5)",
+      "note": "Für Melt-Sub-DPS-Schaden"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot als Support"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Emblem of Severed Fate",
+        "note": "Für persönlichen Sub-DPS-Schaden"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "ATK%"
+      ],
+      "goblet": [
+        "Cryo DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate / CRIT DMG",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.600 – 1.900+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "60% – 70%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "170% – 200%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Snezhnaya Freeze / Melt",
+      "members": [
+        "Vesna",
+        "Mitya",
+        "Furina",
+        "Escoffier"
+      ],
+      "note": "Solider Cryo-Sub-DPS und Partikel-Generator."
+    }
+  ]
+}

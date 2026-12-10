@@ -1,0 +1,87 @@
+{
+  "id": "arataki_itto",
+  "name": "Arataki Itto",
+  "rarity": 5,
+  "element": "Geo",
+  "weaponType": "Claymore",
+  "role": "On-Field Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Redhorn Stonethresher",
+      "note": "Best in Slot (Signature, riesiger Vorsprung)"
+    },
+    {
+      "rank": 2,
+      "name": "Serpent Spine (R5)",
+      "note": "Beste 4★ Battle-Pass-Option (besser als andere 5★-Waffen)"
+    },
+    {
+      "rank": 3,
+      "name": "Whiteblind (R5)",
+      "note": "Beste F2P-Schmiedewaffe"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Husk of Opulent Dreams",
+        "note": "Unangefochtener Best in Slot"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Best in Slot in Teams mit Furina"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "DEF%"
+      ],
+      "goblet": [
+        "Geo DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "DEF%",
+      "Energy Recharge",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "DEF",
+      "target": "2.300 – 2.700+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85% (55–64% mit MH)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "180% – 230%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "120% – 135%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Mono Geo",
+      "members": [
+        "Arataki Itto",
+        "Gorou",
+        "Chiori",
+        "Zhongli"
+      ],
+      "note": "Maximiert Gorous 3-Geo-Buffs und die Energie-Generierung."
+    }
+  ]
+}

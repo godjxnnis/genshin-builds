@@ -1,0 +1,102 @@
+{
+  "id": "diluc",
+  "name": "Diluc",
+  "rarity": 5,
+  "element": "Pyro",
+  "weaponType": "Claymore",
+  "role": "On-Field Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Beacon of the Reed Sea",
+      "note": "Best in Slot für CRIT-Statistik"
+    },
+    {
+      "rank": 2,
+      "name": "Wolf's Gravestone",
+      "note": "Klassische Signature-Alternative mit Team-ATK-Buff"
+    },
+    {
+      "rank": 3,
+      "name": "Serpent Spine (R5)",
+      "note": "Beste 4★ Option (Battle Pass)"
+    },
+    {
+      "rank": 4,
+      "name": "Rainslasher (R5) / Mailed Flower (R5)",
+      "note": "Sehr stark in Vaporize/Melt"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Crimson Witch of Flames",
+        "note": "Best in Slot (nutzt alle 3 Stacks)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Best in Slot mit Furina + Xianyun"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery",
+        "ATK%"
+      ],
+      "goblet": [
+        "Pyro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "Elemental Mastery",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.900 – 2.300+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "70% – 80%+"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "150% – 190%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "150 – 250"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Xianyun Plunge Vape",
+      "members": [
+        "Diluc",
+        "Xianyun",
+        "Furina",
+        "Bennett"
+      ],
+      "note": "Nutzt Dilucs extrem hohen Plunge-Multiplikator."
+    },
+    {
+      "name": "Classic Vaporize",
+      "members": [
+        "Diluc",
+        "Xingqiu",
+        "Bennett",
+        "Kazuha"
+      ],
+      "note": "Solides Standard-Team für Einsteiger und Veteranen."
+    }
+  ]
+}

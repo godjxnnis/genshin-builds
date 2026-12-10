@@ -1,0 +1,93 @@
+{
+  "id": "nahida",
+  "name": "Nahida",
+  "rarity": 5,
+  "element": "Dendro",
+  "weaponType": "Catalyst",
+  "role": "Off-Field Sub-DPS / Dendro Enabler / EM Buffer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "A Thousand Floating Dreams",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Kagura's Verity",
+      "note": "Sehr stark für persönlichen Spread-Schaden"
+    },
+    {
+      "rank": 3,
+      "name": "Sacrificial Fragments (R5)",
+      "note": "Beste 4★ EM-Option"
+    },
+    {
+      "rank": 4,
+      "name": "Magic Guide (R5) / Prototype Amber",
+      "note": "Beste F2P-Optionen (Prototype Amber für Heilung)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Deepwood Memories",
+        "note": "Unangefochtener Best in Slot (-30% Dendro RES)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Gilded Dreams",
+        "note": "Nur wenn ein anderes Teammitglied Deepwood trägt"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery"
+      ],
+      "goblet": [
+        "Elemental Mastery",
+        "Dendro DMG%"
+      ],
+      "circlet": [
+        "Elemental Mastery",
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "Elemental Mastery",
+      "CRIT Rate / CRIT DMG",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Elemental Mastery",
+      "target": "800 – 1.000 (bis 1.000 für volles A4-Passiv)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "50% – 65% (bekommt bis zu +24% CRIT Rate aus A4)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "120% – 160%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "110% – 130%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Universeller Dendro-Kern",
+      "members": [
+        "Alhaitham",
+        "Nahida",
+        "Xingqiu",
+        "Kuki Shinobu"
+      ],
+      "note": "Das Rückgrat fast aller Dendro-Teams im Spiel."
+    }
+  ]
+}

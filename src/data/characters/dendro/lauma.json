@@ -1,0 +1,94 @@
+{
+  "id": "lauma",
+  "name": "Lauma",
+  "rarity": 5,
+  "element": "Dendro",
+  "weaponType": "Catalyst",
+  "role": "Off-Field Bloom & Lunar-Bloom Support / Sub-DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Nightweaver's Looking Glass",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "A Thousand Floating Dreams",
+      "note": "Sehr starke 5★ EM-Alternative"
+    },
+    {
+      "rank": 3,
+      "name": "Etherlight Spindlelute (R5)",
+      "note": "Beste 4★ Event-Waffe"
+    },
+    {
+      "rank": 4,
+      "name": "Blackmarrow Lantern (R5) / Sacrificial Fragments",
+      "note": "Beste F2P/4★ EM-Optionen"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Silken Moon's Serenade",
+        "note": "Best in Slot für Lunar-Bloom-Support"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Deepwood Memories",
+        "note": "Best in Slot, falls niemand anderes Deepwood trägt"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "Elemental Mastery",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Elemental Mastery",
+      "Energy Recharge",
+      "CRIT Rate / CRIT DMG"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Elemental Mastery",
+      "target": "900 – 1.150+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "160% – 190%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Nefer Lunar-Bloom",
+      "members": [
+        "Nefer",
+        "Lauma",
+        "Columbina",
+        "Nahida"
+      ],
+      "note": "Ermöglicht Bloom- und Lunar-Bloom-Crits für das gesamte Team."
+    },
+    {
+      "name": "Nilou Superbloom",
+      "members": [
+        "Nilou",
+        "Lauma",
+        "Nahida",
+        "Sangonomiya Kokomi"
+      ],
+      "note": "Massives Upgrade für klassische Nilou-Bloom-Teams."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "arlecchino",
+  "name": "Arlecchino",
+  "rarity": 5,
+  "element": "Pyro",
+  "weaponType": "Polearm",
+  "role": "On-Field Main DPS",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Crimson Moon's Semblance",
+      "note": "Best in Slot (Signature)"
+    },
+    {
+      "rank": 2,
+      "name": "Primordial Jade Winged-Spear",
+      "note": "Starke 5★ Alternative"
+    },
+    {
+      "rank": 3,
+      "name": "Deathmatch (R5)",
+      "note": "Beste 4★ Option (Battle Pass)"
+    },
+    {
+      "rank": 4,
+      "name": "White Tassel (R5)",
+      "note": "Beste F2P-Option"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Fragment of Harmonic Whimsy",
+        "note": "Best in Slot"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Gladiator's Finale",
+        "note": "Fast gleichwertige Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Pyro DMG%",
+        "ATK%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Elemental Mastery (in Vape/Melt)",
+      "Energy Recharge (optional)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.000 – 2.400+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "75% – 85%+"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 200%+"
+    },
+    {
+      "stat": "Elemental Mastery",
+      "target": "0 (Mono/Overload) / 100–150 (Vape)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "100% – 115%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Vaporize Hypercarry",
+      "members": [
+        "Arlecchino",
+        "Yelan",
+        "Bennett",
+        "Kazuha"
+      ],
+      "note": "Höchster Single-Target-Schaden; Zhongli als Komfort-Option statt Kazuha."
+    },
+    {
+      "name": "Chevreuse Overload",
+      "members": [
+        "Arlecchino",
+        "Fischl",
+        "Chevreuse",
+        "Bennett"
+      ],
+      "note": "Sehr F2P-freundlich und extrem stabil ohne Vape-Setup."
+    }
+  ]
+}

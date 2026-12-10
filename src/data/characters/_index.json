@@ -1,0 +1,1095 @@
+{
+  "totalCount": 120,
+  "byElement": {
+    "Pyro": 17,
+    "Hydro": 16,
+    "Cryo": 20,
+    "Electro": 18,
+    "Dendro": 12,
+    "Anemo": 16,
+    "Geo": 15,
+    "Traveler (alle Elemente)": 6
+  },
+  "characters": [
+    {
+      "id": "arlecchino",
+      "name": "Arlecchino",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Polearm",
+      "role": "On-Field Main DPS",
+      "path": "pyro/arlecchino.json"
+    },
+    {
+      "id": "mavuika",
+      "name": "Mavuika",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Claymore",
+      "role": "On-Field Main DPS / Off-Field Sub-DPS",
+      "path": "pyro/mavuika.json"
+    },
+    {
+      "id": "hu_tao",
+      "name": "Hu Tao",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Polearm",
+      "role": "On-Field Main DPS",
+      "path": "pyro/hu_tao.json"
+    },
+    {
+      "id": "lyney",
+      "name": "Lyney",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Bow",
+      "role": "On-Field Main DPS",
+      "path": "pyro/lyney.json"
+    },
+    {
+      "id": "yoimiya",
+      "name": "Yoimiya",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Bow",
+      "role": "On-Field Main DPS",
+      "path": "pyro/yoimiya.json"
+    },
+    {
+      "id": "klee",
+      "name": "Klee",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Catalyst",
+      "role": "On-Field Main DPS",
+      "path": "pyro/klee.json"
+    },
+    {
+      "id": "diluc",
+      "name": "Diluc",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Claymore",
+      "role": "On-Field Main DPS",
+      "path": "pyro/diluc.json"
+    },
+    {
+      "id": "dehya",
+      "name": "Dehya",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Claymore",
+      "role": "Defensive Utility / Off-Field Pyro / Burst DPS",
+      "path": "pyro/dehya.json"
+    },
+    {
+      "id": "durin",
+      "name": "Durin",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Sword",
+      "role": "Off-Field Sub-DPS / Pyro Enabler",
+      "path": "pyro/durin.json"
+    },
+    {
+      "id": "xiangling",
+      "name": "Xiangling",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Polearm",
+      "role": "Off-Field Sub-DPS",
+      "path": "pyro/xiangling.json"
+    },
+    {
+      "id": "bennett",
+      "name": "Bennett",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Sword",
+      "role": "Healer / ATK Buffer",
+      "path": "pyro/bennett.json"
+    },
+    {
+      "id": "chevreuse",
+      "name": "Chevreuse",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Polearm",
+      "role": "Overload Support / Healer",
+      "path": "pyro/chevreuse.json"
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Claymore",
+      "role": "On-Field Plunge DPS",
+      "path": "pyro/gaming.json"
+    },
+    {
+      "id": "thoma",
+      "name": "Thoma",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Polearm",
+      "role": "Shielder / Burgeon Trigger",
+      "path": "pyro/thoma.json"
+    },
+    {
+      "id": "yanfei",
+      "name": "Yanfei",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Catalyst",
+      "role": "On-Field Main DPS / Tankfei Shielder (C4)",
+      "path": "pyro/yanfei.json"
+    },
+    {
+      "id": "xinyan",
+      "name": "Xinyan",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Claymore",
+      "role": "Physical Burst DPS / Shielder",
+      "path": "pyro/xinyan.json"
+    },
+    {
+      "id": "amber",
+      "name": "Amber",
+      "rarity": 4,
+      "element": "Pyro",
+      "weaponType": "Bow",
+      "role": "Pyro Enabler / Burst Support",
+      "path": "pyro/amber.json"
+    },
+    {
+      "id": "neuvillette",
+      "name": "Neuvillette",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Catalyst",
+      "role": "On-Field Main DPS",
+      "path": "hydro/neuvillette.json"
+    },
+    {
+      "id": "furina",
+      "name": "Furina",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Sword",
+      "role": "Off-Field Sub-DPS / Universal Buffer",
+      "path": "hydro/furina.json"
+    },
+    {
+      "id": "columbina",
+      "name": "Columbina",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Catalyst",
+      "role": "Off-Field Sub-DPS / Lunar Reaction Enabler",
+      "path": "hydro/columbina.json"
+    },
+    {
+      "id": "mualani",
+      "name": "Mualani",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Catalyst",
+      "role": "On-Field Vaporize Nuke DPS",
+      "path": "hydro/mualani.json"
+    },
+    {
+      "id": "yelan",
+      "name": "Yelan",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Bow",
+      "role": "Off-Field Sub-DPS / Hydro Enabler",
+      "path": "hydro/yelan.json"
+    },
+    {
+      "id": "tartaglia",
+      "name": "Tartaglia",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Bow",
+      "role": "On-Field Hydro Enabler / Nuke DPS",
+      "path": "hydro/tartaglia.json"
+    },
+    {
+      "id": "kamisato_ayato",
+      "name": "Kamisato Ayato",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Sword",
+      "role": "On-Field DPS / Off-Field Hydro Applicator",
+      "path": "hydro/kamisato_ayato.json"
+    },
+    {
+      "id": "sangonomiya_kokomi",
+      "name": "Sangonomiya Kokomi",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Catalyst",
+      "role": "Healer / Hydro Applicator / Bloom Driver",
+      "path": "hydro/sangonomiya_kokomi.json"
+    },
+    {
+      "id": "nilou",
+      "name": "Nilou",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Sword",
+      "role": "Bountiful Core (Bloom) Enabler",
+      "path": "hydro/nilou.json"
+    },
+    {
+      "id": "sigewinne",
+      "name": "Sigewinne",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Bow",
+      "role": "Team Healer / Off-Field Skill Buffer",
+      "path": "hydro/sigewinne.json"
+    },
+    {
+      "id": "mona",
+      "name": "Mona",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Catalyst",
+      "role": "Burst Buffer / Hydro Applicator",
+      "path": "hydro/mona.json"
+    },
+    {
+      "id": "xingqiu",
+      "name": "Xingqiu",
+      "rarity": 4,
+      "element": "Hydro",
+      "weaponType": "Sword",
+      "role": "Off-Field Sub-DPS / Hydro Enabler",
+      "path": "hydro/xingqiu.json"
+    },
+    {
+      "id": "candace",
+      "name": "Candace",
+      "rarity": 4,
+      "element": "Hydro",
+      "weaponType": "Polearm",
+      "role": "Normal Attack Buffer / Hydro Infusion Support",
+      "path": "hydro/candace.json"
+    },
+    {
+      "id": "barbara",
+      "name": "Barbara",
+      "rarity": 4,
+      "element": "Hydro",
+      "weaponType": "Catalyst",
+      "role": "Healer / Bloom Driver",
+      "path": "hydro/barbara.json"
+    },
+    {
+      "id": "dahlia",
+      "name": "Dahlia",
+      "rarity": 4,
+      "element": "Hydro",
+      "weaponType": "Sword",
+      "role": "Off-Field Hydro Support / Healer",
+      "path": "hydro/dahlia.json"
+    },
+    {
+      "id": "vodyanitsa",
+      "name": "Vodyanitsa",
+      "rarity": 4,
+      "element": "Hydro",
+      "weaponType": "Catalyst",
+      "role": "Hydro Applicator / Support",
+      "path": "hydro/vodyanitsa.json"
+    },
+    {
+      "id": "skirk",
+      "name": "Skirk",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "role": "On-Field Main DPS",
+      "path": "cryo/skirk.json"
+    },
+    {
+      "id": "escoffier",
+      "name": "Escoffier",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Polearm",
+      "role": "Off-Field Sub-DPS / Healer / Freeze Shredder",
+      "path": "cryo/escoffier.json"
+    },
+    {
+      "id": "citlali",
+      "name": "Citlali",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Catalyst",
+      "role": "Shielder / Melt & Freeze Buffer / Off-Field Cryo",
+      "path": "cryo/citlali.json"
+    },
+    {
+      "id": "wriothesley",
+      "name": "Wriothesley",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Catalyst",
+      "role": "On-Field Main DPS",
+      "path": "cryo/wriothesley.json"
+    },
+    {
+      "id": "kamisato_ayaka",
+      "name": "Kamisato Ayaka",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "role": "On-Field Burst / Main DPS",
+      "path": "cryo/kamisato_ayaka.json"
+    },
+    {
+      "id": "ganyu",
+      "name": "Ganyu",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Bow",
+      "role": "On-Field Charged Attack DPS / Off-Field Sub-DPS",
+      "path": "cryo/ganyu.json"
+    },
+    {
+      "id": "shenhe",
+      "name": "Shenhe",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Polearm",
+      "role": "Cryo Buffer / Support",
+      "path": "cryo/shenhe.json"
+    },
+    {
+      "id": "eula",
+      "name": "Eula",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Claymore",
+      "role": "On-Field Physical Main DPS",
+      "path": "cryo/eula.json"
+    },
+    {
+      "id": "qiqi",
+      "name": "Qiqi",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "role": "Healer / On-Field Clam Driver",
+      "path": "cryo/qiqi.json"
+    },
+    {
+      "id": "vesna",
+      "name": "Vesna",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Polearm",
+      "role": "On-Field Main DPS",
+      "path": "cryo/vesna.json"
+    },
+    {
+      "id": "rosaria",
+      "name": "Rosaria",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Polearm",
+      "role": "Off-Field Sub-DPS / CRIT Rate Buffer",
+      "path": "cryo/rosaria.json"
+    },
+    {
+      "id": "kaeya",
+      "name": "Kaeya",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "role": "Off-Field Sub-DPS / Cryo Battery",
+      "path": "cryo/kaeya.json"
+    },
+    {
+      "id": "layla",
+      "name": "Layla",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "role": "Shielder / Off-Field Cryo Applicator",
+      "path": "cryo/layla.json"
+    },
+    {
+      "id": "diona",
+      "name": "Diona",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Bow",
+      "role": "Shielder / Healer / Cryo Battery / C6 EM Buffer",
+      "path": "cryo/diona.json"
+    },
+    {
+      "id": "charlotte",
+      "name": "Charlotte",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Catalyst",
+      "role": "Team Healer / Off-Field Cryo",
+      "path": "cryo/charlotte.json"
+    },
+    {
+      "id": "mika",
+      "name": "Mika",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Polearm",
+      "role": "Team Healer / ATK Speed & Physical Buffer",
+      "path": "cryo/mika.json"
+    },
+    {
+      "id": "chongyun",
+      "name": "Chongyun",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Claymore",
+      "role": "Cryo Infusion Support / Quickswap Burst DPS",
+      "path": "cryo/chongyun.json"
+    },
+    {
+      "id": "freminet",
+      "name": "Freminet",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Claymore",
+      "role": "On-Field Physical / Cryo Hybrid DPS",
+      "path": "cryo/freminet.json"
+    },
+    {
+      "id": "aloy",
+      "name": "Aloy",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Bow",
+      "role": "Quickswap Burst DPS",
+      "path": "cryo/aloy.json"
+    },
+    {
+      "id": "mitya",
+      "name": "Mitya",
+      "rarity": 4,
+      "element": "Cryo",
+      "weaponType": "Bow",
+      "role": "Off-Field Cryo Sub-DPS / Support",
+      "path": "cryo/mitya.json"
+    },
+    {
+      "id": "varesa",
+      "name": "Varesa",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Catalyst",
+      "role": "On-Field Plunge Main DPS",
+      "path": "electro/varesa.json"
+    },
+    {
+      "id": "flins",
+      "name": "Flins",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Polearm",
+      "role": "On-Field Lunar-Charged Main DPS",
+      "path": "electro/flins.json"
+    },
+    {
+      "id": "ineffa",
+      "name": "Ineffa",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Polearm",
+      "role": "Off-Field Sub-DPS / Shielder / Lunar-Charged Enabler",
+      "path": "electro/ineffa.json"
+    },
+    {
+      "id": "clorinde",
+      "name": "Clorinde",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Sword",
+      "role": "On-Field Main DPS",
+      "path": "electro/clorinde.json"
+    },
+    {
+      "id": "raiden_shogun",
+      "name": "Raiden Shogun",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Polearm",
+      "role": "On-Field Burst DPS / Battery / Hyperbloom Trigger",
+      "path": "electro/raiden_shogun.json"
+    },
+    {
+      "id": "yae_miko",
+      "name": "Yae Miko",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Catalyst",
+      "role": "Off-Field Sub-DPS / On-Field Aggravate Driver",
+      "path": "electro/yae_miko.json"
+    },
+    {
+      "id": "cyno",
+      "name": "Cyno",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Polearm",
+      "role": "On-Field Quickbloom Main DPS",
+      "path": "electro/cyno.json"
+    },
+    {
+      "id": "keqing",
+      "name": "Keqing",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Sword",
+      "role": "On-Field Aggravate DPS",
+      "path": "electro/keqing.json"
+    },
+    {
+      "id": "fischl",
+      "name": "Fischl",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Bow",
+      "role": "Off-Field Sub-DPS / Electro Battery",
+      "path": "electro/fischl.json"
+    },
+    {
+      "id": "kuki_shinobu",
+      "name": "Kuki Shinobu",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Sword",
+      "role": "Hyperbloom Trigger / Healer",
+      "path": "electro/kuki_shinobu.json"
+    },
+    {
+      "id": "iansan",
+      "name": "Iansan",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Polearm",
+      "role": "ATK Buffer / Movement Support / Healer",
+      "path": "electro/iansan.json"
+    },
+    {
+      "id": "ororon",
+      "name": "Ororon",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Bow",
+      "role": "Off-Field Sub-DPS / Electro-Charged & Nightsoul Support",
+      "path": "electro/ororon.json"
+    },
+    {
+      "id": "beidou",
+      "name": "Beidou",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Claymore",
+      "role": "Off-Field AoE Sub-DPS / Damage Reduction",
+      "path": "electro/beidou.json"
+    },
+    {
+      "id": "kujou_sara",
+      "name": "Kujou Sara",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Bow",
+      "role": "Electro Buffer (C6) / Burst Sub-DPS",
+      "path": "electro/kujou_sara.json"
+    },
+    {
+      "id": "sethos",
+      "name": "Sethos",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Bow",
+      "role": "On-Field Aggravate Main DPS",
+      "path": "electro/sethos.json"
+    },
+    {
+      "id": "dori",
+      "name": "Dori",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Claymore",
+      "role": "Healer / Energy Battery / C6 Aggravate Driver",
+      "path": "electro/dori.json"
+    },
+    {
+      "id": "razor",
+      "name": "Razor",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Claymore",
+      "role": "On-Field Physical DPS / Thundering Furry Driver",
+      "path": "electro/razor.json"
+    },
+    {
+      "id": "lisa",
+      "name": "Lisa",
+      "rarity": 4,
+      "element": "Electro",
+      "weaponType": "Catalyst",
+      "role": "DEF Shred Support / Aggravate DPS",
+      "path": "electro/lisa.json"
+    },
+    {
+      "id": "nahida",
+      "name": "Nahida",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Catalyst",
+      "role": "Off-Field Sub-DPS / Dendro Enabler / EM Buffer",
+      "path": "dendro/nahida.json"
+    },
+    {
+      "id": "nefer",
+      "name": "Nefer",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Catalyst",
+      "role": "On-Field Lunar-Bloom Main DPS",
+      "path": "dendro/nefer.json"
+    },
+    {
+      "id": "lauma",
+      "name": "Lauma",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Catalyst",
+      "role": "Off-Field Bloom & Lunar-Bloom Support / Sub-DPS",
+      "path": "dendro/lauma.json"
+    },
+    {
+      "id": "alhaitham",
+      "name": "Alhaitham",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Sword",
+      "role": "On-Field Spread / Quickbloom Main DPS",
+      "path": "dendro/alhaitham.json"
+    },
+    {
+      "id": "kinich",
+      "name": "Kinich",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Claymore",
+      "role": "On-Field Burning / Burgeon Main DPS",
+      "path": "dendro/kinich.json"
+    },
+    {
+      "id": "emilie",
+      "name": "Emilie",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Polearm",
+      "role": "Off-Field Burning Sub-DPS",
+      "path": "dendro/emilie.json"
+    },
+    {
+      "id": "tighnari",
+      "name": "Tighnari",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Bow",
+      "role": "Quickswap Spread Main DPS",
+      "path": "dendro/tighnari.json"
+    },
+    {
+      "id": "baizhu",
+      "name": "Baizhu",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Catalyst",
+      "role": "Team Healer / Dendro Reaction Buffer / Shielder",
+      "path": "dendro/baizhu.json"
+    },
+    {
+      "id": "yaoyao",
+      "name": "Yaoyao",
+      "rarity": 4,
+      "element": "Dendro",
+      "weaponType": "Polearm",
+      "role": "Healer / Off-Field Dendro Applicator",
+      "path": "dendro/yaoyao.json"
+    },
+    {
+      "id": "kirara",
+      "name": "Kirara",
+      "rarity": 4,
+      "element": "Dendro",
+      "weaponType": "Sword",
+      "role": "Shielder / Dendro Support",
+      "path": "dendro/kirara.json"
+    },
+    {
+      "id": "collei",
+      "name": "Collei",
+      "rarity": 4,
+      "element": "Dendro",
+      "weaponType": "Bow",
+      "role": "Off-Field Dendro Applicator / Bloom Support",
+      "path": "dendro/collei.json"
+    },
+    {
+      "id": "kaveh",
+      "name": "Kaveh",
+      "rarity": 4,
+      "element": "Dendro",
+      "weaponType": "Claymore",
+      "role": "On-Field Bloom Driver / Shatterbloom DPS",
+      "path": "dendro/kaveh.json"
+    },
+    {
+      "id": "varka",
+      "name": "Varka",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Claymore",
+      "role": "On-Field Main DPS",
+      "path": "anemo/varka.json"
+    },
+    {
+      "id": "chasca",
+      "name": "Chasca",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Bow",
+      "role": "On-Field Multi-Elemental Main DPS",
+      "path": "anemo/chasca.json"
+    },
+    {
+      "id": "kaedehara_kazuha",
+      "name": "Kaedehara Kazuha",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Sword",
+      "role": "Crowd Control / Elemental DMG Buffer / Swirl Sub-DPS",
+      "path": "anemo/kaedehara_kazuha.json"
+    },
+    {
+      "id": "wanderer",
+      "name": "Wanderer",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "role": "On-Field Main DPS",
+      "path": "anemo/wanderer.json"
+    },
+    {
+      "id": "xiao",
+      "name": "Xiao",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Polearm",
+      "role": "On-Field Plunge Main DPS",
+      "path": "anemo/xiao.json"
+    },
+    {
+      "id": "xianyun",
+      "name": "Xianyun",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "role": "Plunge Attack Enabler & Buffer / Team Healer",
+      "path": "anemo/xianyun.json"
+    },
+    {
+      "id": "venti",
+      "name": "Venti",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Bow",
+      "role": "Crowd Control / Swirl Sub-DPS / Energy Refund",
+      "path": "anemo/venti.json"
+    },
+    {
+      "id": "jean",
+      "name": "Jean",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Sword",
+      "role": "Team Healer / VV Shredder / Sunfire Enabler",
+      "path": "anemo/jean.json"
+    },
+    {
+      "id": "yumemizuki_mizuki",
+      "name": "Yumemizuki Mizuki",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "role": "On-Field Swirl Driver / Healer",
+      "path": "anemo/yumemizuki_mizuki.json"
+    },
+    {
+      "id": "faruzan",
+      "name": "Faruzan",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Bow",
+      "role": "Dedicated Anemo Buffer & Shredder",
+      "path": "anemo/faruzan.json"
+    },
+    {
+      "id": "sucrose",
+      "name": "Sucrose",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "role": "EM Buffer / On-Field Swirl Driver / Crowd Control",
+      "path": "anemo/sucrose.json"
+    },
+    {
+      "id": "lan_yan",
+      "name": "Lan Yan",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "role": "Anemo Shielder / VV Shredder",
+      "path": "anemo/lan_yan.json"
+    },
+    {
+      "id": "ifa",
+      "name": "Ifa",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "role": "On-Field Swirl & Nightsoul Driver / Team Healer",
+      "path": "anemo/ifa.json"
+    },
+    {
+      "id": "shikanoin_heizou",
+      "name": "Shikanoin Heizou",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Catalyst",
+      "role": "On-Field Quickswap DPS / Driver",
+      "path": "anemo/shikanoin_heizou.json"
+    },
+    {
+      "id": "sayu",
+      "name": "Sayu",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Claymore",
+      "role": "Team Healer / VV Shredder / Exploration",
+      "path": "anemo/sayu.json"
+    },
+    {
+      "id": "lynette",
+      "name": "Lynette",
+      "rarity": 4,
+      "element": "Anemo",
+      "weaponType": "Sword",
+      "role": "Off-Field Anemo Sub-DPS / VV Support / C6 Driver",
+      "path": "anemo/lynette.json"
+    },
+    {
+      "id": "xilonen",
+      "name": "Xilonen",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Sword",
+      "role": "Universal RES Shredder / Healer / Cinder City Buffer",
+      "path": "geo/xilonen.json"
+    },
+    {
+      "id": "navia",
+      "name": "Navia",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Claymore",
+      "role": "On-Field Quickswap Nuke DPS",
+      "path": "geo/navia.json"
+    },
+    {
+      "id": "zibai",
+      "name": "Zibai",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Sword",
+      "role": "On-Field Lunar-Crystallize Main DPS",
+      "path": "geo/zibai.json"
+    },
+    {
+      "id": "chiori",
+      "name": "Chiori",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Sword",
+      "role": "Off-Field Sub-DPS",
+      "path": "geo/chiori.json"
+    },
+    {
+      "id": "zhongli",
+      "name": "Zhongli",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Polearm",
+      "role": "Unbreakable Shielder / Universal RES Shredder",
+      "path": "geo/zhongli.json"
+    },
+    {
+      "id": "arataki_itto",
+      "name": "Arataki Itto",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Claymore",
+      "role": "On-Field Main DPS",
+      "path": "geo/arataki_itto.json"
+    },
+    {
+      "id": "albedo",
+      "name": "Albedo",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Sword",
+      "role": "Off-Field Sub-DPS / EM Buffer",
+      "path": "geo/albedo.json"
+    },
+    {
+      "id": "linnea",
+      "name": "Linnea",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Bow",
+      "role": "Off-Field Geo Sub-DPS / Support",
+      "path": "geo/linnea.json"
+    },
+    {
+      "id": "illuga",
+      "name": "Illuga",
+      "rarity": 4,
+      "element": "Geo",
+      "weaponType": "Polearm",
+      "role": "Lunar-Crystallize & Geo Support",
+      "path": "geo/illuga.json"
+    },
+    {
+      "id": "gorou",
+      "name": "Gorou",
+      "rarity": 4,
+      "element": "Geo",
+      "weaponType": "Bow",
+      "role": "Dedicated DEF & Geo Buffer",
+      "path": "geo/gorou.json"
+    },
+    {
+      "id": "yun_jin",
+      "name": "Yun Jin",
+      "rarity": 4,
+      "element": "Geo",
+      "weaponType": "Polearm",
+      "role": "Normal Attack Buffer",
+      "path": "geo/yun_jin.json"
+    },
+    {
+      "id": "kachina",
+      "name": "Kachina",
+      "rarity": 4,
+      "element": "Geo",
+      "weaponType": "Polearm",
+      "role": "Cinder City Buffer / Off-Field Geo",
+      "path": "geo/kachina.json"
+    },
+    {
+      "id": "noelle",
+      "name": "Noelle",
+      "rarity": 4,
+      "element": "Geo",
+      "weaponType": "Claymore",
+      "role": "On-Field Main DPS / Healer / Shielder (C6)",
+      "path": "geo/noelle.json"
+    },
+    {
+      "id": "ningguang",
+      "name": "Ningguang",
+      "rarity": 4,
+      "element": "Geo",
+      "weaponType": "Catalyst",
+      "role": "Quickswap Burst DPS / Geo Support",
+      "path": "geo/ningguang.json"
+    },
+    {
+      "id": "valeriy",
+      "name": "Valeriy",
+      "rarity": 4,
+      "element": "Geo",
+      "weaponType": "Claymore",
+      "role": "Geo Shielder / Sub-DPS",
+      "path": "geo/valeriy.json"
+    },
+    {
+      "id": "traveler_pyro",
+      "name": "Traveler (Pyro)",
+      "rarity": 5,
+      "element": "Pyro",
+      "weaponType": "Sword",
+      "role": "Off-Field Pyro Applicator / Cinder City Buffer",
+      "path": "traveler/pyro/traveler_pyro.json"
+    },
+    {
+      "id": "traveler_dendro",
+      "name": "Traveler (Dendro)",
+      "rarity": 5,
+      "element": "Dendro",
+      "weaponType": "Sword",
+      "role": "Off-Field Dendro Applicator / Bloom & Aggravate Support",
+      "path": "traveler/dendro/traveler_dendro.json"
+    },
+    {
+      "id": "traveler_geo",
+      "name": "Traveler (Geo)",
+      "rarity": 5,
+      "element": "Geo",
+      "weaponType": "Sword",
+      "role": "Geo Battery / CRIT Rate Buffer / Sub-DPS",
+      "path": "traveler/geo/traveler_geo.json"
+    },
+    {
+      "id": "traveler_anemo",
+      "name": "Traveler (Anemo)",
+      "rarity": 5,
+      "element": "Anemo",
+      "weaponType": "Sword",
+      "role": "VV Shredder / Swirl Support",
+      "path": "traveler/anemo/traveler_anemo.json"
+    },
+    {
+      "id": "traveler_electro",
+      "name": "Traveler (Electro)",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Sword",
+      "role": "Universal Energy Battery",
+      "path": "traveler/electro/traveler_electro.json"
+    },
+    {
+      "id": "traveler_hydro",
+      "name": "Traveler (Hydro)",
+      "rarity": 5,
+      "element": "Hydro",
+      "weaponType": "Sword",
+      "role": "Sourcewater Droplet Generator / Off-Field Hydro",
+      "path": "traveler/hydro/traveler_hydro.json"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "ororon",
+  "name": "Ororon",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Bow",
+  "role": "Off-Field Sub-DPS / Electro-Charged & Nightsoul Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Elegy for the End",
+      "note": "Best in Slot für Team-Buffs"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Warbow",
+      "note": "Beste 4★ Energie-Option"
+    },
+    {
+      "rank": 3,
+      "name": "The Stringless (R5) / Alley Hunter (R5)",
+      "note": "Beste 4★ Optionen für persönlichen Schaden"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Scroll of the Hero of Cinder City",
+        "note": "Unangefochtener Best in Slot (triggert auch Off-Field)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Golden Troupe",
+        "note": "Für persönlichen Sub-DPS-Schaden"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Electro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "Energy Recharge",
+      "ATK%",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.700 – 2.000+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "65% – 75%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "130% – 170%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "140% – 170%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Chasca / Neuvillette Taser",
+      "members": [
+        "Chasca",
+        "Furina",
+        "Ororon",
+        "Bennett"
+      ],
+      "note": "Bietet Off-Field-Cinder-City-Buffs und Taunt."
+    }
+  ]
+}

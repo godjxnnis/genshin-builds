@@ -1,0 +1,79 @@
+{
+  "id": "layla",
+  "name": "Layla",
+  "rarity": 4,
+  "element": "Cryo",
+  "weaponType": "Sword",
+  "role": "Shielder / Off-Field Cryo Applicator",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Key of Khaj-Nisut",
+      "note": "Best in Slot (einziges 5★ HP%-Schwert für maximalen Schild)"
+    },
+    {
+      "rank": 2,
+      "name": "Serenity's Call (R5) / Dockhand's Assistant",
+      "note": "Beste 4★ HP%-Schwerter"
+    },
+    {
+      "rank": 3,
+      "name": "Favonius Sword",
+      "note": "Beste Allround-Option für Team-Energie"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Unangefochtener Best in Slot (100% Uptime durch Shooting Stars)"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Gute Alternative"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "HP%"
+      ],
+      "goblet": [
+        "HP%"
+      ],
+      "circlet": [
+        "HP%",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "HP%",
+      "Flat HP",
+      "Energy Recharge",
+      "CRIT Rate (für Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "HP",
+      "target": "38.000 – 45.000+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "130% – 160%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Wanderer / Yoimiya Shield Support",
+      "members": [
+        "Wanderer",
+        "Faruzan",
+        "Bennett",
+        "Layla"
+      ],
+      "note": "Zweitstärkster Schild im Spiel nach Zhongli + Cryo-CRIT-Buff."
+    }
+  ]
+}
