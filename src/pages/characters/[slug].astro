@@ -1,0 +1,28 @@
+---
+export function getStaticPaths() {
+  const characterModules = import.meta.glob('../../data/characters/*.json', { eager: true });
+  return Object.entries(characterModules).map(([path, mod]) => {
+    const slug = path.split('/').pop()?.replace('.json', '') ?? 'character';
+    const data = (mod as { default?: Record<string, unknown> }).default ?? mod;
+    return {
+      params: { slug },
+      props: { character: data },
+    };
+  });
+}
+
+const { character } = Astro.props as { character: Record<string, unknown> };
+---
+
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{String(character.name ?? 'Charakter')}</title>
+  </head>
+  <body>
+    <p><a href="/">Zurück zur Übersicht</a></p>
+    <h1>{String(character.name ?? 'Charakter')}</h1>
+    <pre>{JSON.stringify(character, null, 2)}</pre>
+  </body>
+</html>
