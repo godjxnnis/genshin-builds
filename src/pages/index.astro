@@ -99,67 +99,63 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
 
   <p id="result-count" class="result-count">{characters.length} Charaktere</p>
 
-  <ul id="character-list" class="character-grid">
+  <ul id="character-list" class="roster-grid">
     {characters.map((char) => (
       <li
         data-name={char.name.toLowerCase()}
         data-element={char.element ?? ''}
         data-weapon={char.weaponType ?? ''}
       >
-        <a class="character-card" href={`${baseUrl}characters/${char.slug}/`}>
-          <div class="character-card-header">
-            <div class="character-title-wrap">
-              <img
-                class="char-avatar"
-                src={char.iconUrl}
-                alt={char.name}
-                width="48"
-                height="48"
-                loading="lazy"
-                onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='inline-flex';"
-              />
-              <span class="char-avatar-fallback" style="display:none;" aria-hidden="true">
-                {char.name.slice(0, 1).toUpperCase()}
-              </span>
-              <h2 class="character-card-title">{char.name}</h2>
-            </div>
-            {char.rarity && (
-              <span class={`badge badge-rarity-${char.rarity}`}>{char.rarity}★</span>
-            )}
-          </div>
-
-          <div class="character-card-badges">
+        <a
+          class={`roster-card ${char.rarity ? `rarity-${char.rarity}` : ''}`}
+          href={`${baseUrl}characters/${char.slug}/`}
+          title={char.role ? `${char.name} – ${char.role}` : char.name}
+        >
+          <div class="roster-top-badges">
             {char.element && char.elementIconUrl && (
-              <span class={`badge badge-with-icon badge-el-${char.element.toLowerCase()}`}>
+              <span class="roster-mini-badge" title={char.element}>
                 <img
-                  class="mini-icon"
                   src={char.elementIconUrl}
-                  alt=""
+                  alt={char.element}
                   width="16"
                   height="16"
                   loading="lazy"
-                  onerror="this.style.display='none'"
+                  onerror="this.parentElement.style.display='none'"
                 />
-                {char.element}
               </span>
             )}
             {char.weaponType && char.weaponTypeIconUrl && (
-              <span class="badge badge-with-icon">
+              <span class="roster-mini-badge" title={char.weaponType}>
                 <img
-                  class="mini-icon"
                   src={char.weaponTypeIconUrl}
-                  alt=""
+                  alt={char.weaponType}
                   width="16"
                   height="16"
                   loading="lazy"
-                  onerror="this.style.display='none'"
+                  onerror="this.parentElement.style.display='none'"
                 />
-                {char.weaponType}
               </span>
             )}
           </div>
 
-          {char.role && <p class="character-card-role">{char.role}</p>}
+          <div class="roster-media">
+            <img
+              class="roster-portrait"
+              src={char.iconUrl}
+              alt={char.name}
+              width="140"
+              height="160"
+              loading="lazy"
+              onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='flex';"
+            />
+            <span class="roster-fallback" style="display:none;" aria-hidden="true">
+              {char.name.slice(0, 2).toUpperCase()}
+            </span>
+          </div>
+
+          <div class="roster-namebar">
+            <span class="roster-name">{char.name}</span>
+          </div>
         </a>
       </li>
     ))}
