@@ -144,6 +144,16 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
             )}
           </div>
 
+          <button
+            class="roster-top-roster-btn"
+            type="button"
+            data-roster-toggle={char.slug}
+            data-char-name={char.name}
+            aria-pressed="false"
+          >
+            <span class="roster-btn-label">+ Roster</span>
+          </button>
+
           <a
             class="roster-card-link"
             href={`${baseUrl}characters/${char.slug}/`}
@@ -168,16 +178,6 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
               <span class="roster-name">{char.name}</span>
             </div>
           </a>
-
-          <button
-            class="roster-hover-btn"
-            type="button"
-            data-roster-toggle={char.slug}
-            data-char-name={char.name}
-            aria-pressed="false"
-          >
-            + Add to My Roster
-          </button>
         </article>
       </li>
     ))}
@@ -222,12 +222,17 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
           const isOwned = ownedSet.has(slug);
           item.dataset.owned = isOwned ? 'true' : 'false';
 
-          const btn = item.querySelector('.roster-hover-btn[data-roster-toggle]');
+          const btn = item.querySelector('.roster-top-roster-btn[data-roster-toggle]');
           if (btn) {
             const charName = btn.dataset.charName || slug;
+            const labelEl = btn.querySelector('.roster-btn-label');
             btn.setAttribute('aria-pressed', String(isOwned));
             btn.classList.toggle('is-owned', isOwned);
-            btn.textContent = isOwned ? CHECK_MARK + ' In My Roster' : '+ Add to My Roster';
+            if (labelEl) {
+              labelEl.textContent = isOwned ? CHECK_MARK + ' Roster' : '+ Roster';
+            } else {
+              btn.textContent = isOwned ? CHECK_MARK + ' Roster' : '+ Roster';
+            }
             btn.title = isOwned
               ? 'Remove ' + charName + ' from My Roster'
               : 'Add ' + charName + ' to My Roster';
