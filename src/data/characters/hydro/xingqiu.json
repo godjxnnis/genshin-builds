@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Sacrificial Sword (R3–R5)",
-      "note": "Best in Slot for doppelten Skill and eigene energy"
+      "note": "Best in Slot for double Skill casts and personal energy"
     },
     {
       "rank": 2,
       "name": "Favonius Sword",
-      "note": "Beste Option for Team-energy and kürzere Rotationen"
+      "note": "Best option for team energy and shorter rotations"
     },
     {
       "rank": 3,
       "name": "Primordial Jade Cutter / Mistsplitter Reforged",
-      "note": "Maximaler DMG in Double-Hydro-Teams (ab C6)"
+      "note": "Maximum DMG in Double Hydro teams (from C6)"
     },
     {
       "rank": 4,
       "name": "Fleuve Cendre Ferryman (R5)",
-      "note": "Starke F2P-ER-Alternative"
+      "note": "Strong F2P ER alternative"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Noblesse Oblige",
-        "note": "Falls niemand anderes im Team Noblesse trägt"
+        "note": "If no one else on the team holds Noblesse"
       }
     ],
     "mainStats": {
@@ -86,7 +86,7 @@
         "Kuki Shinobu",
         "Yelan"
       ],
-      "note": "Bietet DMGsreduktion, Unterbrechungsresistenz and schnelle Hydro-Applikation."
+      "note": "Provides DMG reduction, interruption resistance, and fast Hydro application."
     }
   ]
 }

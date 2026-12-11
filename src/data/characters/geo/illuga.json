@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Favonius Lance",
-      "note": "Best in Slot for energy-Support"
+      "note": "Best in Slot for energy support"
     },
     {
       "rank": 2,
       "name": "Kitain Cross Spear (R5) / Dragon's Bane",
-      "note": "Für EM-Skalierung at ausreichend ER"
+      "note": "For EM scaling with sufficient ER"
     },
     {
       "rank": 3,
       "name": "Deathmatch (R5)",
-      "note": "Für Sub-DPS-Builds"
+      "note": "For Sub-DPS builds"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 2,
         "pieces": "4x Noblesse Oblige",
-        "note": "Gute Support-Alternative"
+        "note": "Good support alternative"
       }
     ],
     "mainStats": {

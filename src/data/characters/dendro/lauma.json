@@ -14,17 +14,17 @@
     {
       "rank": 2,
       "name": "A Thousand Floating Dreams",
-      "note": "Sehr starke 5★ EM-Alternative"
+      "note": "Very strong 5★ EM alternative"
     },
     {
       "rank": 3,
       "name": "Etherlight Spindlelute (R5)",
-      "note": "Beste 4★ Event-Waffe"
+      "note": "Best 4★ event weapon"
     },
     {
       "rank": 4,
       "name": "Blackmarrow Lantern (R5) / Sacrificial Fragments",
-      "note": "Beste F2P/4★ EM-Optionen"
+      "note": "Best F2P/4★ EM options"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Silken Moon's Serenade",
-        "note": "Best in Slot for Lunar-Bloom-Support"
+        "note": "Best in Slot for Lunar-Bloom support"
       },
       {
         "rank": 2,
         "pieces": "4x Deepwood Memories",
-        "note": "Best in Slot, falls niemand anderes Deepwood trägt"
+        "note": "Best in Slot if no one else holds Deepwood"
       }
     ],
     "mainStats": {
@@ -78,7 +78,7 @@
         "Columbina",
         "Nahida"
       ],
-      "note": "Ermöglicht Bloom- and Lunar-Bloom-Crits for das gesamte Team."
+      "note": "Enables Bloom and Lunar-Bloom CRITs for the entire team."
     },
     {
       "name": "Nilou Superbloom",
@@ -88,7 +88,7 @@
         "Nahida",
         "Sangonomiya Kokomi"
       ],
-      "note": "Massives Upgrade for klassische Nilou-Bloom-Teams."
+      "note": "Massive upgrade for classic Nilou Bloom teams."
     }
   ]
 }

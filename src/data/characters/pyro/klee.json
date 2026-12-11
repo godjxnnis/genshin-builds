@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Kagura's Verity / Lost Prayer",
-      "note": "Beste 5★ CRIT-Katalysatoren"
+      "note": "Best 5★ CRIT catalysts"
     },
     {
       "rank": 2,
       "name": "Tome of the Eternal Flow",
-      "note": "Sehr stark in Furina-Teams"
+      "note": "Very strong in Furina teams"
     },
     {
       "rank": 3,
       "name": "The Widsith (R5)",
-      "note": "Best 4★ option for hohe Burst-Fenster"
+      "note": "Best 4★ option for high Burst damage windows"
     },
     {
       "rank": 4,
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "2x Crimson Witch + 2x ATK% (18%)",
-        "note": "Flexibel and konstant in Mono Pyro"
+        "note": "Flexible and consistent in Mono Pyro"
       }
     ],
     "mainStats": {
@@ -85,7 +85,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Klassisches Team, das Klees extrem hohe Pyro-Applikation optimal nutzt."
+      "note": "Classic team that makes optimal use of Klee's extremely high Pyro application."
     },
     {
       "name": "Kleerina Forward Vape",
@@ -95,7 +95,7 @@
         "Kazuha",
         "Bennett"
       ],
-      "note": "Klee ermöglicht Furina konstante Forward-Vaporize-Treffer."
+      "note": "Klee enables consistent Forward Vaporize hits for Furina."
     }
   ]
 }

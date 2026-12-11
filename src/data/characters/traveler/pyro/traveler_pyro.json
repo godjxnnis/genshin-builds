@@ -14,12 +14,12 @@
     {
       "rank": 2,
       "name": "Sacrificial Sword",
-      "note": "Für verlängerte Nightsoul-Skill-Uptime"
+      "note": "For extended Nightsoul Skill uptime"
     },
     {
       "rank": 3,
       "name": "Freedom-Sworn",
-      "note": "Beste 5★ Support-Option"
+      "note": "Best 5★ support option"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 2,
         "pieces": "4x Obsidian Codex",
-        "note": "Für C6 On-Field Pyro Infusion DPS"
+        "note": "For C6 on-field Pyro Infusion DPS"
       }
     ],
     "mainStats": {
@@ -63,7 +63,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "55%+ (mit Favonius Sword)"
+      "target": "55%+ (with Favonius Sword)"
     }
   ],
   "teams": [
@@ -75,7 +75,7 @@
         "Xilonen",
         "Nahida"
       ],
-      "note": "Kostenlose Alternative zu Mavuika for Off-Field-Pyro and Cinder City."
+      "note": "Free alternative to Mavuika for off-field Pyro and Cinder City."
     }
   ]
 }

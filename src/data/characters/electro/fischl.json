@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Polar Star / Aqua Simulacra",
-      "note": "Best 5★ optionen"
+      "note": "Best 5★ options"
     },
     {
       "rank": 2,
       "name": "The Stringless (R5)",
-      "note": "Best 4★ option (oft besser als viele 5★-Bögen in Aggravate)"
+      "note": "Best 4★ option (often outperforms many 5★ bows in Aggravate)"
     },
     {
       "rank": 3,
       "name": "Alley Hunter (R5)",
-      "note": "Sehr stark in Nicht-Reaktions-Teams"
+      "note": "Very strong in non-reaction teams"
     },
     {
       "rank": 4,
       "name": "Song of Stillness (R5)",
-      "note": "Beste F2P-Schmiedewaffe"
+      "note": "Best F2P craftable weapon"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Golden Troupe",
-        "note": "Undisputed Best in Slot (+70% Oz-DMG)"
+        "note": "Undisputed Best in Slot (+70% Oz DMG)"
       },
       {
         "rank": 2,
         "pieces": "4x Tenacity of the Millelith",
-        "note": "Nur for reine Support-Builds"
+        "note": "Only for pure support builds"
       }
     ],
     "mainStats": {
@@ -91,7 +91,7 @@
         "Nahida",
         "Kazuha"
       ],
-      "note": "Fischls A4-Passiv macht in Aggravate oft mehr DMG als der Main-DPS."
+      "note": "Fischl's A4 passive often deals more DMG in Aggravate than the main DPS."
     }
   ]
 }

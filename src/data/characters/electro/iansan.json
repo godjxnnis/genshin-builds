@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Symphonist of Scents / Calamity Queller",
-      "note": "Beste 5★ High-ATK-Waffen"
+      "note": "Best 5★ high-ATK weapons"
     },
     {
       "rank": 2,
       "name": "Favonius Lance",
-      "note": "Beste 4★ Allround-Option for energy"
+      "note": "Best 4★ all-round option for energy"
     },
     {
       "rank": 3,
       "name": "Tamayuratei no Ohanashi (R5) / Missive Windspear (R5)",
-      "note": "Beste F2P-ATK%-Optionen"
+      "note": "Best F2P ATK% options"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 2,
         "pieces": "4x Noblesse Oblige",
-        "note": "Falls bereits ein anderer Natlan-Support Cinder City trägt"
+        "note": "If another Natlan support already holds Cinder City"
       }
     ],
     "mainStats": {
@@ -73,7 +73,7 @@
         "Chevreuse",
         "Mavuika"
       ],
-      "note": "Funktioniert perfekt with beweglichen Carries wie Varesa, Kinich or Xiao."
+      "note": "Works seamlessly with mobile carries like Varesa, Kinich, or Xiao."
     }
   ]
 }

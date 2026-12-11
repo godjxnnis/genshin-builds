@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Staff of Homa / Crimson Moon's Semblance",
-      "note": "Beste 5★ CRIT-Stangenwaffen"
+      "note": "Best 5★ CRIT polearms"
     },
     {
       "rank": 2,
       "name": "Primordial Jade Winged-Spear",
-      "note": "Sehr starke 5★ Alternative"
+      "note": "Very strong 5★ alternative"
     },
     {
       "rank": 3,
@@ -85,7 +85,7 @@
         "Furina",
         "Shenhe"
       ],
-      "note": "Nutzt volle Cryo/Hydro-Synergien."
+      "note": "Takes full advantage of Cryo/Hydro synergies."
     }
   ]
 }

@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Polar Star / Aqua Simulacra / Thundering Pulse",
-      "note": "Beste 5★ CRIT-Bögen"
+      "note": "Best 5★ CRIT bows"
     },
     {
       "rank": 2,
@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Favonius Warbow",
-      "note": "Für Support/Batterie-Rolle"
+      "note": "For support/battery role"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 2,
         "pieces": "4x Noblesse Oblige",
-        "note": "Für Team-Support"
+        "note": "For team support"
       }
     ],
     "mainStats": {

@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Favonius Lance",
-      "note": "Best in Slot for energy-Support"
+      "note": "Best in Slot for energy support"
     },
     {
       "rank": 2,
@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Black Tassel (R5)",
-      "note": "Für maximalen HP-Skalierungs-Buff"
+      "note": "For maximum HP-scaling buff"
     },
     {
       "rank": 4,
@@ -37,12 +37,12 @@
       {
         "rank": 2,
         "pieces": "4x Instructor",
-        "note": "Sehr stark in Arlecchino- or Mualani-Vape-Teams"
+        "note": "Very strong in Arlecchino or Mualani Vape teams"
       },
       {
         "rank": 3,
         "pieces": "4x Emblem of Severed Fate",
-        "note": "Für C6 Off-Field Sub-DPS"
+        "note": "For C6 off-field Sub-DPS"
       }
     ],
     "mainStats": {
@@ -83,7 +83,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Auf C6 ermöglicht Candace AoE-Hydro-Applikation for Arlecchino."
+      "note": "At C6, Candace enables AoE Hydro application for Arlecchino."
     }
   ]
 }

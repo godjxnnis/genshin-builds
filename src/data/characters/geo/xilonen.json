@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Peak Patrol Song",
-      "note": "Best in Slot (Signature, bis zu +25.6% All Elemental DMG for das Team)"
+      "note": "Best in Slot (Signature, up to +25.6% All Elemental DMG for the team)"
     },
     {
       "rank": 2,
       "name": "Favonius Sword",
-      "note": "Beste 4★ Allround-Option (löst energy for das ganze Team)"
+      "note": "Best 4★ all-round option (solves energy for the entire team)"
     },
     {
       "rank": 3,
       "name": "Flute of Ezpitzal (R5)",
-      "note": "Beste F2P-Schmiedewaffe (DEF% for healing and Signature-Passiv)"
+      "note": "Best F2P craftable weapon (DEF% for healing and Signature passive)"
     },
     {
       "rank": 4,
       "name": "Freedom-Sworn",
-      "note": "Starke 5★ Support-Alternative"
+      "note": "Strong 5★ support alternative"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Archaic Petra",
-        "note": "Nur falls bereits ein anderer Natlan-Charakter Cinder City trägt"
+        "note": "Only if another Natlan character already holds Cinder City"
       }
     ],
     "mainStats": {
@@ -63,7 +63,7 @@
   "endgameStats": [
     {
       "stat": "DEF",
-      "target": "2,800 – 3,400+ (3,200+ needed for full Signature buff)"
+      "target": "2,800 – 3,400+ (3,200+ required for full Signature buff)"
     },
     {
       "stat": "Energy Recharge",
@@ -79,7 +79,7 @@
         "Xilonen",
         "Bennett"
       ],
-      "note": "Funktioniert in jedem Team with mindestens 2 Pyro/Hydro/Cryo/Electro-Charakteren."
+      "note": "Works in any team with at least 2 Pyro/Hydro/Cryo/Electro characters."
     }
   ]
 }

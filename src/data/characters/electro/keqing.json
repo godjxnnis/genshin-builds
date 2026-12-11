@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Primordial Jade Cutter / Haran Geppaku Futsu",
-      "note": "Sehr starke 5★ Alternativen"
+      "note": "Very strong 5★ alternatives"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Lion's Roar (R5) / Iron Sting",
-      "note": "Beste F2P/Gacha-4★-Optionen"
+      "note": "Best F2P/gacha 4★ options"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "2x Thundering Fury + 2x ATK%/EM",
-        "note": "Gute Übergangslösung"
+        "note": "Good transitional option"
       }
     ],
     "mainStats": {
@@ -86,7 +86,7 @@
         "Nahida",
         "Kazuha"
       ],
-      "note": "Schnelles Quickswap-Team with extrem vielen Aggravate-Auslösern."
+      "note": "Fast quickswap team with a high number of Aggravate triggers."
     }
   ]
 }

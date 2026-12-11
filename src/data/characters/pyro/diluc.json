@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Beacon of the Reed Sea",
-      "note": "Best in Slot for CRIT-Statistik"
+      "note": "Best in Slot for CRIT stats"
     },
     {
       "rank": 2,
       "name": "Wolf's Gravestone",
-      "note": "Klassische Signature-Alternative with Team-ATK-Buff"
+      "note": "Classic Signature alternative with team ATK buff"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Rainslasher (R5) / Mailed Flower (R5)",
-      "note": "Sehr stark in Vaporize/Melt"
+      "note": "Very strong in Vaporize/Melt"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Crimson Witch of Flames",
-        "note": "Best in Slot (nutzt alle 3 Stacks)"
+        "note": "Best in Slot (utilizes all 3 stacks)"
       },
       {
         "rank": 2,
@@ -86,7 +86,7 @@
         "Furina",
         "Bennett"
       ],
-      "note": "Nutzt Dilucs extrem high Plunge-Multiplikator."
+      "note": "Takes advantage of Diluc's extremely high Plunge multiplier."
     },
     {
       "name": "Classic Vaporize",
@@ -96,7 +96,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Solides Standard-Team for Einsteiger and Veteranen."
+      "note": "Solid standard team for beginners and veterans alike."
     }
   ]
 }

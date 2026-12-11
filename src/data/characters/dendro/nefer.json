@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Blackmarrow Lantern (R5)",
-      "note": "Beste F2P-Schmiedewaffe aus Nod-Krai"
+      "note": "Best F2P craftable weapon from Nod-Krai"
     },
     {
       "rank": 4,
       "name": "The Widsith (R5)",
-      "note": "Beste 4★ Gacha-Option"
+      "note": "Best 4★ gacha option"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Night of the Sky's Unveiling",
-        "note": "Best in Slot (+30% CRIT Rate & Lunar-Reaktions-DMG)"
+        "note": "Best in Slot (+30% CRIT Rate & Lunar reaction DMG)"
       },
       {
         "rank": 2,
         "pieces": "4x Gilded Dreams",
-        "note": "Gute Alternative"
+        "note": "Good alternative"
       }
     ],
     "mainStats": {
@@ -81,7 +81,7 @@
         "Columbina",
         "Nahida"
       ],
-      "note": "Verbraucht Verdant Dew for extrem starke Lunar-Bloom-Treffer."
+      "note": "Consumes Verdant Dew for extremely strong Lunar-Bloom hits."
     }
   ]
 }

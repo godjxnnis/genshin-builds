@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Xiphos' Moonlight (R5)",
-      "note": "Beste 4★ Gacha-Waffe (EM + Team-Energy-Recharge)"
+      "note": "Best 4★ gacha weapon (EM + team Energy Recharge)"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Iron Sting / Toukabou Shigure",
-      "note": "Beste F2P-EM-Schwerter"
+      "note": "Best F2P EM swords"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Instructor",
-        "note": "Nischen-Option for reine Reaktions-Teams"
+        "note": "Niche option for pure reaction teams"
       }
     ],
     "mainStats": {
@@ -65,7 +65,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "160% – 200% (140% ab C1)"
+      "target": "160% – 200% (140% from C1)"
     }
   ],
   "teams": [

@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Skyward Harp / Elegy for the End",
-      "note": "Best 5★ optionen (hohe Base-ATK 674 / Team-Buff)"
+      "note": "Best 5★ options (high 674 Base ATK / team buff)"
     },
     {
       "rank": 2,
       "name": "Mouun's Moon (R5) / Alley Hunter",
-      "note": "Hohe Base-ATK (565) unter 4★-Waffen"
+      "note": "High Base ATK (565) among 4★ weapons"
     },
     {
       "rank": 3,
       "name": "Favonius Warbow / Sacrificial Bow",
-      "note": "Beste F2P/Standard-4★-Optionen for energy"
+      "note": "Best F2P/standard 4★ options for energy"
     }
   ],
   "artifacts": {
@@ -27,12 +27,12 @@
       {
         "rank": 1,
         "pieces": "4x Emblem of Severed Fate",
-        "note": "Best in Slot for persönlichen Burst-DMG"
+        "note": "Best in Slot for personal Burst DMG"
       },
       {
         "rank": 2,
         "pieces": "4x Noblesse Oblige",
-        "note": "Falls niemand anderes im Team Noblesse trägt"
+        "note": "If no one else on the team holds Noblesse"
       }
     ],
     "mainStats": {
@@ -77,7 +77,7 @@
         "Chevreuse",
         "Bennett"
       ],
-      "note": "Auf C6 gibt sie +60% Electro CRIT DMG."
+      "note": "At C6, she grants +60% Electro CRIT DMG."
     }
   ]
 }

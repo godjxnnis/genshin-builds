@@ -14,12 +14,12 @@
     {
       "rank": 2,
       "name": "Whiteblind (R5)",
-      "note": "Beste F2P-DEF%-Waffe"
+      "note": "Best F2P DEF% weapon"
     },
     {
       "rank": 3,
       "name": "Redhorn Stonethresher / Serpent Spine",
-      "note": "Für Sub-DPS-Builds"
+      "note": "For Sub-DPS builds"
     }
   ],
   "artifacts": {
@@ -27,12 +27,12 @@
       {
         "rank": 1,
         "pieces": "4x Husk of Opulent Dreams",
-        "note": "Best in Slot for DEF-Skalierung"
+        "note": "Best in Slot for DEF scaling"
       },
       {
         "rank": 2,
         "pieces": "4x Tenacity of the Millelith / 4x Noblesse Oblige",
-        "note": "Für Team-Support"
+        "note": "For team support"
       }
     ],
     "mainStats": {

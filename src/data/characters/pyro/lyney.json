@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Aqua Simulacra",
-      "note": "Sehr starke 5★ CRIT-DMG-Alternative"
+      "note": "Very strong 5★ CRIT DMG alternative"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Song of Stillness (R5)",
-      "note": "Beste F2P-Schmiedewaffe"
+      "note": "Best F2P craftable weapon"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Best in Slot durch eigene HP-Schwankungen"
+        "note": "Best in Slot thanks to built-in HP fluctuations"
       },
       {
         "rank": 2,
         "pieces": "4x Lavawalker",
-        "note": "Gute Alternative in reinen Mono-Pyro-Teams"
+        "note": "Good alternative in pure Mono Pyro teams"
       }
     ],
     "mainStats": {
@@ -65,7 +65,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "55% – 64% (mit MH 4pc)"
+      "target": "55% – 64% (with MH 4pc)"
     },
     {
       "stat": "CRIT DMG",
@@ -85,7 +85,7 @@
         "Kazuha",
         "Zhongli"
       ],
-      "note": "Nutzt Lyneys Passive for maximalen DMG gegen Pyro-betroffene Gegner."
+      "note": "Utilizes Lyney's passive for maximum DMG against Pyro-affected enemies."
     },
     {
       "name": "Chevreuse Overload",
@@ -95,7 +95,7 @@
         "Chevreuse",
         "Bennett"
       ],
-      "note": "Starke Alternative with RES-Shred durch Chevreuse."
+      "note": "Strong alternative with RES shred from Chevreuse."
     }
   ]
 }

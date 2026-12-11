@@ -14,12 +14,12 @@
     {
       "rank": 2,
       "name": "Favonius Codex",
-      "note": "Für high Team-ER needs"
+      "note": "For high team ER needs"
     },
     {
       "rank": 3,
       "name": "Kagura's Verity / The Widsith (R5)",
-      "note": "Für Aggravate Sub-DPS / On-Field DPS"
+      "note": "For Aggravate Sub-DPS / On-Field DPS"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 2,
         "pieces": "4x Emblem of Severed Fate / 4x Thundering Fury",
-        "note": "Für DPS-Builds"
+        "note": "For DPS builds"
       }
     ],
     "mainStats": {
@@ -74,7 +74,7 @@
         "Chevreuse",
         "Bennett"
       ],
-      "note": "Senkt gegnerische DEF um 15% durch ihren Burst."
+      "note": "Decreases enemy DEF by 15% via her Burst."
     }
   ]
 }

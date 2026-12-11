@@ -14,12 +14,12 @@
     {
       "rank": 2,
       "name": "Beacon of the Reed Sea / Redhorn Stonethresher",
-      "note": "Sehr starke 5★ CRIT-Alternativen"
+      "note": "Very strong 5★ CRIT alternatives"
     },
     {
       "rank": 3,
       "name": "Serpent Spine (R5)",
-      "note": "Best 4★ Battle Pass option (nahe an 5★-Waffen)"
+      "note": "Best 4★ Battle Pass option (close to 5★ weapons)"
     },
     {
       "rank": 4,
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Sehr stark in Teams with Furina"
+        "note": "Very strong in teams with Furina"
       }
     ],
     "mainStats": {
@@ -65,7 +65,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "75% – 85%+ (crucial for the Skill shot)"
+      "target": "75% – 85%+ (critical for her Skill shot)"
     },
     {
       "stat": "CRIT DMG",
@@ -85,7 +85,7 @@
         "Furina",
         "Bennett"
       ],
-      "note": "Xilonen liefert Geo-Resonanz, Cinder City, healing and Kristalle."
+      "note": "Xilonen provides Geo Resonance, Cinder City, healing, and Crystallize shards."
     }
   ]
 }

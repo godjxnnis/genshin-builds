@@ -14,12 +14,12 @@
     {
       "rank": 2,
       "name": "Kagura's Verity",
-      "note": "Sehr stark for persönlichen Spread-DMG"
+      "note": "Very strong for personal Spread DMG"
     },
     {
       "rank": 3,
       "name": "Sacrificial Fragments (R5)",
-      "note": "Beste 4★ EM-Option"
+      "note": "Best 4★ EM option"
     },
     {
       "rank": 4,
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Gilded Dreams",
-        "note": "Nur wenn ein anderes Teammitglied Deepwood trägt"
+        "note": "Only when another teammate holds Deepwood"
       }
     ],
     "mainStats": {
@@ -63,7 +63,7 @@
   "endgameStats": [
     {
       "stat": "Elemental Mastery",
-      "target": "800 – 1.000 (bis 1.000 for full A4 passive)"
+      "target": "800 – 1,000 (up to 1,000 for full A4 passive)"
     },
     {
       "stat": "CRIT Rate",
@@ -87,7 +87,7 @@
         "Xingqiu",
         "Kuki Shinobu"
       ],
-      "note": "Das Rückgrat fast aller Dendro-Teams im Spiel."
+      "note": "The backbone of nearly every Dendro team in the game."
     }
   ]
 }

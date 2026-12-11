@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Ring of Yaxche (R5)",
-      "note": "Beste F2P-Schmiedewaffe aus Natlan"
+      "note": "Best F2P craftable weapon from Natlan"
     },
     {
       "rank": 4,
       "name": "The Widsith (R5)",
-      "note": "Extrem high Burst-DMG at gutem RNG-Buff"
+      "note": "Extremely high Burst DMG with a favorable RNG buff"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Heart of Depth",
-        "note": "Übergangsset"
+        "note": "Transitional set"
       }
     ],
     "mainStats": {
@@ -86,7 +86,7 @@
         "Xilonen",
         "Nahida"
       ],
-      "note": "Maximiert den DMG ihrer Sharky-Bites durch Forward-Vaporize."
+      "note": "Maximizes her Sharky Bite DMG via Forward Vaporize."
     },
     {
       "name": "Burn-Vape F2P",
@@ -96,7 +96,7 @@
         "Sucrose",
         "Yaoyao"
       ],
-      "note": "Burning hält die Pyro-Aura stabil auf den Gegnern."
+      "note": "Burning keeps a stable Pyro aura on enemies."
     }
   ]
 }

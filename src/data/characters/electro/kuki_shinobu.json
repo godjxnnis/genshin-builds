@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Key of Khaj-Nisut",
-      "note": "Best in Slot (5★ HP% + riesiger EM-Bonus)"
+      "note": "Best in Slot (5★ HP% + massive EM bonus)"
     },
     {
       "rank": 2,
       "name": "Freedom-Sworn",
-      "note": "Starke 5★ EM-Support-Option"
+      "note": "Strong 5★ EM support option"
     },
     {
       "rank": 3,
       "name": "Xiphos' Moonlight (R5)",
-      "note": "Beste 4★ Gacha-Waffe (EM + Team-ER)"
+      "note": "Best 4★ gacha weapon (EM + team ER)"
     },
     {
       "rank": 4,
       "name": "Iron Sting / Toukabou Shigure",
-      "note": "Beste F2P-EM-Waffen"
+      "note": "Best F2P EM weapons"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Flower of Paradise Lost",
-        "note": "Best in Slot for maximalen Hyperbloom-DMG"
+        "note": "Best in Slot for maximum Hyperbloom DMG"
       },
       {
         "rank": 2,
         "pieces": "4x Gilded Dreams",
-        "note": "Fast gleichwertige and resin-effizientere Alternative"
+        "note": "Nearly equivalent and more resin-efficient alternative"
       }
     ],
     "mainStats": {
@@ -60,7 +60,7 @@
   "endgameStats": [
     {
       "stat": "Level",
-      "target": "90/90 (essential for reaction DMG)"
+      "target": "90/90 (mandatory for reaction damage)"
     },
     {
       "stat": "Elemental Mastery",
@@ -80,7 +80,7 @@
         "Xingqiu",
         "Kuki Shinobu"
       ],
-      "note": "Eines der stärksten and konsistentesten Meta-Teams."
+      "note": "One of the strongest and most consistent meta teams."
     }
   ]
 }

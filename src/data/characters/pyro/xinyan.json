@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Redhorn Stonethresher",
-      "note": "Best in Slot for CRIT DMG and DEF-Skalierung"
+      "note": "Best in Slot for CRIT DMG and DEF scaling"
     },
     {
       "rank": 2,
       "name": "Song of Broken Pines / Wolf's Gravestone",
-      "note": "Starke 5★ Physical/ATK-Alternativen"
+      "note": "Strong 5★ Physical/ATK alternatives"
     },
     {
       "rank": 3,
       "name": "Serpent Spine (R5)",
-      "note": "Beste 4★ DPS-Option"
+      "note": "Best 4★ DPS option"
     },
     {
       "rank": 4,
       "name": "Favonius Greatsword / Sacrificial Greatsword",
-      "note": "Für Support/shield-Builds"
+      "note": "For support/shield builds"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Tenacity of the Millelith",
-        "note": "Für reinen shield-Support"
+        "note": "For pure shield support"
       }
     ],
     "mainStats": {
@@ -84,7 +84,7 @@
         "Rosaria",
         "Bennett"
       ],
-      "note": "Nutzt Superconduct and C2-Burst-Crit."
+      "note": "Utilizes Superconduct and C2 Burst CRIT."
     }
   ]
 }

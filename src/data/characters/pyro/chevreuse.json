@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Dialogues of the Desert Sages (R5)",
-      "note": "Best in Slot Event-Waffe (HP% + energy)"
+      "note": "Best in Slot event weapon (HP% + energy)"
     },
     {
       "rank": 2,
       "name": "Black Tassel (R5)",
-      "note": "Beste 3★ F2P-Option um leicht 40.000 HP zu erreichen"
+      "note": "Best 3★ F2P option to easily reach 40,000 HP"
     },
     {
       "rank": 3,
       "name": "Rightful Reward (R5)",
-      "note": "Sehr gute Fontaine-Schmiedewaffe (HP% + energy)"
+      "note": "Very good Fontaine craftable weapon (HP% + energy)"
     },
     {
       "rank": 4,
       "name": "Favonius Lance",
-      "note": "Für Team-energy (benötigt CRIT Rate)"
+      "note": "For team energy (requires CRIT Rate)"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot for zusätzlichen +20% ATK-Buff"
+        "note": "Best in Slot for an additional +20% ATK buff"
       },
       {
         "rank": 2,
         "pieces": "4x Song of Days Past",
-        "note": "Gute Alternative, falls bereits jemand Noblesse trägt"
+        "note": "Good alternative if someone else already holds Noblesse"
       }
     ],
     "mainStats": {
@@ -56,13 +56,13 @@
       "HP%",
       "Energy Recharge",
       "Flat HP",
-      "CRIT Rate (nur with Favonius)"
+      "CRIT Rate (only with Favonius)"
     ]
   },
   "endgameStats": [
     {
       "stat": "HP",
-      "target": "40.000 (Maximum for ihren +40% ATK-Passivbuff)"
+      "target": "40,000 (maximum for her +40% ATK passive buff)"
     },
     {
       "stat": "Energy Recharge",
@@ -78,7 +78,7 @@
         "Chevreuse",
         "Bennett"
       ],
-      "note": "Ersetzt Kazuha in reinen Pyro/Electro-Teams."
+      "note": "Replaces Kazuha in pure Pyro/Electro teams."
     },
     {
       "name": "Clorinde Overload",
@@ -88,7 +88,7 @@
         "Chevreuse",
         "Thoma"
       ],
-      "note": "Extrem starkes and flüssiges Aggravate-freies Team."
+      "note": "Extremely strong and fluid non-Aggravate team."
     }
   ]
 }

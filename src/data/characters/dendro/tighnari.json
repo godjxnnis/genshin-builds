@@ -14,12 +14,12 @@
     {
       "rank": 2,
       "name": "Aqua Simulacra / The First Great Magic / Polar Star",
-      "note": "Sehr starke 5★ CRIT-Alternativen"
+      "note": "Very strong 5★ CRIT alternatives"
     },
     {
       "rank": 3,
       "name": "Slingshot (R5)",
-      "note": "Beste F2P-Waffe (3★, schlägt alle 4★-Bögen)"
+      "note": "Best F2P weapon (3★, beats all 4★ bows)"
     },
     {
       "rank": 4,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Wanderer's Troupe",
-        "note": "Best in Slot (sehr leicht über Strongbox farmbar)"
+        "note": "Best in Slot (very easy to farm via Strongbox)"
       },
       {
         "rank": 2,
         "pieces": "4x Gilded Dreams",
-        "note": "Gleichwertige Alternative"
+        "note": "Equivalent alternative"
       }
     ],
     "mainStats": {
@@ -86,7 +86,7 @@
         "Nahida",
         "Zhongli"
       ],
-      "note": "Kurze 12-Sekunden-Rotationen with extrem high Single-Target-DMG."
+      "note": "Short 12-second rotations with extremely high single-target DMG."
     }
   ]
 }

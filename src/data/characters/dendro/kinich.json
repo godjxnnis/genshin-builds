@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Beacon of the Reed Sea / Verdict",
-      "note": "Starke 5★ CRIT-Alternativen"
+      "note": "Strong 5★ CRIT alternatives"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Earth Shaker (R5)",
-      "note": "Beste F2P-Schmiedewaffe aus Natlan"
+      "note": "Best F2P craftable weapon from Natlan"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Unfinished Reverie",
-        "note": "Gute Alternative in Burning-Teams"
+        "note": "Good alternative in Burning teams"
       }
     ],
     "mainStats": {
@@ -85,7 +85,7 @@
         "Mavuika",
         "Bennett"
       ],
-      "note": "Maximiert die Anzahl seiner Loop-Shots durch konstantes Burning."
+      "note": "Maximizes her Loop Shot count through constant Burning."
     }
   ]
 }

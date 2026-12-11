@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Engulfing Lightning",
-      "note": "Best in Slot (löst ER-Bedarf and gibt ATK)"
+      "note": "Best in Slot (solves ER needs and provides ATK)"
     },
     {
       "rank": 2,
@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "The Catch (R5)",
-      "note": "Beste F2P-Waffe (Angeln in Inazuma)"
+      "note": "Best F2P weapon (fishing in Inazuma)"
     },
     {
       "rank": 4,
       "name": "Favonius Lance",
-      "note": "Sehr gut at extremem ER needs"
+      "note": "Very good at extreme ER needs"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Crimson Witch of Flames",
-        "note": "Nur at niedrigem ER-Bedarf sinnvoll"
+        "note": "Only worthwhile at low ER needs"
       }
     ],
     "mainStats": {
@@ -92,7 +92,7 @@
         "Xingqiu",
         "Bennett"
       ],
-      "note": "Eines der zuverlässigsten and stärksten 4★-Kern-Teams."
+      "note": "One of the most reliable and strongest 4★ core teams."
     },
     {
       "name": "Childe International",
@@ -102,7 +102,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Extremer AoE-DMG durch Pyronado-Vaporize."
+      "note": "Extreme AoE DMG through Pyronado Vaporize."
     }
   ]
 }

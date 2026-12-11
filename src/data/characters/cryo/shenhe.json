@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Tamayuratei no Ohanashi (R5) / Missive Windspear (R5)",
-      "note": "Beste F2P-Event-Waffen"
+      "note": "Best F2P event weapons"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "2x Gladiator + 2x Shimenawa (+18% ATK x2)",
-        "note": "Für maximale Icy-Quill-Skalierung"
+        "note": "For maximum Icy Quill scaling"
       }
     ],
     "mainStats": {
@@ -66,7 +66,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "175% – 200% (150% ab C1)"
+      "target": "175% – 200% (150% from C1)"
     }
   ],
   "teams": [

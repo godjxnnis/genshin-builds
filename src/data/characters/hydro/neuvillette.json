@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Tome of the Eternal Flow",
-      "note": "Best in Slot (Signature, massiver Vorsprung)"
+      "note": "Best in Slot (Signature, massive lead)"
     },
     {
       "rank": 2,
       "name": "Sacrificial Jade (R5)",
-      "note": "Best 4★ option (Battle Pass, nahe an Signature)"
+      "note": "Best 4★ option (Battle Pass; close to Signature)"
     },
     {
       "rank": 3,
       "name": "Surf's Up / Jadefall's Splendor",
-      "note": "Starke 5★ HP/CRIT-Alternativen"
+      "note": "Strong 5★ HP/CRIT alternatives"
     },
     {
       "rank": 4,
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Heart of Depth",
-        "note": "Übergangslösung bis zum fertigen MH-Set"
+        "note": "Transitional option until your MH set is complete"
       }
     ],
     "mainStats": {
@@ -63,11 +63,11 @@
   "endgameStats": [
     {
       "stat": "HP",
-      "target": "36,000 – 42,000+ (with Hydro resonance)"
+      "target": "36,000 – 42,000+ (with Hydro Resonance)"
     },
     {
       "stat": "CRIT Rate",
-      "target": "55% – 64% (mit MH 4pc)"
+      "target": "55% – 64% (with MH 4pc)"
     },
     {
       "stat": "CRIT DMG",
@@ -87,7 +87,7 @@
         "Kazuha",
         "Xilonen"
       ],
-      "note": "Eines der stärksten and komfortabelsten Teams im Spiel."
+      "note": "One of the strongest and most comfortable teams in the game."
     },
     {
       "name": "F2P Electro-Charged",
@@ -97,7 +97,7 @@
         "Sucrose",
         "Layla"
       ],
-      "note": "Sehr stark auch without weitere 5★-Charaktere."
+      "note": "Very strong even without additional 5★ characters."
     }
   ]
 }

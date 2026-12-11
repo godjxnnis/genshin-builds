@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Beacon of the Reed Sea",
-      "note": "Sehr starke 5★ CRIT-Alternative"
+      "note": "Very strong 5★ CRIT alternative"
     },
     {
       "rank": 3,
@@ -78,7 +78,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "0% (uses Fighting Spirit instead of Energy)"
+      "target": "0% (uses Fighting Spirit instead of energy)"
     }
   ],
   "teams": [
@@ -90,7 +90,7 @@
         "Xilonen",
         "Bennett"
       ],
-      "note": "Stärkstes Meta-Team for maximale Burst- and Charged-Attack-Zahlen."
+      "note": "Strongest meta team for maximum Burst and Charged Attack numbers."
     },
     {
       "name": "Double Hydro Vaporize",
@@ -100,7 +100,7 @@
         "Yelan",
         "Xilonen"
       ],
-      "note": "Konstante Hydro-Aura for verlässliche Verdampfen-Reaktionen."
+      "note": "Consistent Hydro aura for reliable Vaporize reactions."
     }
   ]
 }

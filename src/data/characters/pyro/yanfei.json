@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Tome of the Eternal Flow / Kagura's Verity",
-      "note": "Beste 5★ CRIT-Katalysatoren"
+      "note": "Best 5★ CRIT catalysts"
     },
     {
       "rank": 2,
       "name": "Lost Prayer to the Sacred Winds",
-      "note": "Sehr stark durch CRIT Rate and Movement Speed"
+      "note": "Very strong thanks to CRIT Rate and Movement Speed"
     },
     {
       "rank": 3,
       "name": "The Widsith (R5)",
-      "note": "Beste 4★ DPS-Option"
+      "note": "Best 4★ DPS option"
     },
     {
       "rank": 4,
@@ -42,7 +42,7 @@
       {
         "rank": 3,
         "pieces": "4x Noblesse Oblige",
-        "note": "Für C4 Shield-Support"
+        "note": "For C4 shield support"
       }
     ],
     "mainStats": {
@@ -92,7 +92,7 @@
         "Xingqiu",
         "Bennett"
       ],
-      "note": "Verlässlicher Charged-Attack-Vaporize."
+      "note": "Reliable Charged Attack Vaporize."
     },
     {
       "name": "Hu Tao VV Vape (Tankfei)",
@@ -102,7 +102,7 @@
         "Kazuha",
         "Yanfei"
       ],
-      "note": "Nutzt Yanfeis C4-shield and Pyro-Resonanz for Swirl-Setups."
+      "note": "Utilizes Yanfei's C4 shield and Pyro Resonance for Swirl setups."
     }
   ]
 }

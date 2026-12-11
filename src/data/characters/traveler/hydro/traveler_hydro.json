@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Sacrificial Sword",
-      "note": "Für mehr Sourcewater Droplets"
+      "note": "For more Sourcewater Droplets"
     }
   ],
   "artifacts": {
@@ -50,7 +50,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "50%+ (mit Favonius Sword)"
+      "target": "50%+ (with Favonius Sword)"
     }
   ],
   "teams": [
@@ -62,7 +62,7 @@
         "Kazuha",
         "Layla"
       ],
-      "note": "Erzeugt Sourcewater Droplets, die Neuvillette for schnelle Charged Attacks absorbieren kann."
+      "note": "Generates Sourcewater Droplets that Neuvillette can absorb for rapid Charged Attacks."
     }
   ]
 }

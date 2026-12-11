@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Iron Sting / Toukabou Shigure",
-      "note": "Für EM-Swirl-Builds"
+      "note": "For EM Swirl builds"
     }
   ],
   "artifacts": {
@@ -62,7 +62,7 @@
         "Bennett",
         "Traveler (Anemo)"
       ],
-      "note": "Senkt auf C6 zusätzlich gegnerische Elementar-RES um 20%."
+      "note": "At C6, additionally decreases enemy Elemental RES by 20%."
     }
   ]
 }

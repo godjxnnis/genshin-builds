@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Favonius Warbow",
-      "note": "Undisputed Best in Slot (einzige wirklich relevante Waffe)"
+      "note": "Undisputed Best in Slot (only truly relevant weapon)"
     },
     {
       "rank": 2,
       "name": "Elegy for the End",
-      "note": "Nur at extrem high ER-Substats"
+      "note": "Only with extremely high ER substats"
     }
   ],
   "artifacts": {
@@ -22,7 +22,7 @@
       {
         "rank": 1,
         "pieces": "4x The Exile",
-        "note": "Best in Slot um Ittos and Chioris ER needs zu senken"
+        "note": "Best in Slot to lower Itto's and Chiori's ER needs"
       },
       {
         "rank": 2,
@@ -67,7 +67,7 @@
         "Chiori",
         "Zhongli"
       ],
-      "note": "Benötigt 3 Geo-Charaktere im Team for volle Buffs (ab C6 +40% Geo CRIT DMG)."
+      "note": "Requires 3 Geo characters on the team for full buffs (+40% Geo CRIT DMG at C6)."
     }
   ]
 }

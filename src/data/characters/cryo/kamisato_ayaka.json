@@ -14,17 +14,17 @@
     {
       "rank": 2,
       "name": "Haran Geppaku Futsu / Light of Foliar Incision",
-      "note": "Starke 5★ CRIT-Alternativen"
+      "note": "Strong 5★ CRIT alternatives"
     },
     {
       "rank": 3,
       "name": "Amenoma Kageuchi (R5)",
-      "note": "Beste F2P-Waffe (reduziert ER-Bedarf massiv)"
+      "note": "Best F2P weapon (massively reduces ER needs)"
     },
     {
       "rank": 4,
       "name": "Finale of the Deep (R5)",
-      "note": "Höherer DMG als Amenoma with Heiler im Team"
+      "note": "Higher DMG than Amenoma with a healer on the team"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Blizzard Strayer",
-        "note": "Best in Slot (+40% CRIT Rate gegen gefrorene Gegner)"
+        "note": "Best in Slot (+40% CRIT Rate against frozen enemies)"
       },
       {
         "rank": 2,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Sehr stark gegen Bosse in Furina-Teams"
+        "note": "Very strong against bosses in Furina teams"
       }
     ],
     "mainStats": {
@@ -56,7 +56,7 @@
       "CRIT DMG",
       "ATK%",
       "Energy Recharge",
-      "CRIT Rate (bis max 45%)"
+      "CRIT Rate (up to max 45%)"
     ]
   },
   "endgameStats": [

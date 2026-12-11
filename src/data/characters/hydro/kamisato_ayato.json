@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Primordial Jade Cutter / Mistsplitter Reforged",
-      "note": "Nahezu gleichwertige 5★ Alternativen"
+      "note": "Nearly equivalent 5★ alternatives"
     },
     {
       "rank": 3,
@@ -32,17 +32,17 @@
       {
         "rank": 1,
         "pieces": "4x Gladiator's Finale",
-        "note": "Best in Slot (zuverlässig unabhängig vom Ping)"
+        "note": "Best in Slot (reliable regardless of ping)"
       },
       {
         "rank": 2,
         "pieces": "4x Echoes of an Offering",
-        "note": "Best in Slot at niedrigem Ping (<60ms)"
+        "note": "Best in Slot at low ping (<60ms)"
       },
       {
         "rank": 3,
         "pieces": "4x Heart of Depth",
-        "note": "Sehr gute Alternative"
+        "note": "Very good alternative"
       }
     ],
     "mainStats": {
@@ -91,7 +91,7 @@
         "Kuki Shinobu",
         "Yelan"
       ],
-      "note": "Extrem einsteigerfreundlich and verlässlich."
+      "note": "Extremely beginner-friendly and reliable."
     },
     {
       "name": "Ayato Soup",
@@ -101,7 +101,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Starker AoE-DMG durch überlagerte Reaktionen."
+      "note": "Strong AoE DMG through overlapping reactions."
     }
   ]
 }

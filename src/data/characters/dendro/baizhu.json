@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Prototype Amber (R5)",
-      "note": "Best in Slot for fast alle Teams (HP% + energy + Team-Heal)"
+      "note": "Best in Slot for almost all teams (HP% + energy + team heal)"
     },
     {
       "rank": 2,
       "name": "Jadefall's Splendor",
-      "note": "Signature-Waffe (nur leicht besser als Prototype Amber)"
+      "note": "Signature weapon (only slightly better than Prototype Amber)"
     },
     {
       "rank": 3,
       "name": "Favonius Codex",
-      "note": "Für zusätzlichen Team-energy-Support"
+      "note": "For additional team energy support"
     },
     {
       "rank": 4,
       "name": "Thrilling Tales of Dragon Slayers (R5)",
-      "note": "Für ATK-Carries at sehr high ER aus Substats"
+      "note": "For ATK carries with very high ER from substats"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Deepwood Memories",
-        "note": "Best in Slot, falls niemand anderes Deepwood trägt"
+        "note": "Best in Slot if no one else holds Deepwood"
       },
       {
         "rank": 2,
@@ -62,11 +62,11 @@
   "endgameStats": [
     {
       "stat": "HP",
-      "target": "45.000 – 50.000 (Cap for seinen Reaktions-Buff)"
+      "target": "45,000 – 50,000 (cap for his reaction buff)"
     },
     {
       "stat": "Energy Recharge",
-      "target": "180% – 220% (160% ab C1)"
+      "target": "180% – 220% (160% from C1)"
     }
   ],
   "teams": [
@@ -78,7 +78,7 @@
         "Nahida",
         "Baizhu"
       ],
-      "note": "Deckt Team-healing, Dendro-Resonanz and Unterbrechungsresistenz ab."
+      "note": "Covers teamwide healing, Dendro Resonance, and interruption resistance."
     }
   ]
 }

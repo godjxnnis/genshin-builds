@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Favonius Warbow",
-      "note": "Beste 4★ energy-Option"
+      "note": "Best 4★ energy option"
     },
     {
       "rank": 4,
       "name": "The Stringless (R5)",
-      "note": "Für Sub-DPS-Builds"
+      "note": "For Sub-DPS builds"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Silken Moon's Serenade / 4x Noblesse Oblige",
-        "note": "Für Team-Support"
+        "note": "For team support"
       }
     ],
     "mainStats": {
@@ -87,7 +87,7 @@
         "Columbina",
         "Illuga"
       ],
-      "note": "Verstärkt Geo- and Lunar-Crystallize-Teams."
+      "note": "Enhances Geo and Lunar-Crystallize teams."
     }
   ]
 }

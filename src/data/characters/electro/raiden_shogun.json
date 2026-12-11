@@ -14,12 +14,12 @@
     {
       "rank": 2,
       "name": "Staff of Homa / Primordial Jade Winged-Spear",
-      "note": "Starke 5★ CRIT-Alternativen"
+      "note": "Strong 5★ CRIT alternatives"
     },
     {
       "rank": 3,
       "name": "The Catch (R5)",
-      "note": "Beste F2P-Waffe for Burst-DPS"
+      "note": "Best F2P weapon for Burst DPS"
     },
     {
       "rank": 4,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Emblem of Severed Fate",
-        "note": "Undisputed Best in Slot for Burst-DPS"
+        "note": "Undisputed Best in Slot for Burst DPS"
       },
       {
         "rank": 2,
         "pieces": "4x Flower of Paradise Lost / 4x Gilded Dreams",
-        "note": "Für Full-EM Off-Field Hyperbloom"
+        "note": "For Full-EM off-field Hyperbloom"
       }
     ],
     "mainStats": {
@@ -91,7 +91,7 @@
         "Chevreuse",
         "Bennett"
       ],
-      "note": "Maximiert Raidens Initial-Slash-DMG (besonders ab C2)."
+      "note": "Maximizes Raiden's initial slash DMG (especially from C2)."
     },
     {
       "name": "Raiden National",
@@ -101,7 +101,7 @@
         "Xingqiu",
         "Bennett"
       ],
-      "note": "Klassisches, extrem konsistentes Allround-Team."
+      "note": "Classic, extremely consistent all-round team."
     }
   ]
 }

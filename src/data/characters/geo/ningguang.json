@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Kagura's Verity / Lost Prayer / Memory of Dust",
-      "note": "Beste 5★ DPS-Katalysatoren"
+      "note": "Best 5★ DPS catalysts"
     },
     {
       "rank": 2,
       "name": "The Widsith (R5)",
-      "note": "Beste 4★ DPS-Option"
+      "note": "Best 4★ DPS option"
     },
     {
       "rank": 3,
       "name": "Thrilling Tales of Dragon Slayers (R5) / Prototype Amber",
-      "note": "Für Navia- or Geo-Support-Builds"
+      "note": "For Navia or Geo support builds"
     }
   ],
   "artifacts": {
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Nighttime Whispers in the Echoing Woods",
-        "note": "Best in Slot for persönlichen DMG"
+        "note": "Best in Slot for personal DMG"
       },
       {
         "rank": 2,
@@ -80,7 +80,7 @@
         "Xiangling",
         "Bennett"
       ],
-      "note": "Gibt +12% Geo DMG durch den Jade Screen and erzeugt Geo-Partikel."
+      "note": "Grants +12% Geo DMG via the Jade Screen and generates Geo particles."
     }
   ]
 }

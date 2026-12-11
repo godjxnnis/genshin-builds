@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Aquila Favonia / Mistsplitter Reforged",
-      "note": "Höchste Base-ATK (674) for maximalen ATK-Buff"
+      "note": "Highest Base ATK (674) for maximum ATK buff"
     },
     {
       "rank": 2,
       "name": "Skyward Blade",
-      "note": "Hohe Base-ATK (608) + 55.1% ER"
+      "note": "High Base ATK (608) + 55.1% ER"
     },
     {
       "rank": 3,
       "name": "The Alley Flash",
-      "note": "Höchste Base-ATK unter 4★-Waffen (620)"
+      "note": "Highest Base ATK among 4★ weapons (620)"
     },
     {
       "rank": 4,
       "name": "Sapwood Blade",
-      "note": "Beste F2P-Schmiedewaffe (565 Base-ATK + ER)"
+      "note": "Best F2P craftable weapon (565 Base ATK + ER)"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot in fast jedem Team"
+        "note": "Best in Slot in almost every team"
       },
       {
         "rank": 2,
         "pieces": "4x Instructor",
-        "note": "Best in Slot in Reaktions-Teams (Vape/Melt)"
+        "note": "Best in Slot in reaction teams (Vape/Melt)"
       }
     ],
     "mainStats": {
@@ -77,7 +77,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Passt in nahezu jedes ATK-skalierende Team."
+      "note": "Fits into nearly any ATK-scaling team."
     }
   ]
 }

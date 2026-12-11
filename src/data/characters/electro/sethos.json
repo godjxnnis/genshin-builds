@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Slingshot (R5)",
-      "note": "Beste F2P-Waffe (3★, schlägt fast alle 4★-Bögen!)"
+      "note": "Best F2P weapon (3★, beats almost all 4★ bows!)"
     },
     {
       "rank": 4,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Wanderer's Troupe",
-        "note": "Best in Slot (funktioniert for Charged Shots and Burst-Shots)"
+        "note": "Best in Slot (works for Charged Shots and Burst shots)"
       },
       {
         "rank": 2,
         "pieces": "4x Gilded Dreams",
-        "note": "Nahezu gleichwertige Alternative"
+        "note": "Nearly equivalent alternative"
       }
     ],
     "mainStats": {
@@ -86,7 +86,7 @@
         "Nahida",
         "Kazuha"
       ],
-      "note": "Extrem starker 4★-Carry with high Aggravate-Zahlen."
+      "note": "Extremely strong 4★ carry with high Aggravate numbers."
     }
   ]
 }

@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Uraku Misugiri",
-      "note": "Best in Slot (5★ Signature von Chiori)"
+      "note": "Best in Slot (Chiori's 5★ Signature)"
     },
     {
       "rank": 2,
       "name": "Cinnabar Spindle (R5)",
-      "note": "Beste 4★ Event-Waffe"
+      "note": "Best 4★ event weapon"
     },
     {
       "rank": 3,
       "name": "Peak Patrol Song",
-      "note": "Beste 5★ Support-Option"
+      "note": "Best 5★ support option"
     },
     {
       "rank": 4,
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Husk of Opulent Dreams",
-        "note": "Fast gleichwertige Alternative"
+        "note": "Nearly equivalent alternative"
       }
     ],
     "mainStats": {
@@ -80,7 +80,7 @@
         "Albedo",
         "Zhongli"
       ],
-      "note": "Solider Off-Field-Geo-Sub-DPS plus +125 EM nach dem Burst."
+      "note": "Solid off-field Geo Sub-DPS plus +125 EM after Burst."
     }
   ]
 }

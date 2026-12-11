@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Kagura's Verity / Tulaytullah's Remembrance",
-      "note": "Beste 5★ CRIT-Katalysatoren"
+      "note": "Best 5★ CRIT catalysts"
     },
     {
       "rank": 2,
@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Sacrificial Fragments (R5)",
-      "note": "Für Full-EM Taser-Driver-Builds"
+      "note": "For Full-EM Taser driver builds"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 2,
         "pieces": "4x Golden Troupe / 4x Marechaussee Hunter",
-        "note": "Für Hypercarry-Builds"
+        "note": "For hypercarry builds"
       }
     ],
     "mainStats": {

@@ -14,17 +14,17 @@
     {
       "rank": 2,
       "name": "Dialogues of the Desert Sages (R5)",
-      "note": "Beste Event-Heiler-Waffe (HP% + energy)"
+      "note": "Best event healer weapon (HP% + energy)"
     },
     {
       "rank": 3,
       "name": "Rightful Reward (R5) / Black Tassel",
-      "note": "Beste F2P HP%-Optionen"
+      "note": "Best F2P HP% options"
     },
     {
       "rank": 4,
       "name": "Kitain Cross Spear (R5)",
-      "note": "Für Nilou-Bloom-Teams"
+      "note": "For Nilou Bloom teams"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Deepwood Memories",
-        "note": "Best in Slot as alleiniger Dendro-Support"
+        "note": "Best in Slot as sole Dendro support"
       },
       {
         "rank": 2,
         "pieces": "4x Tenacity of the Millelith / 4x Instructor",
-        "note": "Sehr stark in Aggravate-Teams"
+        "note": "Very strong in Aggravate teams"
       }
     ],
     "mainStats": {

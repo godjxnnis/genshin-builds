@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Favonius Greatsword",
-      "note": "Best in Slot (löst seinen enormen ER-Bedarf)"
+      "note": "Best in Slot (solves his massive ER needs)"
     },
     {
       "rank": 2,
       "name": "Mailed Flower (R5) / Forest Regalia (R5)",
-      "note": "Beste F2P/Event-Optionen for EM and energy"
+      "note": "Best F2P/event options for EM and energy"
     }
   ],
   "artifacts": {
@@ -68,7 +68,7 @@
         "Yelan",
         "Kaeya"
       ],
-      "note": "Heilt sich selbst durch Bloom-Explosionen."
+      "note": "Heals herself via Bloom explosions."
     }
   ]
 }

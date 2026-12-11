@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Favonius Sword",
-      "note": "Undisputed Best in Slot (löst high ER-Bedarf)"
+      "note": "Undisputed Best in Slot (solves high ER needs)"
     },
     {
       "rank": 2,
@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Sapwood Blade",
-      "note": "Beste F2P-Schmiedewaffe (ER + EM-Blatt)"
+      "note": "Best F2P craftable weapon (ER + EM leaf)"
     }
   ],
   "artifacts": {
@@ -54,7 +54,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "50%+ (mit Favonius Sword)"
+      "target": "50%+ (with Favonius Sword)"
     }
   ],
   "teams": [
@@ -66,7 +66,7 @@
         "Collei",
         "Barbara"
       ],
-      "note": "Stärkste Traveler-Variante for Dendro-Teams without Nahida."
+      "note": "Strongest Traveler variant for Dendro teams without Nahida."
     }
   ]
 }

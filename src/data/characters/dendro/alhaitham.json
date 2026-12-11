@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Primordial Jade Cutter / Mistsplitter Reforged",
-      "note": "Sehr starke 5★ CRIT-Alternativen"
+      "note": "Very strong 5★ CRIT alternatives"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Iron Sting / Toukabou Shigure / Harbinger of Dawn (R5)",
-      "note": "Best F2P options (Harbinger with shield/Heiler)"
+      "note": "Best F2P options (Harbinger with shielder/healer)"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Gilded Dreams",
-        "note": "Best in Slot (wenn ein Support Deepwood trägt)"
+        "note": "Best in Slot (when a support holds Deepwood)"
       },
       {
         "rank": 2,
         "pieces": "4x Deepwood Memories",
-        "note": "Best in Slot, falls niemand anderes Deepwood trägt"
+        "note": "Best in Slot if no one else holds Deepwood"
       }
     ],
     "mainStats": {
@@ -86,7 +86,7 @@
         "Furina",
         "Kuki Shinobu"
       ],
-      "note": "Höchstes DMGspotenzial durch kombinierte Spread- and Hyperbloom-Reaktionen."
+      "note": "Highest DMG potential through combined Spread and Hyperbloom reactions."
     }
   ]
 }

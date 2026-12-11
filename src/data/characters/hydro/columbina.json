@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Tome of the Eternal Flow / Jadefall's Splendor",
-      "note": "Starke 5★ HP/CRIT-Alternativen"
+      "note": "Strong 5★ HP/CRIT alternatives"
     },
     {
       "rank": 3,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Aubade of Morningstar and Moon",
-        "note": "Best in Slot for Off-Field Lunar-Reaktionsschaden"
+        "note": "Best in Slot for off-field Lunar reaction damage"
       },
       {
         "rank": 2,
         "pieces": "4x Golden Troupe",
-        "note": "Sehr starke Alternative for Skill-DMG"
+        "note": "Very strong alternative for Skill DMG"
       }
     ],
     "mainStats": {
@@ -88,7 +88,7 @@
         "Columbina",
         "Nahida"
       ],
-      "note": "Ermöglicht verlässliche Verdant-Dew- and Lunar-Bloom-Reaktionen."
+      "note": "Enables reliable Verdant Dew and Lunar-Bloom reactions."
     },
     {
       "name": "Lunar-Charged Carry",
@@ -98,7 +98,7 @@
         "Columbina",
         "Sucrose"
       ],
-      "note": "Starker Off-Field-Hydro-Enabler for Lunar-Charged-Teams."
+      "note": "Strong off-field Hydro enabler for Lunar-Charged teams."
     }
   ]
 }

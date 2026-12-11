@@ -14,17 +14,17 @@
     {
       "rank": 2,
       "name": "Festering Desire (R5)",
-      "note": "Beste 4★ Event-Waffe"
+      "note": "Best 4★ event weapon"
     },
     {
       "rank": 3,
       "name": "Fleuve Cendre Ferryman (R5)",
-      "note": "Beste dauerhaft verfügbare F2P-Waffe (Angeln)"
+      "note": "Best permanently available F2P weapon (fishing)"
     },
     {
       "rank": 4,
       "name": "Favonius Sword",
-      "note": "Exzellent at high Team-ER needs"
+      "note": "Excellent at high team ER needs"
     }
   ],
   "artifacts": {
@@ -63,7 +63,7 @@
   "endgameStats": [
     {
       "stat": "HP",
-      "target": "35,000 – 40,000 (for max passive buff)"
+      "target": "35,000 – 40,000 (to maximize her passive buff)"
     },
     {
       "stat": "CRIT Rate",
@@ -87,7 +87,7 @@
         "Kazuha",
         "Xilonen"
       ],
-      "note": "Benötigt einen Team-Heiler (Xilonen, Jean, Xianyun, Baizhu) for Fanfare-Stacks."
+      "note": "Requires a teamwide healer (Xilonen, Jean, Xianyun, Baizhu) for Fanfare stacks."
     }
   ]
 }

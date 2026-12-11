@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Mistsplitter Reforged / Primordial Jade Cutter",
-      "note": "Starke 5★ CRIT-Alternativen"
+      "note": "Strong 5★ CRIT alternatives"
     },
     {
       "rank": 3,
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Noblesse Oblige",
-        "note": "Starke Team-Support-Alternative"
+        "note": "Strong team support alternative"
       }
     ],
     "mainStats": {
@@ -97,7 +97,7 @@
         "Xilonen",
         "Nahida"
       ],
-      "note": "Ermöglicht verlässliche Pyro-Auren for Hydro-Nukes."
+      "note": "Enables reliable Pyro auras for Hydro nukes."
     }
   ]
 }

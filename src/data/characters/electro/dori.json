@@ -14,12 +14,12 @@
     {
       "rank": 2,
       "name": "Sacrificial Greatsword",
-      "note": "Für doppelte Skill-Partikel"
+      "note": "For double Skill particles"
     },
     {
       "rank": 3,
       "name": "Mailed Flower (R5) / Rainslasher (R5)",
-      "note": "Für C6 Aggravate/Quickbloom Driver"
+      "note": "For C6 Aggravate/Quickbloom driver"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 2,
         "pieces": "4x Thundering Fury",
-        "note": "Für C6 On-Field Quickbloom/Aggravate"
+        "note": "For C6 on-field Quickbloom/Aggravate"
       }
     ],
     "mainStats": {
@@ -73,7 +73,7 @@
         "Nahida",
         "Fischl"
       ],
-      "note": "Ab C6 heilt Dori das gesamte Team per Normal Attacks."
+      "note": "From C6, Dori heals the entire team via Normal Attacks."
     }
   ]
 }

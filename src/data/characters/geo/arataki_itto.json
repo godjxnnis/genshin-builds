@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Redhorn Stonethresher",
-      "note": "Best in Slot (Signature, riesiger Vorsprung)"
+      "note": "Best in Slot (Signature, huge lead)"
     },
     {
       "rank": 2,
       "name": "Serpent Spine (R5)",
-      "note": "Best 4★ Battle Pass option (besser als andere 5★-Waffen)"
+      "note": "Best 4★ Battle Pass option (outperforms other 5★ weapons)"
     },
     {
       "rank": 3,
       "name": "Whiteblind (R5)",
-      "note": "Beste F2P-Schmiedewaffe"
+      "note": "Best F2P craftable weapon"
     }
   ],
   "artifacts": {
@@ -81,7 +81,7 @@
         "Chiori",
         "Zhongli"
       ],
-      "note": "Maximiert Gorous 3-Geo-Buffs and die energy-Generierung."
+      "note": "Maximizes Gorou's 3-Geo buffs and energy generation."
     }
   ]
 }

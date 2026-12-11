@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Aqua Simulacra",
-      "note": "Best in Slot (Signature, at ausreichend ER)"
+      "note": "Best in Slot (Signature, with sufficient ER)"
     },
     {
       "rank": 2,
       "name": "Elegy for the End",
-      "note": "Best in Slot for Team-Support (EM + ATK-Buff)"
+      "note": "Best in Slot for team support (EM + ATK buff)"
     },
     {
       "rank": 3,
       "name": "Favonius Warbow",
-      "note": "Beste 4★ Allround-Option (löst ER komplett)"
+      "note": "Best 4★ all-round option (completely solves ER needs)"
     },
     {
       "rank": 4,
       "name": "Slingshot (R5)",
-      "note": "Starke 3★ CRIT-Option at niedrigem ER-Bedarf"
+      "note": "Strong 3★ CRIT option at low ER needs"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "2x Tenacity + 2x Heart of Depth",
-        "note": "Nur übergangsweise"
+        "note": "Only as a temporary option"
       }
     ],
     "mainStats": {
@@ -75,7 +75,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "160% – 210% (140% ab C1)"
+      "target": "160% – 210% (140% from C1)"
     }
   ],
   "teams": [
@@ -87,7 +87,7 @@
         "Xingqiu",
         "Zhongli"
       ],
-      "note": "Der goldene Standard for Single-Target-Hydro-Applikation."
+      "note": "The gold standard for single-target Hydro application."
     }
   ]
 }

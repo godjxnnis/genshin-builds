@@ -14,12 +14,12 @@
     {
       "rank": 2,
       "name": "Favonius Codex",
-      "note": "Für high ER needs im Team"
+      "note": "For high team ER needs"
     },
     {
       "rank": 3,
       "name": "Prototype Amber (R5)",
-      "note": "F2P-Option for zusätzliche Team-healing"
+      "note": "F2P option for additional teamwide healing"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 2,
         "pieces": "4x Silken Moon's Serenade",
-        "note": "Starke Support-Alternative in Nod-Krai-Teams"
+        "note": "Strong support alternative in Nod-Krai teams"
       }
     ],
     "mainStats": {
@@ -74,7 +74,7 @@
         "Kazuha",
         "Layla"
       ],
-      "note": "Solide 4★-Hydro-Option for Freeze and Lunar-Reaktionen."
+      "note": "Solid 4★ Hydro option for Freeze and Lunar reactions."
     }
   ]
 }

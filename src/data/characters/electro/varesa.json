@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Kagura's Verity / Lost Prayer",
-      "note": "Starke 5★ CRIT-Alternativen"
+      "note": "Strong 5★ CRIT alternatives"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Flowing Purity (R5)",
-      "note": "Beste F2P-Schmiedewaffe"
+      "note": "Best F2P craftable weapon"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Long Night's Oath",
-        "note": "Best in Slot for Plunge-Angriffe (+100% Plunge DMG)"
+        "note": "Best in Slot for Plunge attacks (+100% Plunge DMG)"
       },
       {
         "rank": 2,
         "pieces": "4x Obsidian Codex",
-        "note": "Sehr starke CRIT-Rate-Alternative"
+        "note": "Very strong CRIT Rate alternative"
       }
     ],
     "mainStats": {
@@ -85,7 +85,7 @@
         "Chevreuse",
         "Mavuika"
       ],
-      "note": "Extrem high Plunge-DMG without auf Xianyun angewiesen zu sein."
+      "note": "Extremely high Plunge DMG without relying on Xianyun."
     },
     {
       "name": "Hypercarry Plunge",
@@ -95,7 +95,7 @@
         "Furina",
         "Iansan"
       ],
-      "note": "Maximiert Plunge-Multiplikatoren and Team-Buffs."
+      "note": "Maximizes Plunge multipliers and team buffs."
     }
   ]
 }

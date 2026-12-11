@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Haran Geppaku Futsu / Mistsplitter Reforged",
-      "note": "Sehr starke 5★ Alternativen"
+      "note": "Very strong 5★ alternatives"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Finale of the Deep (R5) / Calamity of Eshu (R5)",
-      "note": "Best F2P options (Bond of Life Synergie)"
+      "note": "Best F2P options (Bond of Life synergy)"
     }
   ],
   "artifacts": {
@@ -32,17 +32,17 @@
       {
         "rank": 1,
         "pieces": "4x Fragment of Harmonic Whimsy",
-        "note": "Best in Slot (+54% DMG durch Bond of Life)"
+        "note": "Best in Slot (+54% DMG via Bond of Life)"
       },
       {
         "rank": 2,
         "pieces": "4x Thundering Fury",
-        "note": "Sehr stark in Aggravate for verkürzte Cooldowns"
+        "note": "Very strong in Aggravate for shortened cooldowns"
       },
       {
         "rank": 3,
         "pieces": "4x Gladiator's Finale",
-        "note": "Gute Alternative"
+        "note": "Good alternative"
       }
     ],
     "mainStats": {
@@ -70,7 +70,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "65% – 80% (gains +20% CRIT Rate from passive)"
+      "target": "65% – 80% (gains +20% CRIT Rate from her own passive)"
     },
     {
       "stat": "CRIT DMG",
@@ -90,7 +90,7 @@
         "Nahida",
         "Kazuha"
       ],
-      "note": "Extrem hohe Angriffsgeschwindigkeit triggert Fischls A4-Passiv am laufenden Band."
+      "note": "Extremely high attack speed continuously triggers Fischl's A4 passive."
     },
     {
       "name": "Chevreuse Overload",
@@ -100,7 +100,7 @@
         "Chevreuse",
         "Mavuika"
       ],
-      "note": "Starke Alternative without Dendro."
+      "note": "Strong alternative without Dendro."
     }
   ]
 }

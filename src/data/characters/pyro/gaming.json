@@ -14,17 +14,17 @@
     {
       "rank": 2,
       "name": "Beacon of the Reed Sea / Verdict",
-      "note": "Beste 5★ Stat-Sticks"
+      "note": "Best 5★ stat sticks"
     },
     {
       "rank": 3,
       "name": "Serpent Spine (R5)",
-      "note": "Sehr starke 4★ Battle-Pass-Option"
+      "note": "Very strong 4★ Battle Pass option"
     },
     {
       "rank": 4,
       "name": "Rainslasher (R5) / Mailed Flower (R5)",
-      "note": "Beste F2P/Gacha-4★-Optionen for Vape/Melt"
+      "note": "Best F2P/gacha 4★ options for Vape/Melt"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Best in Slot durch eigene HP-Mechanik"
+        "note": "Best in Slot thanks to built-in HP fluctuation mechanics"
       },
       {
         "rank": 2,
         "pieces": "4x Crimson Witch of Flames",
-        "note": "Gute Alternative, wenn CRIT Rate bereits gecappt ist"
+        "note": "Good alternative when CRIT Rate is already capped"
       }
     ],
     "mainStats": {
@@ -67,7 +67,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "44% – 64% (with 4pc Marechaussee Hunter + C6)"
+      "target": "44% – 64% (with MH 4pc + C6)"
     },
     {
       "stat": "CRIT DMG",
@@ -91,7 +91,7 @@
         "Citlali",
         "Bennett"
       ],
-      "note": "Auf C6 auf Augenhöhe with Top-5★-Carries."
+      "note": "At C6, on par with top 5★ carries."
     },
     {
       "name": "Furina Vaporize Plunge",

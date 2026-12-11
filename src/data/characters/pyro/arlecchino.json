@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Gladiator's Finale",
-        "note": "Fast gleichwertige Alternative"
+        "note": "Nearly equivalent alternative"
       }
     ],
     "mainStats": {
@@ -91,7 +91,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Höchster Single-Target-DMG; Zhongli als Komfort-Option instead of Kazuha."
+      "note": "Highest single-target DMG; Zhongli can replace Kazuha as a comfort option."
     },
     {
       "name": "Chevreuse Overload",
@@ -101,7 +101,7 @@
         "Chevreuse",
         "Bennett"
       ],
-      "note": "Sehr F2P-freundlich and extrem stabil without Vape-Setup."
+      "note": "Very F2P-friendly and extremely stable without a Vaporize setup."
     }
   ]
 }

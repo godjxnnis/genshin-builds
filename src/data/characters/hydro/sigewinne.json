@@ -14,17 +14,17 @@
     {
       "rank": 2,
       "name": "Recurve Bow (R5)",
-      "note": "Beste 3★ F2P-Option (HP%-Substat)"
+      "note": "Best 3★ F2P option (HP% substat)"
     },
     {
       "rank": 3,
       "name": "Sacrificial Bow",
-      "note": "Für doppelte Skill-Nutzung"
+      "note": "For double Skill usage"
     },
     {
       "rank": 4,
       "name": "Favonius Warbow",
-      "note": "Für Team-energy"
+      "note": "For team energy"
     }
   ],
   "artifacts": {
@@ -32,17 +32,17 @@
       {
         "rank": 1,
         "pieces": "4x Song of Days Past",
-        "note": "Best in Slot for Team-DMGsbuff"
+        "note": "Best in Slot for team DMG buff"
       },
       {
         "rank": 2,
         "pieces": "2x Tenacity + 2x Vourukasha's Glow",
-        "note": "Für maximale HP and Skill-Buff-Skalierung"
+        "note": "For maximum HP and Skill buff scaling"
       },
       {
         "rank": 3,
         "pieces": "4x Ocean-Hued Clam",
-        "note": "Starke healings- and AoE-DMGs-Alternative"
+        "note": "Strong healing and AoE DMG alternative"
       }
     ],
     "mainStats": {

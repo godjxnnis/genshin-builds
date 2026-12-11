@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Redhorn Stonethresher",
-      "note": "Best in Slot (5★ Signature von Itto)"
+      "note": "Best in Slot (Itto's 5★ Signature)"
     },
     {
       "rank": 2,
@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Whiteblind (R5)",
-      "note": "Beste F2P-Schmiedewaffe"
+      "note": "Best F2P craftable weapon"
     },
     {
       "rank": 4,
       "name": "Favonius Greatsword",
-      "note": "Für Driver-Builds in Furina-Teams"
+      "note": "For driver builds in Furina teams"
     }
   ],
   "artifacts": {
@@ -62,7 +62,7 @@
   "endgameStats": [
     {
       "stat": "DEF",
-      "target": "2,100 – 2,500+ (at C6+, Burst scales strongly with DEF)"
+      "target": "2,100 – 2,500+ (from C6, Burst scales heavily with DEF)"
     },
     {
       "stat": "CRIT Rate",
@@ -86,7 +86,7 @@
         "Yelan",
         "Xilonen"
       ],
-      "note": "Noelle heilt das gesamte Team während ihrer Angriffe and stackt Furina mühelos."
+      "note": "Noelle heals the entire team during her attacks and effortlessly stacks Furina's Fanfare."
     }
   ]
 }

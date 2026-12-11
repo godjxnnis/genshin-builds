@@ -14,12 +14,12 @@
     {
       "rank": 2,
       "name": "Beacon of the Reed Sea / Song of Broken Pines",
-      "note": "Best 5★ optionen for Physical DPS"
+      "note": "Best 5★ options for Physical DPS"
     },
     {
       "rank": 3,
       "name": "Serpent Spine (R5)",
-      "note": "Beste 4★ Physical-Option"
+      "note": "Best 4★ Physical option"
     },
     {
       "rank": 4,
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Pale Flame",
-        "note": "Für klassischen Physical DPS"
+        "note": "For classic Physical DPS"
       }
     ],
     "mainStats": {
@@ -79,7 +79,7 @@
         "Xingqiu",
         "Bennett (C6)"
       ],
-      "note": "Löst gleichzeitig Overload, Burgeon, Hyperbloom and Electro-Charged aus."
+      "note": "Simultaneously triggers Overload, Burgeon, Hyperbloom, and Electro-Charged."
     }
   ]
 }

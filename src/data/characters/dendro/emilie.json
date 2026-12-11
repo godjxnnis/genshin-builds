@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Calamity Queller / Staff of Homa",
-      "note": "Sehr starke 5★ Alternativen"
+      "note": "Very strong 5★ alternatives"
     },
     {
       "rank": 3,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Unfinished Reverie",
-        "note": "Undisputed Best in Slot (+50% DMG at Burning)"
+        "note": "Undisputed Best in Slot (+50% DMG against Burning enemies)"
       },
       {
         "rank": 2,
         "pieces": "4x Deepwood Memories",
-        "note": "Falls sie den Dendro-DPS allein unterstützt"
+        "note": "If she supports the Dendro DPS solo"
       }
     ],
     "mainStats": {
@@ -61,7 +61,7 @@
   "endgameStats": [
     {
       "stat": "ATK",
-      "target": "2.400+ (Cap for ihren Passiv-Bonus)"
+      "target": "2,400+ (cap for her passive bonus)"
     },
     {
       "stat": "CRIT Rate",
@@ -85,7 +85,7 @@
         "Xiangling",
         "Bennett"
       ],
-      "note": "Liefert enormen Off-Field-Dendro-DMG without auf Gegner-Wellen angewiesen zu sein."
+      "note": "Provides massive off-field Dendro DMG without relying on enemy waves."
     }
   ]
 }

@@ -14,17 +14,17 @@
     {
       "rank": 2,
       "name": "Sacrificial Sword",
-      "note": "Für konsistente Skill-Uptime"
+      "note": "For consistent Skill uptime"
     },
     {
       "rank": 3,
       "name": "Serenity's Call (R5)",
-      "note": "Beste F2P HP%-Option"
+      "note": "Best F2P HP% option"
     },
     {
       "rank": 4,
       "name": "Key of Khaj-Nisut",
-      "note": "Beste 5★ HP/EM-Support-Option"
+      "note": "Best 5★ HP/EM support option"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Song of Days Past",
-        "note": "Starke Alternative for healings-Teams"
+        "note": "Strong alternative for healing-focused teams"
       }
     ],
     "mainStats": {
@@ -78,7 +78,7 @@
         "Furina",
         "Dahlia"
       ],
-      "note": "Unterstützt Cryo/Hydro-Teams with healing and Hydro-Resonanz."
+      "note": "Supports Cryo/Hydro teams with healing and Hydro Resonance."
     }
   ]
 }

@@ -14,17 +14,17 @@
     {
       "rank": 2,
       "name": "Uraku Misugiri / Peak Patrol Song",
-      "note": "Starke 5★ DEF/CRIT-Alternativen"
+      "note": "Strong 5★ DEF/CRIT alternatives"
     },
     {
       "rank": 3,
       "name": "Cinnabar Spindle (R5) / Wolf-Fang (R5)",
-      "note": "Best 4★ optionen"
+      "note": "Best 4★ options"
     },
     {
       "rank": 4,
       "name": "Flute of Ezpitzal (R5)",
-      "note": "Beste F2P-Schmiedewaffe"
+      "note": "Best F2P craftable weapon"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Night of the Sky's Unveiling",
-        "note": "Best in Slot (+30% CRIT Rate & Lunar-Reaktions-DMG)"
+        "note": "Best in Slot (+30% CRIT Rate & Lunar reaction DMG)"
       },
       {
         "rank": 2,
         "pieces": "4x Husk of Opulent Dreams",
-        "note": "Starke DEF/Geo-Alternative"
+        "note": "Strong DEF/Geo alternative"
       }
     ],
     "mainStats": {
@@ -87,7 +87,7 @@
         "Columbina",
         "Zhongli"
       ],
-      "note": "Nutzt Lunar-Crystallize-Reaktionen and Geo-Resonanz optimal aus."
+      "note": "Makes optimal use of Lunar-Crystallize reactions and Geo Resonance."
     }
   ]
 }

@@ -14,17 +14,17 @@
     {
       "rank": 2,
       "name": "Aqua Simulacra",
-      "note": "Sehr starke 5★ Alternative"
+      "note": "Very strong 5★ alternative"
     },
     {
       "rank": 3,
       "name": "Rust (R5)",
-      "note": "Best 4★ option, oft besser als 5★-Bögen"
+      "note": "Best 4★ option, often outperforming 5★ bows"
     },
     {
       "rank": 4,
       "name": "Slingshot (R5)",
-      "note": "Überraschend starke 3★ F2P-Option with Bennett"
+      "note": "Surprisingly strong 3★ F2P option with Bennett"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Crimson Witch of Flames",
-        "note": "Gut for Vaporize and regelmäßige Bursts"
+        "note": "Good for Vaporize and regular Bursts"
       }
     ],
     "mainStats": {
@@ -86,7 +86,7 @@
         "Xingqiu",
         "Zhongli"
       ],
-      "note": "Unterbrechungsresistenz ist entscheidend for ihre N5-Kombo."
+      "note": "Interruption resistance is crucial for her N5 combo."
     },
     {
       "name": "Overvape",
@@ -96,7 +96,7 @@
         "Fischl",
         "Bennett"
       ],
-      "note": "Kombiniert Vaporize and Overload gegen Bosse."
+      "note": "Combines Vaporize and Overload against bosses."
     }
   ]
 }

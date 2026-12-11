@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Thrilling Tales of Dragon Slayers (R5)",
-      "note": "Best in Slot for Support (+48% ATK-Buff)"
+      "note": "Best in Slot for support (+48% ATK buff)"
     },
     {
       "rank": 2,
       "name": "Prototype Amber (R5)",
-      "note": "Für extra healing and energy"
+      "note": "For extra healing and energy"
     },
     {
       "rank": 3,
       "name": "Sacrificial Fragments (R5)",
-      "note": "Best in Slot as On-Field-Driver in Nilou-Bloom"
+      "note": "Best in Slot as on-field driver in Nilou Bloom"
     }
   ],
   "artifacts": {
@@ -27,12 +27,12 @@
       {
         "rank": 1,
         "pieces": "4x Ocean-Hued Clam",
-        "note": "Best in Slot for healing and passiven DMG"
+        "note": "Best in Slot for healing and passive DMG"
       },
       {
         "rank": 2,
         "pieces": "4x Flower of Paradise Lost",
-        "note": "Für Full-EM in Nilou-Bloom"
+        "note": "For Full-EM in Nilou Bloom"
       }
     ],
     "mainStats": {
@@ -74,7 +74,7 @@
         "Collei",
         "Barbara"
       ],
-      "note": "Preiswerte Alternative zu Kokomi in Bloom-Teams."
+      "note": "Budget alternative to Kokomi in Bloom teams."
     }
   ]
 }

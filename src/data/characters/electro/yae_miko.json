@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Oathsworn Eye (R5)",
-      "note": "Gute F2P-Event-Waffe (ATK% + ER)"
+      "note": "Good F2P event weapon (ATK% + ER)"
     }
   ],
   "artifacts": {
@@ -79,7 +79,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "110% – 145% (depending on whether Burst is cast every rotation)"
+      "target": "110% – 145% (depending on whether Burst is used every rotation)"
     }
   ],
   "teams": [
@@ -91,7 +91,7 @@
         "Nahida",
         "Zhongli"
       ],
-      "note": "Perfekte Cooldown-Abstimmung for schnelles Quickswap-Gameplay."
+      "note": "Perfect cooldown alignment for fast quickswap gameplay."
     },
     {
       "name": "Yae Aggravate",
@@ -101,7 +101,7 @@
         "Nahida",
         "Kazuha"
       ],
-      "note": "Extremer Einzelziel- and Multi-Target-DMG."
+      "note": "Extreme single-target and multi-target DMG."
     }
   ]
 }

@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Staff of the Scarlet Sands / Staff of Homa",
-      "note": "Sehr starke 5★ Alternativen"
+      "note": "Very strong 5★ alternatives"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Prospector's Shovel (R5)",
-      "note": "Beste F2P-Schmiedewaffe"
+      "note": "Best F2P craftable weapon"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Silken Moon's Serenade",
-        "note": "Starke Team-EM-Support-Alternative"
+        "note": "Strong team EM support alternative"
       }
     ],
     "mainStats": {
@@ -97,7 +97,7 @@
         "Ineffa",
         "Kazuha"
       ],
-      "note": "Bietet shield, Off-Field-DMG and Lunar-Charged-Reaktionen."
+      "note": "Provides shielding, off-field DMG, and Lunar-Charged reactions."
     }
   ]
 }

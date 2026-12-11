@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Aqua Simulacra / Amos' Bow",
-      "note": "Sehr starke 5★ Alternativen"
+      "note": "Very strong 5★ alternatives"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Hamayumi (R5) / Prototype Crescent (R5)",
-      "note": "Beste F2P-Schmiedebögen"
+      "note": "Best F2P craftable bows"
     }
   ],
   "artifacts": {
@@ -66,7 +66,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "35%–45% (Freeze) / 65%–75% (Melt, inkl. +20% Passiv)"
+      "target": "35%–45% (Freeze) / 65%–75% (Melt, incl. +20% passive)"
     },
     {
       "stat": "CRIT DMG",
@@ -96,7 +96,7 @@
         "Venti",
         "Diona"
       ],
-      "note": "Unübertroffen gegen gruppierbare Gegnermassen."
+      "note": "Unmatched against groupable crowds of enemies."
     }
   ]
 }

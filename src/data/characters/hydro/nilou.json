@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Key of Khaj-Nisut",
-      "note": "Best in Slot (Signature, einziges HP%-Schwert with massivem Team-EM)"
+      "note": "Best in Slot (Signature, only HP% sword with massive team EM)"
     },
     {
       "rank": 2,
       "name": "Serenity's Call (R5)",
-      "note": "Beste F2P HP%-Schmiedewaffe"
+      "note": "Best F2P HP% craftable weapon"
     },
     {
       "rank": 3,
       "name": "Dockhand's Assistant (R5)",
-      "note": "Beste 4★ Gacha-HP%-Option"
+      "note": "Best 4★ gacha HP% option"
     },
     {
       "rank": 4,
       "name": "Iron Sting / Xiphos' Moonlight",
-      "note": "Fallback-EM-Schwerter"
+      "note": "Fallback EM swords"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "2x Tenacity + 2x Wanderer's Troupe",
-        "note": "Gute Alternative"
+        "note": "Good alternative"
       }
     ],
     "mainStats": {
@@ -61,7 +61,7 @@
   "endgameStats": [
     {
       "stat": "HP",
-      "target": "65.000 – 74.444 (Cap for ihren Passiv-Buff)"
+      "target": "65,000 – 74,444 (cap for her passive buff)"
     },
     {
       "stat": "Elemental Mastery",
@@ -77,7 +77,7 @@
         "Sangonomiya Kokomi",
         "Lauma"
       ],
-      "note": "Erfordert ausschließlich Hydro- and Dendro-Charaktere im Team."
+      "note": "Requires exclusively Hydro and Dendro characters on the team."
     }
   ]
 }

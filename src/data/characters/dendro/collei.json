@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Elegy for the End",
-      "note": "Best in Slot for Team-Support"
+      "note": "Best in Slot for team support"
     },
     {
       "rank": 2,
       "name": "Sacrificial Bow (R3–R5)",
-      "note": "Best 4★ option for doppelte Dendro-Applikation"
+      "note": "Best 4★ option for double Dendro application"
     },
     {
       "rank": 3,
@@ -32,7 +32,7 @@
       {
         "rank": 2,
         "pieces": "4x Instructor",
-        "note": "Sehr stark in Nilou-Bloom (wenn jemand anderes Deepwood trägt)"
+        "note": "Very strong in Nilou Bloom (when someone else holds Deepwood)"
       }
     ],
     "mainStats": {
@@ -62,7 +62,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "50%+ (mit Favonius)"
+      "target": "50%+ (with Favonius)"
     }
   ],
   "teams": [
@@ -74,7 +74,7 @@
         "Sangonomiya Kokomi",
         "Collei"
       ],
-      "note": "Schnelle Frontloaded-Dendro-Applikation for maximale Bloom-Kerne."
+      "note": "Fast frontloaded Dendro application for maximum Bloom cores."
     }
   ]
 }

@@ -14,17 +14,17 @@
     {
       "rank": 2,
       "name": "Favonius Codex",
-      "note": "Beste Option for hohe energy-Anforderungen"
+      "note": "Best option for high energy requirements"
     },
     {
       "rank": 3,
       "name": "Prototype Amber (R5)",
-      "note": "Macht Mona zum Heiler in Furina- or Freeze-Teams"
+      "note": "Turns Mona into a healer in Furina or Freeze teams"
     },
     {
       "rank": 4,
       "name": "The Widsith (R5)",
-      "note": "Für Burst-Nuke-Builds"
+      "note": "For Burst nuke builds"
     }
   ],
   "artifacts": {
@@ -37,12 +37,12 @@
       {
         "rank": 2,
         "pieces": "4x Tenacity of the Millelith",
-        "note": "Gute Alternative in Freeze-Teams"
+        "note": "Good alternative in Freeze teams"
       },
       {
         "rank": 3,
         "pieces": "4x Emblem of Severed Fate",
-        "note": "Für Sub-DPS / Burst-Nuke"
+        "note": "For Sub-DPS / Burst nuke"
       }
     ],
     "mainStats": {
@@ -72,7 +72,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "50%+ (mit Favonius Codex)"
+      "target": "50%+ (with Favonius Codex)"
     }
   ],
   "teams": [
@@ -84,7 +84,7 @@
         "Venti",
         "Diona"
       ],
-      "note": "Klassisches Freeze-Team, das Monas Omen-Dauer verlängert."
+      "note": "Classic Freeze team that extends Mona's Omen duration."
     }
   ]
 }

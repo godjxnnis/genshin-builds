@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Favonius Codex",
-      "note": "Best in Slot (löst ihren high ER-Bedarf)"
+      "note": "Best in Slot (solves her high ER needs)"
     },
     {
       "rank": 2,
@@ -60,7 +60,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "210% – 250% (180% ab C4)"
+      "target": "210% – 250% (180% from C4)"
     }
   ],
   "teams": [

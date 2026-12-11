@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Thrilling Tales of Dragon Slayers (R5)",
-      "note": "Best in Slot for Freeze-Support (+48% ATK-Buff)"
+      "note": "Best in Slot for Freeze support (+48% ATK buff)"
     },
     {
       "rank": 2,
       "name": "Everlasting Moonglow",
-      "note": "Signature-Waffe for On-Field-Driver-Builds"
+      "note": "Signature weapon for on-field driver builds"
     },
     {
       "rank": 3,
       "name": "Sacrificial Fragments (R5)",
-      "note": "Best in Slot for Nilou-Bloom-Teams"
+      "note": "Best in Slot for Nilou Bloom teams"
     },
     {
       "rank": 4,
       "name": "Prototype Amber (R5)",
-      "note": "Best F2P option for On-Field-healing and energy"
+      "note": "Best F2P option for on-field healing and energy"
     }
   ],
   "artifacts": {
@@ -42,7 +42,7 @@
       {
         "rank": 3,
         "pieces": "4x Flower of Paradise Lost",
-        "note": "Für Full-EM in Nilou-Bloom"
+        "note": "For Full-EM in Nilou Bloom"
       }
     ],
     "mainStats": {
@@ -90,7 +90,7 @@
         "Sangonomiya Kokomi",
         "Collei"
       ],
-      "note": "Eines der besten AoE-Teams im Spiel."
+      "note": "One of the best AoE teams in the game."
     },
     {
       "name": "Ayaka Freeze",
@@ -100,7 +100,7 @@
         "Kazuha",
         "Sangonomiya Kokomi"
       ],
-      "note": "Bietet healing, Hydro-Aura and TTDS-Buff in einem Slot."
+      "note": "Provides healing, Hydro aura, and TTDS buff in a single slot."
     }
   ]
 }

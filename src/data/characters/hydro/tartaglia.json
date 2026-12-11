@@ -14,17 +14,17 @@
     {
       "rank": 2,
       "name": "Aqua Simulacra / Thundering Pulse",
-      "note": "Sehr starke 5★ Alternativen"
+      "note": "Very strong 5★ alternatives"
     },
     {
       "rank": 3,
       "name": "The Viridescent Hunt (R5)",
-      "note": "Best 4★ option (Battle Pass, gruppiert Gegner for Riptide)"
+      "note": "Best 4★ option (Battle Pass; groups enemies for Riptide)"
     },
     {
       "rank": 4,
       "name": "Rust (R5) / Stringless (R5)",
-      "note": "Gute 4★ Gacha-Optionen"
+      "note": "Good 4★ gacha options"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Nymph's Dream",
-        "note": "Best in Slot for Gesamtschaden"
+        "note": "Best in Slot for overall damage"
       },
       {
         "rank": 2,
         "pieces": "4x Heart of Depth",
-        "note": "Fast gleichwertige and leicht farmbare Alternative"
+        "note": "Nearly equivalent and easy-to-farm alternative"
       }
     ],
     "mainStats": {
@@ -74,7 +74,7 @@
     },
     {
       "stat": "Elemental Mastery",
-      "target": "80 – 150 (für Burst-Vape)"
+      "target": "80 – 150 (for Burst Vaporize)"
     },
     {
       "stat": "Energy Recharge",
@@ -90,7 +90,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Eines der zeitlosesten Meta-Teams for AoE-Content."
+      "note": "One of the most timeless meta teams for AoE content."
     }
   ]
 }

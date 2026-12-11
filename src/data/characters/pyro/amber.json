@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Elegy for the End",
-      "note": "Best in Slot for Support (EM + ATK-Buff)"
+      "note": "Best in Slot for support (EM + ATK buff)"
     },
     {
       "rank": 2,
       "name": "The First Great Magic / Aqua Simulacra",
-      "note": "Beste Optionen for Charged-Shot-DPS"
+      "note": "Best options for Charged Shot DPS"
     },
     {
       "rank": 3,
       "name": "Favonius Warbow",
-      "note": "Beste 4★ Support-Option"
+      "note": "Best 4★ support option"
     },
     {
       "rank": 4,
       "name": "Sharpshooter's Oath (R5)",
-      "note": "Beste 3★ F2P-Option for Weakspot-Sniping"
+      "note": "Best 3★ F2P option for weak-spot sniping"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Noblesse Oblige",
-        "note": "Gute Alternative, wenn Instructor bereits vergeben ist"
+        "note": "Good alternative when Instructor is already taken"
       }
     ],
     "mainStats": {
@@ -68,7 +68,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "50%+ (mit Favonius)"
+      "target": "50%+ (with Favonius)"
     }
   ],
   "teams": [
@@ -80,7 +80,7 @@
         "Kazuha",
         "Amber"
       ],
-      "note": "Schneller 40-energy-Burst for Pyro-Swirl and Elegy-Buff."
+      "note": "Fast 40-energy Burst for Pyro Swirl and Elegy buff."
     }
   ]
 }

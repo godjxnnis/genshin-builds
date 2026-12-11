@@ -14,17 +14,17 @@
     {
       "rank": 2,
       "name": "Primordial Jade Cutter / Mistsplitter Reforged",
-      "note": "Starke 5★ CRIT-Alternativen"
+      "note": "Strong 5★ CRIT alternatives"
     },
     {
       "rank": 3,
       "name": "Cinnabar Spindle (R5)",
-      "note": "Beste 4★ Event-Waffe"
+      "note": "Best 4★ event weapon"
     },
     {
       "rank": 4,
       "name": "Harbinger of Dawn (R5)",
-      "note": "Best F2P option (3★, solange HP > 90% bleibt)"
+      "note": "Best F2P option (3★, as long as HP stays > 90%)"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Husk of Opulent Dreams",
-        "note": "Gleichwertig, besonders ab C6"
+        "note": "Equivalent, especially from C6"
       }
     ],
     "mainStats": {
@@ -81,7 +81,7 @@
         "Furina",
         "Bennett"
       ],
-      "note": "Auf C0 ideal with Geo-Konstrukten (Zhongli/Itto), ab C1 universell with jedem Geo."
+      "note": "Ideal at C0 with Geo constructs (Zhongli/Itto); universal with any Geo character from C1."
     }
   ]
 }

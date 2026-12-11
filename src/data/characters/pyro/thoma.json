@@ -14,17 +14,17 @@
     {
       "rank": 2,
       "name": "Favonius Lance",
-      "note": "Best in Slot for Shield-Support"
+      "note": "Best in Slot for shield support"
     },
     {
       "rank": 3,
       "name": "Dragon's Bane (R5)",
-      "note": "Maximaler EM-Wert for Burgeon at high ER-Roll"
+      "note": "Maximum EM value for Burgeon with high ER substats"
     },
     {
       "rank": 4,
       "name": "Rightful Reward / Black Tassel",
-      "note": "Für reine HP-shield-Builds"
+      "note": "For pure HP shield builds"
     }
   ],
   "artifacts": {
@@ -37,12 +37,12 @@
       {
         "rank": 2,
         "pieces": "4x Gilded Dreams",
-        "note": "Fast gleichwertige Burgeon-Alternative"
+        "note": "Nearly equivalent Burgeon alternative"
       },
       {
         "rank": 3,
         "pieces": "4x Noblesse Oblige / 2pc Emblem + 2pc Tenacity",
-        "note": "Für shield-Support"
+        "note": "For shield support"
       }
     ],
     "mainStats": {
@@ -88,7 +88,7 @@
         "Thoma",
         "Baizhu"
       ],
-      "note": "Starker AoE-Dendro-Teamschaden with integriertem shield."
+      "note": "Strong AoE Dendro team damage with built-in shielding."
     },
     {
       "name": "Wanderer Hypercarry",
@@ -98,7 +98,7 @@
         "Bennett",
         "Thoma"
       ],
-      "note": "Aktiviert Pyro-Resonanz and schützt Wanderer in der Luft."
+      "note": "Activates Pyro Resonance and protects Wanderer mid-air."
     }
   ]
 }

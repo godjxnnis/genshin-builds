@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Footprint of the Rainbow (R5)",
-      "note": "Beste F2P-DEF%-Schmiedewaffe aus Natlan"
+      "note": "Best F2P DEF% craftable weapon from Natlan"
     }
   ],
   "artifacts": {
@@ -27,7 +27,7 @@
       {
         "rank": 2,
         "pieces": "4x Archaic Petra",
-        "note": "Für zusätzlichen Elemental-DMG-Buff"
+        "note": "For an additional Elemental DMG buff"
       }
     ],
     "mainStats": {
@@ -61,7 +61,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "45%+ (mit Favonius Lance)"
+      "target": "45%+ (with Favonius Lance)"
     }
   ],
   "teams": [
@@ -73,7 +73,7 @@
         "Yun Jin",
         "Zhongli"
       ],
-      "note": "Verstärkt Normal Attacks massiv (auf C6 +12% ATK-Speed)."
+      "note": "Massively buffs Normal Attacks (+12% ATK SPD at C6)."
     }
   ]
 }

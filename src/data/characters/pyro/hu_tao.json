@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Staff of the Scarlet Sands",
-      "note": "Sehr stark in EM-lastigen Builds"
+      "note": "Very strong in EM-heavy builds"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Dragon's Bane (R5)",
-      "note": "Beste Gacha-4★-Option for Vaporize"
+      "note": "Best gacha 4★ option for Vaporize"
     }
   ],
   "artifacts": {
@@ -91,7 +91,7 @@
         "Yelan",
         "Xianyun"
       ],
-      "note": "Plunge-Vaporize-Variante with extrem high Gesamtschaden."
+      "note": "Plunge Vaporize variant with extremely high overall damage."
     },
     {
       "name": "Classic Double Hydro",
@@ -101,7 +101,7 @@
         "Yelan",
         "Zhongli"
       ],
-      "note": "Sehr sicher dank shield and starker Hydro-Applikation."
+      "note": "Very safe thanks to shielding and strong Hydro application."
     }
   ]
 }

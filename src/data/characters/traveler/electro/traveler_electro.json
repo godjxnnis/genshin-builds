@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Sacrificial Sword",
-      "note": "Für doppelte Amulette"
+      "note": "For double amulets"
     }
   ],
   "artifacts": {
@@ -49,7 +49,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "50%+ (mit Favonius Sword)"
+      "target": "50%+ (with Favonius Sword)"
     }
   ],
   "teams": [
@@ -61,7 +61,7 @@
         "Rosaria",
         "Zhongli"
       ],
-      "note": "Lädt energiehungrige Carries gezielt auf."
+      "note": "Specifically batteries energy-hungry carries."
     }
   ]
 }

@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Staff of the Scarlet Sands / Staff of Homa",
-      "note": "Sehr starke 5★ Alternativen"
+      "note": "Very strong 5★ alternatives"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Prospector's Shovel (R5)",
-      "note": "Beste F2P-Schmiedewaffe aus Nod-Krai"
+      "note": "Best F2P craftable weapon from Nod-Krai"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Night of the Sky's Unveiling",
-        "note": "Best in Slot (+30% CRIT Rate & Lunar-Reaktions-DMG)"
+        "note": "Best in Slot (+30% CRIT Rate & Lunar reaction DMG)"
       },
       {
         "rank": 2,
         "pieces": "4x Gilded Dreams",
-        "note": "Gute Übergangs-Alternative"
+        "note": "Good transitional alternative"
       }
     ],
     "mainStats": {
@@ -92,7 +92,7 @@
         "Columbina",
         "Sucrose"
       ],
-      "note": "Maximiert Lunar-Charged-DMG with voller Nod-Krai-Resonanz."
+      "note": "Maximizes Lunar-Charged DMG with full Nod-Krai resonance."
     }
   ]
 }

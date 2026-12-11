@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Wolf's Gravestone / Beacon of the Reed Sea",
-      "note": "Best 5★ optionen"
+      "note": "Best 5★ options"
     },
     {
       "rank": 2,
@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Favonius Greatsword",
-      "note": "Beste Option at high ER needs"
+      "note": "Best option at high ER needs"
     },
     {
       "rank": 4,
       "name": "Ultimate Overlord's Mega Magic Sword (R5)",
-      "note": "Beste F2P-Event-Waffe (ATK% + ER)"
+      "note": "Best F2P event weapon (ATK% + ER)"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "2x Thundering Fury + 2x Noblesse",
-        "note": "Nur at niedrigem ER-Bedarf"
+        "note": "Only at low ER needs"
       }
     ],
     "mainStats": {
@@ -86,7 +86,7 @@
         "Beidou",
         "Xingqiu"
       ],
-      "note": "Klassisches AoE-Taser-Team (ab C2 extrem stark gegen 2+ Gegner)."
+      "note": "Classic AoE Taser team (extremely strong against 2+ enemies from C2)."
     }
   ]
 }
