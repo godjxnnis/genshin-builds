@@ -37,7 +37,7 @@ for (const [path, mod] of Object.entries(characterModules)) {
   const fileName = path.split('/').pop() ?? '';
   if (fileName.startsWith('_')) continue;
 
-  const fileSlug = fileName.replace('.json', '');
+  const fileSlug = path.split('/').pop()?.replace('.json', '') ?? 'character';
   const data = ((mod as { default?: CharacterJsonData }).default ?? mod) as CharacterJsonData;
   const slug = typeof data.id === 'string' && data.id.trim() ? data.id.trim() : fileSlug;
   const name = typeof data.name === 'string' && data.name.trim() ? data.name.trim() : fileSlug;
@@ -93,24 +93,24 @@ const mechanics: MechanicCard[] = [
     category: 'stellar',
     categoryLabel: 'Stellar Glimmer',
     title: 'Stellar Swirl (Cryo + Anemo)',
-    subtitle: 'Aufgewertetes Cryo-Verwirbeln mit Stellar Vortex',
+    subtitle: 'Upgraded Cryo Swirl creating a Stellar Vortex',
     elements: ['Cryo', 'Anemo'],
     summary:
-      'Verwandelt Cryo-Swirl unter passenden Voraussetzungen in Stellar Swirl: Es entsteht Anemo-Schaden sowie ein Stellar Vortex, der verzögert AoE-Cryo-Schaden verursacht und bei mehrfachem Auslösen hochgestuft werden kann.',
+      'Turns Cryo Swirl into Stellar Swirl under qualifying conditions: deals Anemo damage and spawns a Stellar Vortex that deals delayed AoE Cryo damage and can tier up on repeated triggers.',
     howItWorks:
-      'Für den Grundauslöser ist ein passender Enabler/Passiv-Effekt im Team wichtig; ältere Anemo- und Cryo-Charaktere helfen aber stark dabei, Cryo-Aura zu halten, EM zu verteilen oder Widerstände zu senken.',
+      'Requires a qualifying enabler/passive in the party to trigger the upgraded reaction, while older Anemo and Cryo units help maintain Cryo aura, share EM, or shred resistances.',
     keyCharacters:
-      'Enabler/Driver u. a. Yumemizuki Mizuki, Vesna, Odette, Anastasya oder Cryo Traveler – starke Ergänzungen aus dem Bestand: Sucrose, Faruzan, Qiqi, Diona, Kaedehara Kazuha.',
+      'Enablers/drivers such as Yumemizuki Mizuki, Vesna, Odette, Anastasya, or Cryo Traveler — strong older roster picks include Sucrose, Faruzan, Qiqi, Diona, and Kaedehara Kazuha.',
     teams: [
       {
-        name: 'Mizuki + Bestands-Supports',
+        name: 'Mizuki with Legacy Supports',
         members: ['Yumemizuki Mizuki', 'Faruzan', 'Sucrose', 'Diona'],
-        note: 'Solide Variante, wenn dir neuere 5★-Supports fehlen: Anemo-Swirl und Cryo-Anbindung laufen flüssig.',
+        note: 'Great option if you lack newer 5★ supports, keeping Anemo Swirl and Cryo setup smooth.',
       },
       {
-        name: 'Bestands-Anemo/Heiler-Setup',
+        name: 'Legacy Anemo & Sustain Core',
         members: ['Dendro Traveler', 'Sucrose', 'Qiqi', 'Diona'],
-        note: 'Praktischer Ansatz mit älteren Figuren, um Reaktionen und Heilung abzudecken.',
+        note: 'Practical setup using older characters to cover reaction support and healing.',
       },
     ],
   },
@@ -119,19 +119,19 @@ const mechanics: MechanicCard[] = [
     category: 'stellar',
     categoryLabel: 'Stellar Glimmer',
     title: 'Stellar Conduct (Cryo + Electro)',
-    subtitle: 'Cryo + Electro mit Fokus auf Einzelziele & Feld-Effekte',
+    subtitle: 'Cryo + Electro reaction geared toward single-target & field effects',
     elements: ['Cryo', 'Electro'],
     summary:
-      'Gehört ebenfalls zum Stellar-Glimmer-System und verbindet Cryo mit Electro. Besonders gegen einzelne Ziele interessant und bietet je nach Setup Bonuswerte sowie Widerstandssenkungen.',
+      'Part of the Stellar Glimmer reaction family combining Cryo and Electro. Especially useful against single targets and offers bonus stats or resistance shred depending on your setup.',
     howItWorks:
-      'Kombiniert konstante Cryo- und Electro-Anwendung. Wenn dir neue Snezhnaya-Kerne fehlen, kannst du mit älteren Electro-Sub-DPS und Cryo-Charakteren trotzdem verlässliche Setups bauen.',
+      'Pairs consistent Cryo and Electro application. Even without newer Snezhnaya cores, older off-field Electro sub-DPS and Cryo supports can still build dependable teams.',
     keyCharacters:
-      'Oft gesehen mit Sandrone, Odette, Anastasya oder Cryo Traveler – aus älteren Pools sind u. a. Yae Miko, Fischl, Beidou, Diona oder Qiqi hilfreich.',
+      'Often paired with Sandrone, Odette, Anastasya, or Cryo Traveler — older roster options include Yae Miko, Fischl, Beidou, Diona, and Qiqi.',
     teams: [
       {
-        name: 'Electro-Core mit älteren Sub-DPS',
+        name: 'Electro Sub-DPS Core with Legacy Sustain',
         members: ['Yae Miko', 'Fischl', 'Beidou', 'Diona'],
-        note: 'Starke Off-Field-Electro-Abdeckung plus Cryo-Heilung/Schild aus dem klassischen Kader.',
+        note: 'Strong off-field Electro coverage paired with Cryo healing/shielding from older characters.',
       },
     ],
   },
@@ -139,51 +139,51 @@ const mechanics: MechanicCard[] = [
     id: 'hexerei',
     category: 'hexerei',
     categoryLabel: 'Hexerei',
-    title: 'Hexerei: Secret Rite (2+ Hexerei-Figuren)',
-    subtitle: 'Fraktions-Buffs für Hexenzirkel- & Mondstadt-Charaktere',
+    title: 'Hexerei: Secret Rite (2+ Hexerei Characters)',
+    subtitle: 'Faction buffs for Hexenzirkel & Mondstadt roster characters',
     elements: ['Pyro', 'Electro', 'Hydro', 'Anemo', 'Geo'],
     summary:
-      'Sobald mindestens 2 Hexerei-Charaktere im Team sind (nach Abschluss ihrer Freischaltung/Aufgabe), greift Hexerei: Secret Rite und verstärkt deren Fähigkeiten und Synergien.',
+      'Once at least 2 Hexerei characters are in the party (after completing their unlock/quest), Hexerei: Secret Rite activates and enhances their kits and synergies.',
     howItWorks:
-      'Besonders freundlich für Wiederkehrer, weil viele klassische Figuren dazugehören und durch den Gruppen-Buff spürbar aufgewertet werden.',
+      'Very welcoming for returning players because many established characters belong to the group and gain noticeable team value.',
     keyCharacters:
-      'Klassiker wie Fischl, Sucrose, Mona, Albedo, Klee, Venti und Razor – kombinierbar mit neueren Hexerei-Figuren wie Durin oder Varka.',
+      'Returning staples like Fischl, Sucrose, Mona, Albedo, Klee, Venti, and Razor — can also pair with newer Hexerei characters like Durin or Varka.',
     teams: [
       {
-        name: 'Klassisches Hexerei-Duo mit Fischl & Sucrose',
+        name: 'Classic Hexerei Duo with Fischl & Sucrose',
         members: ['Fischl', 'Sucrose', 'Bennett', 'Xingqiu'],
-        note: 'Nutzt zwei bekannte Bestandscharaktere mit Hexerei-Synergie plus bewährte Off-Field-Supports.',
+        note: 'Combines two familiar roster characters with Hexerei synergy alongside proven off-field supports.',
       },
       {
         name: 'Mona + Fischl / Albedo Setup',
         members: ['Mona', 'Fischl', 'Albedo', 'Zhongli'],
-        note: 'Sehr angenehm für ältere Accounts, da alle vier Figuren seit längerem im Spiel etabliert sind.',
+        note: 'Comfortable option for older accounts since all four characters are long-standing staples.',
       },
     ],
   },
   {
     id: 'classic-cores',
     category: 'classic',
-    categoryLabel: 'Klassische Synergien',
-    title: 'Bewährte Bestands-Cores (Vaporize / Aggravate / Bloom)',
-    subtitle: 'Starke Teams komplett ohne neue 6.x/7.x-Charaktere',
+    categoryLabel: 'Classic Synergies',
+    title: 'Proven Legacy Cores (Vaporize / Aggravate / Bloom)',
+    subtitle: 'Reliable teams built around established characters',
     elements: ['Pyro', 'Hydro', 'Dendro', 'Electro'],
     summary:
-      'Wenn dir noch neue Archetypen fehlen, bleiben klassische Reaktionen wie Vaporize, Aggravate oder Bloom mit alten Charakteren weiterhin sehr zuverlässig.',
+      'While catching up on newer archetypes, classic reactions like Vaporize, Aggravate, and Bloom remain strong and consistent with older rosters.',
     howItWorks:
-      'Fokus auf saubere Element-Reihenfolge, Energie-Haushalt (ER) und starke Sub-DPS-Synergien.',
+      'Focuses on clean element application order, Energy Recharge targets, and off-field sub-DPS synergy.',
     keyCharacters:
       'Hu Tao, Furina, Yelan, Zhongli, Bennett, Nahida, Fischl, Kaedehara Kazuha, Nilou, Collei, Barbara.',
     teams: [
       {
         name: 'Hu Tao Double-Hydro / Furina Core',
         members: ['Hu Tao', 'Furina', 'Yelan', 'Zhongli'],
-        note: 'Hoher Einzelziel-Schaden mit Schild und starker Hydro-Unterstützung.',
+        note: 'High single-target damage backed by strong Hydro support and shield comfort.',
       },
       {
-        name: 'Aggravate / Spread mit Fischl & Nahida',
+        name: 'Aggravate / Spread with Fischl & Nahida',
         members: ['Nahida', 'Fischl', 'Kaedehara Kazuha', 'Zhongli'],
-        note: 'Fischl und Nahida skalieren extrem gut mit Electro- und Dendro-Reaktionen.',
+        note: 'Fischl and Nahida scale exceptionally well in Electro and Dendro reaction teams.',
       },
     ],
   },
@@ -197,33 +197,33 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
 <BaseLayout title="Reactions & Mechanics – Genshin Builds">
   <h1>Reactions &amp; Mechanics</h1>
   <p class="page-lead">
-    Übersicht zu neueren Mechaniken wie <strong>Stellar Glimmer</strong> (<em>Stellar Swirl</em> &amp;
-    <em>Stellar Conduct</em>) und <strong>Hexerei</strong> – inklusive Team-Ideen, die auch mit
-    älteren Charakteren funktionieren.
+    Overview of newer systems like <strong>Stellar Glimmer</strong> (<em>Stellar Swirl</em> &amp;
+    <em>Stellar Conduct</em>) and <strong>Hexerei</strong> — including team ideas that work with
+    older returning-player rosters.
   </p>
 
   <div class="filters">
     <div class="filter-group">
-      <label for="mechanics-search">Mechanik oder Charakter suchen</label>
+      <label for="mechanics-search">Search mechanic or character</label>
       <input
         id="mechanics-search"
         type="search"
-        placeholder="z. B. Stellar Swirl, Hexerei, Fischl, Sucrose..."
+        placeholder="e.g. Stellar Swirl, Hexerei, Fischl, Sucrose..."
         autocomplete="off"
       />
     </div>
 
     <div class="filter-group">
-      <label for="mechanics-category">Kategorie</label>
+      <label for="mechanics-category">Category</label>
       <select id="mechanics-category">
-        <option value="all">Alle Kategorien</option>
+        <option value="all">All Categories</option>
         <option value="stellar">Stellar Glimmer</option>
         <option value="hexerei">Hexerei</option>
-        <option value="classic">Klassische Synergien</option>
+        <option value="classic">Classic Synergies</option>
       </select>
     </div>
 
-    <button id="mechanics-reset" type="button">Filter zurücksetzen</button>
+    <button id="mechanics-reset" type="button">Reset Filters</button>
   </div>
 
   <div id="mechanics-list" class="mechanics-grid">
@@ -268,8 +268,8 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
           <h2>{item.title}</h2>
           <p class="mechanic-subtitle">{item.subtitle}</p>
           <p class="mechanic-copy">{item.summary}</p>
-          <p class="mechanic-copy"><strong>So funktioniert es:</strong> {item.howItWorks}</p>
-          <p class="mechanic-copy"><strong>Charaktere &amp; Alternativen:</strong> {item.keyCharacters}</p>
+          <p class="mechanic-copy"><strong>How It Works:</strong> {item.howItWorks}</p>
+          <p class="mechanic-copy"><strong>Key Characters &amp; Alternatives:</strong> {item.keyCharacters}</p>
 
           <div class="mechanic-teams">
             {item.teams.map((team) => (
@@ -281,7 +281,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
                     const content = (
                       <>
                         {targetSlug && (
-                          <span class="member-owned-dot" data-member-slug={targetSlug} title="Im Kader" hidden>
+                          <span class="member-owned-dot" data-member-slug={targetSlug} title="In My Roster" hidden>
                             ✓
                           </span>
                         )}
@@ -305,7 +305,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
                       <a
                         class="team-member-card team-member-link"
                         href={`${baseUrl}characters/${targetSlug}/`}
-                        title={`${member} Build öffnen`}
+                        title={`Open ${member} build`}
                       >
                         {content}
                       </a>
@@ -325,7 +325,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     })}
   </div>
 
-  <p id="mechanics-empty" hidden>Keine passenden Mechaniken oder Teams gefunden.</p>
+  <p id="mechanics-empty" hidden>No matching mechanics or teams found.</p>
 
   <script is:inline>
     const ROSTER_STORAGE_KEY = 'genshin_owned_characters_v1';
