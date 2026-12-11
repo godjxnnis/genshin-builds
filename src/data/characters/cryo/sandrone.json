@@ -1,0 +1,117 @@
+{
+  "id": "sandrone",
+  "name": "Sandrone",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Claymore",
+  "role": "On-Field Stellar-Conduct Main DPS",
+  "energyRecharge": "Keep ER low (around 100% – 140% max depending on team energy); focus primarily on offensive stats unless Burst uptime feels short.",
+  "rotation": "Set up off-field buffs/shred and Polestar Field first, use Charged Attacks (weaving Elemental Skill to clear Decoding Power), and finish with Elemental Burst when buffed.",
+  "talentPriority": "Normal Attack / Elemental Burst > Elemental Skill",
+  "constellations": "Functional at C0; early constellations (such as C1/C2) add extra comfort, Decoding Power handling, and Stellar-Conduct damage.",
+  "combatNotes": [
+    "Sandrone is a 5★ Cryo Claymore carry focused on Stellar-Conduct damage via Charged Attacks, Elemental Skill, and Elemental Burst.",
+    "Manage Decoding Power with her Elemental Skill so Charged Attack uptime stays smooth.",
+    "Pairs well with off-field Electro appliers and Cryo/Stellar supports such as Odette, Alyosha, Yae Miko, or Fischl."
+  ],
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "A Teaspoon of Transcendence",
+      "note": "Signature Best in Slot Claymore with high Base ATK and Stellar reaction damage bonuses."
+    },
+    {
+      "rank": 2,
+      "name": "A Thousand Blazing Suns",
+      "note": "Strong 5★ Claymore alternative with high ATK% and CRIT stats."
+    },
+    {
+      "rank": 3,
+      "name": "Wolf's Gravestone / Verdict / Redhorn Stonethresher",
+      "note": "Solid 5★ stat-stick Claymores depending on team buffs and CRIT balance."
+    },
+    {
+      "rank": 4,
+      "name": "Blade of Atonement (R5) / Tidal Shadow (R5)",
+      "note": "Strong craftable Claymore alternatives when supported properly by the team."
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Disenchantment in Deep Shadow",
+        "note": "Top set for her Stellar-Conduct / Cryo damage profile."
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Heart of the Furnace",
+        "note": "Strong alternative set depending on team distribution."
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Gilded Dreams / 2pc + 2pc ATK% & EM",
+        "note": "Solid transitional options while farming her best 4-piece set."
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "ATK%",
+        "Cryo DMG%"
+      ],
+      "circlet": [
+        "CRIT DMG",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "ATK%",
+      "CRIT Rate / CRIT DMG",
+      "Elemental Mastery",
+      "Energy Recharge"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2,000+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "70% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "160% – 210%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "100% – 140%"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Stellar-Conduct Core",
+      "members": [
+        "Sandrone",
+        "Odette",
+        "Yae Miko",
+        "Alyosha"
+      ],
+      "note": "Combines Cryo and Electro off-field/support utility to enable Stellar-Conduct."
+    },
+    {
+      "name": "Legacy Roster Stellar-Conduct",
+      "members": [
+        "Sandrone",
+        "Odette",
+        "Fischl",
+        "Diona"
+      ],
+      "note": "Practical option using established 4★ characters for Electro application and shield/healing sustain."
+    }
+  ]
+}
