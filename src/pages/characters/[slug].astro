@@ -142,7 +142,7 @@ function resolveMemberSlug(memberName: string): string | undefined {
   return partialKey ? slugLookup[partialKey] : undefined;
 }
 
-const displayName = character.name ?? 'Charakter';
+const displayName = character.name ?? 'Character';
 const heroIconUrl = getCharacterIconUrl(displayName || slug);
 const elementIconUrl = character.element ? getElementIconUrl(character.element) : undefined;
 const weaponTypeIconUrl = character.weaponType ? getWeaponTypeIconUrl(character.weaponType) : undefined;
@@ -175,9 +175,8 @@ const teams = (character.teams ?? []).filter(
   (team): team is TeamItem => Array.isArray(team?.members) && team.members.length > 0
 );
 
-// Combat / ER / Rotation (nutzt JSON-Felder falls vorhanden, sonst sinnvolle Richtwerte)
 const erFromEndgame = endgameStats.find((e) =>
-  /er|energy|aufladerate/i.test(e.stat)
+  /er|energy/i.test(e.stat)
 )?.target;
 const hasFavWeapon = sortedWeapons.some((w) => /favonius/i.test(w.name));
 
@@ -185,33 +184,33 @@ const energyRechargeInfo =
   character.energyRecharge ||
   erFromEndgame ||
   (hasFavWeapon
-    ? 'Mit Favonius-Waffen im Team sinkt der ER-Bedarf spürbar; bei Burst-Abhängigkeit zuerst ER-Zielwerte sichern.'
-    : 'ER-Anforderungen hängen stark von Team-Partikeln, Favonius-Procs und Rotationslänge ab.');
+    ? 'Favonius weapons on the team reduce ER needs noticeably; prioritize burst uptime first when burst-reliant.'
+    : 'ER requirements depend on team particle generation, Favonius procs, and rotation length.');
 
 const rotationInfo =
   character.rotation ||
-  'Support-/Shield-/Off-Field-Fähigkeiten zuerst aktivieren, Buffs/Res-Shred auslösen und den On-Field-Charakter mit voller Buff-Laufzeit einsetzen.';
+  'Set up shields, off-field applicators, and buffs first, trigger shred/reaction setups, and deploy the on-field carry while buffs are active.';
 
 const combatTips =
   Array.isArray(character.combatNotes) && character.combatNotes.length > 0
     ? character.combatNotes
     : [
-        'Achte darauf, dass Buff- und Off-Field-Dauern zur Feldzeit deines Main-DPS passen.',
+        'Match buff and off-field durations to your on-field DPS window so nothing expires early.',
         hasFavWeapon
-          ? 'Favonius-Effekte profitieren von etwas CRIT Rate, damit Team-Energie zuverlässig fließt.'
-          : 'Bei knapper Energie im Wiedereinstieg lieber auf einen ER-Sanduhr oder eine Batterie im Team setzen.',
-        'Nach einer Pause lieber zuerst konstante Rotation und Energie-Kreislauf testen, bevor du auf perfekte Substat-Roll-Jagd gehst.',
+          ? 'Build enough CRIT Rate to trigger Favonius passives reliably for smoother team energy.'
+          : 'When returning with partial gear, run an ER sands or a battery teammate until burst uptime feels effortless.',
+        'Focus on a clean, repeatable rotation and energy loop before chasing high-roll substats.',
       ];
 
 const talentPriorityInfo =
-  character.talentPriority || 'Elementarfähigkeit & Spezialfähigkeit priorisieren (bei reinen Normal-Attack-Carries auch Standardangriff).';
+  character.talentPriority || 'Prioritize Elemental Skill and Elemental Burst (plus Normal Attack for normal-attack carries).';
 const constellationsInfo =
-  character.constellations || 'Auf C0 voll funktionsfähig; frühe Konstellationen bieten meist Komfort, Energie oder Team-Buffs.';
+  character.constellations || 'Functional at C0; early constellations mainly add comfort, energy smoothing, or team buffs.';
 ---
 
 <BaseLayout title={`${displayName} – Genshin Builds`}>
   <div class="detail-topbar">
-    <a class="back-link" href={baseUrl}>← Zurück zur Übersicht</a>
+    <a class="back-link" href={baseUrl}>← Back to Roster</a>
     <button
       id="toggle-owned-btn"
       class="owned-toggle-btn"
@@ -219,7 +218,7 @@ const constellationsInfo =
       data-slug={slug}
       aria-pressed="false"
     >
-      <span id="toggle-owned-text">+ Im Kader markieren</span>
+      <span id="toggle-owned-text">+ Add to My Roster</span>
     </button>
   </div>
 
@@ -275,7 +274,7 @@ const constellationsInfo =
     <section class="guide-block">
       <div class="guide-block-header">
         <span class="guide-eyebrow">Combat &amp; ER</span>
-        <h2>Rotation, Energy Recharge &amp; Spielweise</h2>
+        <h2>Rotation, Energy Recharge &amp; Gameplay</h2>
       </div>
       <div class="combat-grid">
         <div class="combat-box">
@@ -283,13 +282,13 @@ const constellationsInfo =
           <p class="combat-text">{energyRechargeInfo}</p>
         </div>
         <div class="combat-box">
-          <span class="combat-label">Grundrotation</span>
+          <span class="combat-label">Rotation</span>
           <p class="combat-text">{rotationInfo}</p>
         </div>
         <div class="combat-box">
-          <span class="combat-label">Talente &amp; Konstellationen</span>
-          <p class="combat-text"><strong>Talente:</strong> {talentPriorityInfo}</p>
-          <p class="combat-text"><strong>Konstellationen:</strong> {constellationsInfo}</p>
+          <span class="combat-label">Talents &amp; Constellations</span>
+          <p class="combat-text"><strong>Talents:</strong> {talentPriorityInfo}</p>
+          <p class="combat-text"><strong>Constellations:</strong> {constellationsInfo}</p>
         </div>
       </div>
       <div class="guide-panel-body">
@@ -389,7 +388,7 @@ const constellationsInfo =
       <section class="guide-block">
         <div class="guide-block-header">
           <span class="guide-eyebrow">Main Stats</span>
-          <h2>Artifact main stats</h2>
+          <h2>Artifact Main Stats</h2>
         </div>
         <div class="mainstats-list">
           {mainStats.sands && mainStats.sands.length > 0 && (
@@ -436,7 +435,7 @@ const constellationsInfo =
       <section class="guide-block">
         <div class="guide-block-header">
           <span class="guide-eyebrow">Targets</span>
-          <h2>Endgame Richtwerte</h2>
+          <h2>Endgame Stat Targets</h2>
         </div>
         <div class="guide-table-wrap">
           <table class="guide-table">
@@ -476,7 +475,7 @@ const constellationsInfo =
                   const cardContent = (
                     <>
                       {targetSlug && (
-                        <span class="member-owned-dot" data-member-slug={targetSlug} title="Im Kader" hidden>
+                        <span class="member-owned-dot" data-member-slug={targetSlug} title="In My Roster" hidden>
                           ✓
                         </span>
                       )}
@@ -500,14 +499,14 @@ const constellationsInfo =
                     <a
                       class="team-member-card team-member-link"
                       href={`${baseUrl}characters/${targetSlug}/`}
-                      title={`${member} Build öffnen`}
+                      title={`Open ${member} build`}
                     >
                       {cardContent}
                     </a>
                   ) : (
                     <div
                       class={`team-member-card ${isCurrent ? 'is-current' : ''}`}
-                      title={isCurrent ? `${member} (aktueller Charakter)` : member}
+                      title={isCurrent ? `${member} (current character)` : member}
                     >
                       {cardContent}
                     </div>
@@ -554,7 +553,7 @@ const constellationsInfo =
         toggleBtn.classList.toggle('is-owned', isOwned);
       }
       if (toggleText) {
-        toggleText.textContent = isOwned ? '✓ Im Kader' : '+ Im Kader markieren';
+        toggleText.textContent = isOwned ? '✓ In My Roster' : '+ Add to My Roster';
       }
 
       const memberDots = document.querySelectorAll('.member-owned-dot[data-member-slug]');
