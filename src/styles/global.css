@@ -46,7 +46,7 @@ img {
   padding-right: 1.25rem;
 }
 
-/* Header */
+/* Header & Navigation */
 .site-header {
   background: var(--bg-surface);
   border-bottom: 1px solid var(--border-subtle);
@@ -57,6 +57,7 @@ img {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 1rem;
   min-height: 56px;
 }
 
@@ -70,15 +71,49 @@ img {
   color: var(--gold);
 }
 
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+}
+
+.nav-link {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  padding: 0.38rem 0.72rem;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  transition: color 0.14s ease, background-color 0.14s ease, border-color 0.14s ease;
+}
+
+.nav-link:hover {
+  color: var(--text-primary);
+  background: var(--bg-surface-elevated);
+}
+
+.nav-link.is-active {
+  color: var(--text-primary);
+  background: var(--bg-surface-elevated);
+  border-color: var(--border-strong);
+}
+
 main.container {
   padding-bottom: 3rem;
 }
 
 h1 {
-  margin: 0 0 1.25rem;
+  margin: 0 0 0.6rem;
   font-size: clamp(1.6rem, 3vw, 2.2rem);
   font-weight: 700;
   letter-spacing: -0.02em;
+}
+
+.page-lead {
+  margin: 0 0 1.25rem;
+  color: var(--text-secondary);
+  max-width: 78ch;
 }
 
 h2 {
@@ -145,6 +180,7 @@ h3 {
 }
 
 #reset-filters,
+#mechanics-reset,
 button {
   background: var(--bg-surface-elevated);
   color: var(--text-primary);
@@ -158,6 +194,7 @@ button {
 }
 
 #reset-filters:hover,
+#mechanics-reset:hover,
 button:hover {
   background: #222b3d;
   border-color: #4b5c7a;
@@ -283,7 +320,7 @@ button:hover {
   text-overflow: ellipsis;
 }
 
-/* Badges & Icons (Detailseite) */
+/* Badges & Icons */
 .hero-title-row {
   display: flex;
   align-items: center;
@@ -328,6 +365,12 @@ button:hover {
   color: var(--text-primary);
 }
 
+.badge-accent {
+  border-color: rgba(96, 165, 250, 0.45);
+  background: rgba(96, 165, 250, 0.14);
+  color: #bfdbfe;
+}
+
 .badge-with-icon {
   padding-left: 0.4rem;
 }
@@ -351,6 +394,57 @@ button:hover {
 .badge-el-dendro { border-color: rgba(163, 230, 53, 0.45); background: rgba(163, 230, 53, 0.14); color: #d9f99d; }
 .badge-el-cryo { border-color: rgba(125, 211, 252, 0.45); background: rgba(125, 211, 252, 0.14); color: #e0f2fe; }
 .badge-el-geo { border-color: rgba(250, 204, 21, 0.45); background: rgba(250, 204, 21, 0.14); color: #fef08a; }
+
+/* Reactions & Mechanics Seite */
+.mechanics-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.mechanic-card[hidden] {
+  display: none;
+}
+
+.mechanic-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 1.2rem;
+}
+
+.mechanic-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.55rem;
+}
+
+.mechanic-card h2 {
+  margin: 0 0 0.2rem;
+}
+
+.mechanic-subtitle {
+  margin: 0 0 0.85rem;
+  color: var(--accent-hover);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.mechanic-copy {
+  margin: 0 0 0.6rem;
+  color: #d6dde9;
+  font-size: 0.92rem;
+}
+
+.mechanic-teams {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
 
 /* Detailseite: Kopfbereich & Sektionen */
 .back-link {

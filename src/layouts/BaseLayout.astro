@@ -9,6 +9,10 @@ const { title = 'Genshin Builds' } = Astro.props;
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL
   : `${import.meta.env.BASE_URL}/`;
+const currentPath = Astro.url.pathname;
+const mechanicsHref = `${baseUrl}reactions-and-mechanics/`;
+const isMechanicsActive = currentPath.includes('/reactions-and-mechanics');
+const isHomeActive = !isMechanicsActive;
 ---
 
 <!doctype html>
@@ -24,6 +28,15 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
         <a class="brand" href={baseUrl}>
           Genshin <span>Builds</span>
         </a>
+
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a class={`nav-link ${isHomeActive ? 'is-active' : ''}`} href={baseUrl}>
+            Charaktere
+          </a>
+          <a class={`nav-link ${isMechanicsActive ? 'is-active' : ''}`} href={mechanicsHref}>
+            Reactions &amp; Mechanics
+          </a>
+        </nav>
       </div>
     </header>
 

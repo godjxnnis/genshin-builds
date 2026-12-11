@@ -1,0 +1,361 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {
+  normalizeName,
+  getCharacterIconUrl,
+  getElementIconUrl,
+} from '../lib/icons';
+
+interface MechanicTeam {
+  name: string;
+  members: string[];
+  note: string;
+}
+
+interface MechanicCard {
+  id: string;
+  category: 'stellar' | 'hexerei' | 'classic';
+  categoryLabel: string;
+  title: string;
+  subtitle: string;
+  elements: string[];
+  summary: string;
+  howItWorks: string;
+  keyCharacters: string;
+  teams: MechanicTeam[];
+}
+
+interface CharacterJsonData {
+  id?: string;
+  name?: string;
+}
+
+const characterModules = import.meta.glob('../data/characters/**/*.json', { eager: true });
+
+const slugLookup: Record<string, string> = {};
+for (const [path, mod] of Object.entries(characterModules)) {
+  const fileName = path.split('/').pop() ?? '';
+  if (fileName.startsWith('_')) continue;
+
+  const fileSlug = fileName.replace('.json', '');
+  const data = ((mod as { default?: CharacterJsonData }).default ?? mod) as CharacterJsonData;
+  const slug = typeof data.id === 'string' && data.id.trim() ? data.id.trim() : fileSlug;
+  const name = typeof data.name === 'string' && data.name.trim() ? data.name.trim() : fileSlug;
+
+  for (const rawKey of [slug, name, fileSlug]) {
+    const key = normalizeName(rawKey);
+    if (key && !slugLookup[key]) {
+      slugLookup[key] = slug;
+    }
+  }
+}
+
+const MEMBER_ALIASES: Record<string, string[]> = {
+  kazuha: ['kaedehara-kazuha'],
+  'kaedehara-kazuha': ['kazuha'],
+  ayaka: ['kamisato-ayaka'],
+  'kamisato-ayaka': ['ayaka'],
+  ayato: ['kamisato-ayato'],
+  'kamisato-ayato': ['ayato'],
+  raiden: ['raiden-shogun'],
+  'raiden-shogun': ['raiden'],
+  kokomi: ['sangonomiya-kokomi'],
+  'sangonomiya-kokomi': ['kokomi'],
+  'dendro-traveler': ['traveler-dendro', 'traveler'],
+  'anemo-traveler': ['traveler-anemo', 'traveler'],
+  'geo-traveler': ['traveler-geo', 'traveler'],
+  'electro-traveler': ['traveler-electro', 'traveler'],
+  'hydro-traveler': ['traveler-hydro', 'traveler'],
+  'pyro-traveler': ['traveler-pyro', 'traveler'],
+};
+
+function resolveMemberSlug(memberName: string): string | undefined {
+  const key = normalizeName(memberName);
+  if (!key) return undefined;
+  if (slugLookup[key]) return slugLookup[key];
+
+  for (const alias of MEMBER_ALIASES[key] ?? []) {
+    const aliasKey = normalizeName(alias);
+    if (aliasKey && slugLookup[aliasKey]) {
+      return slugLookup[aliasKey];
+    }
+  }
+
+  const partialKey = Object.keys(slugLookup).find(
+    (k) => k.endsWith(`-${key}`) || k.startsWith(`${key}-`)
+  );
+  return partialKey ? slugLookup[partialKey] : undefined;
+}
+
+const mechanics: MechanicCard[] = [
+  {
+    id: 'stellar-swirl',
+    category: 'stellar',
+    categoryLabel: 'Stellar Glimmer',
+    title: 'Stellar Swirl (Cryo + Anemo)',
+    subtitle: 'Aufgewertetes Cryo-Verwirbeln mit Stellar Vortex',
+    elements: ['Cryo', 'Anemo'],
+    summary:
+      'Verwandelt Cryo-Swirl unter passenden Voraussetzungen in Stellar Swirl: Es entsteht Anemo-Schaden sowie ein Stellar Vortex, der verzögert AoE-Cryo-Schaden verursacht und bei mehrfachem Auslösen hochgestuft werden kann.',
+    howItWorks:
+      'Für den Grundauslöser ist ein passender Enabler/Passiv-Effekt im Team wichtig; ältere Anemo- und Cryo-Charaktere helfen aber stark dabei, Cryo-Aura zu halten, EM zu verteilen oder Widerstände zu senken.',
+    keyCharacters:
+      'Enabler/Driver u. a. Yumemizuki Mizuki, Vesna, Odette, Anastasya oder Cryo Traveler – starke Ergänzungen aus dem Bestand: Sucrose, Faruzan, Qiqi, Diona, Kaedehara Kazuha.',
+    teams: [
+      {
+        name: 'Mizuki + Bestands-Supports',
+        members: ['Yumemizuki Mizuki', 'Faruzan', 'Sucrose', 'Diona'],
+        note: 'Solide Variante, wenn dir neuere 5★-Supports fehlen: Anemo-Swirl und Cryo-Anbindung laufen flüssig.',
+      },
+      {
+        name: 'Cryo-Traveler + Bestand-Anemo/Heiler',
+        members: ['Dendro Traveler', 'Sucrose', 'Qiqi', 'Diona'],
+        note: 'Praktischer Ansatz mit älteren Cryo- und Anemo-Figuren, um Reaktionen und Heilung abzudecken.',
+      },
+    ],
+  },
+  {
+    id: 'stellar-conduct',
+    category: 'stellar',
+    categoryLabel: 'Stellar Glimmer',
+    title: 'Stellar Conduct (Cryo + Electro)',
+    subtitle: 'Cryo + Electro mit Fokus auf Einzelziele & Feld-Effekte',
+    elements: ['Cryo', 'Electro'],
+    summary:
+      'Gehört ebenfalls zum Stellar-Glimmer-System und verbindet Cryo mit Electro. Besonders gegen einzelne Ziele interessant und bietet je nach Setup Bonuswerte sowie Widerstandssenkungen.',
+    howItWorks:
+      'Kombiniert konstante Cryo- und Electro-Anwendung. Wenn dir neue Snezhnaya-Kerne fehlen, kannst du mit älteren Electro-Sub-DPS und Cryo-Charakteren trotzdem verlässliche Setups bauen.',
+    keyCharacters:
+      'Oft gesehen mit Sandrone, Odette, Anastasya oder Cryo Traveler – aus älteren Pools sind u. a. Yae Miko, Fischl, Beidou, Diona oder Qiqi hilfreich.',
+    teams: [
+      {
+        name: 'Electro-Core mit älteren Sub-DPS',
+        members: ['Yae Miko', 'Fischl', 'Beidou', 'Diona'],
+        note: 'Starke Off-Field-Electro-Abdeckung plus Cryo-Heilung/Schild aus dem klassischen Kader.',
+      },
+    ],
+  },
+  {
+    id: 'hexerei',
+    category: 'hexerei',
+    categoryLabel: 'Hexerei',
+    title: 'Hexerei: Secret Rite (2+ Hexerei-Figuren)',
+    subtitle: 'Fraktions-Buffs für Hexenzirkel- & Mondstadt-Charaktere',
+    elements: ['Pyro', 'Electro', 'Hydro', 'Anemo', 'Geo'],
+    summary:
+      'Sobald mindestens 2 Hexerei-Charaktere im Team sind (nach Abschluss ihrer Freischaltung/Aufgabe), greift Hexerei: Secret Rite und verstärkt deren Fähigkeiten und Synergien.',
+    howItWorks:
+      'Besonders freundlich für Wiederkehrer, weil viele klassische Figuren dazugehören und durch den Gruppen-Buff spürbar aufgewertet werden.',
+    keyCharacters:
+      'Klassiker wie Fischl, Sucrose, Mona, Albedo, Klee, Venti und Razor – kombinierbar mit neueren Hexerei-Figuren wie Durin oder Varka.',
+    teams: [
+      {
+        name: 'Klassisches Hexerei-Duo mit Fischl & Sucrose',
+        members: ['Fischl', 'Sucrose', 'Bennett', 'Xingqiu'],
+        note: 'Nutzt zwei bekannte Bestandscharaktere mit Hexerei-Synergie plus bewährte Off-Field-Supports.',
+      },
+      {
+        name: 'Mona + Fischl / Albedo Setup',
+        members: ['Mona', 'Fischl', 'Albedo', 'Zhongli'],
+        note: 'Sehr angenehm für ältere Accounts, da alle vier Figuren seit längerem im Spiel etabliert sind.',
+      },
+    ],
+  },
+  {
+    id: 'classic-cores',
+    category: 'classic',
+    categoryLabel: 'Klassische Synergien',
+    title: 'Bewährte Bestands-Cores (Vaporize / Aggravate / Bloom)',
+    subtitle: 'Starke Teams komplett ohne neue 6.x/7.x-Charaktere',
+    elements: ['Pyro', 'Hydro', 'Dendro', 'Electro'],
+    summary:
+      'Wenn dir noch neue Archetypen fehlen, bleiben klassische Reaktionen wie Vaporize, Aggravate oder Bloom mit alten Charakteren weiterhin sehr zuverlässig.',
+    howItWorks:
+      'Fokus auf saubere Element-Reihenfolge, Energie-Haushalt (ER) und starke Sub-DPS-Synergien.',
+    keyCharacters:
+      'Hu Tao, Furina, Yelan, Zhongli, Bennett, Nahida, Fischl, Kaedehara Kazuha, Nilou, Collei, Barbara.',
+    teams: [
+      {
+        name: 'Hu Tao Double-Hydro / Furina Core',
+        members: ['Hu Tao', 'Furina', 'Yelan', 'Zhongli'],
+        note: 'Hoher Einzelziel-Schaden mit Schild und starker Hydro-Unterstützung.',
+      },
+      {
+        name: 'Aggravate / Spread mit Fischl & Nahida',
+        members: ['Nahida', 'Fischl', 'Kaedehara Kazuha', 'Zhongli'],
+        note: 'Fischl und Nahida skalieren extrem gut mit Electro- und Dendro-Reaktionen.',
+      },
+    ],
+  },
+];
+
+const baseUrl = import.meta.env.BASE_URL.endsWith('/')
+  ? import.meta.env.BASE_URL
+  : `${import.meta.env.BASE_URL}/`;
+---
+
+<BaseLayout title="Reactions & Mechanics – Genshin Builds">
+  <h1>Reactions &amp; Mechanics</h1>
+  <p class="page-lead">
+    Übersicht zu neueren Mechaniken wie <strong>Stellar Glimmer</strong> (<em>Stellar Swirl</em> &amp;
+    <em>Stellar Conduct</em>) und <strong>Hexerei</strong> – inklusive Team-Ideen, die auch mit
+    älteren Charakteren funktionieren.
+  </p>
+
+  <div class="filters">
+    <div class="filter-group">
+      <label for="mechanics-search">Mechanik oder Charakter suchen</label>
+      <input
+        id="mechanics-search"
+        type="search"
+        placeholder="z. B. Stellar Swirl, Hexerei, Fischl, Sucrose..."
+        autocomplete="off"
+      />
+    </div>
+
+    <div class="filter-group">
+      <label for="mechanics-category">Kategorie</label>
+      <select id="mechanics-category">
+        <option value="all">Alle Kategorien</option>
+        <option value="stellar">Stellar Glimmer</option>
+        <option value="hexerei">Hexerei</option>
+        <option value="classic">Klassische Synergien</option>
+      </select>
+    </div>
+
+    <button id="mechanics-reset" type="button">Filter zurücksetzen</button>
+  </div>
+
+  <div id="mechanics-list" class="mechanics-grid">
+    {mechanics.map((item) => {
+      const searchableText = [
+        item.title,
+        item.subtitle,
+        item.categoryLabel,
+        item.summary,
+        item.keyCharacters,
+        ...item.teams.flatMap((t) => [t.name, t.note, ...t.members]),
+      ]
+        .join(' ')
+        .toLowerCase();
+
+      return (
+        <article
+          class="mechanic-card"
+          data-category={item.category}
+          data-search={searchableText}
+        >
+          <div class="mechanic-card-top">
+            <span class="badge badge-accent">{item.categoryLabel}</span>
+            <div class="character-card-badges">
+              {item.elements.map((el) => (
+                <span class={`badge badge-with-icon badge-el-${el.toLowerCase()}`}>
+                  <img
+                    class="mini-icon"
+                    src={getElementIconUrl(el)}
+                    alt=""
+                    width="16"
+                    height="16"
+                    loading="lazy"
+                    onerror="this.style.display='none'"
+                  />
+                  {el}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <h2>{item.title}</h2>
+          <p class="mechanic-subtitle">{item.subtitle}</p>
+          <p class="mechanic-copy">{item.summary}</p>
+          <p class="mechanic-copy"><strong>So funktioniert es:</strong> {item.howItWorks}</p>
+          <p class="mechanic-copy"><strong>Charaktere &amp; Alternativen:</strong> {item.keyCharacters}</p>
+
+          <div class="mechanic-teams">
+            {item.teams.map((team) => (
+              <div class="team-box">
+                <strong class="team-title">{team.name}</strong>
+                <div class="team-members">
+                  {team.members.map((member) => {
+                    const targetSlug = resolveMemberSlug(member);
+                    const content = (
+                      <>
+                        <img
+                          class="team-member-icon"
+                          src={getCharacterIconUrl(member)}
+                          alt={member}
+                          width="106"
+                          height="106"
+                          loading="lazy"
+                          onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='flex';"
+                        />
+                        <span class="team-member-fallback" style="display:none;" aria-hidden="true">
+                          {member.slice(0, 2).toUpperCase()}
+                        </span>
+                        <span class="team-member-name">{member}</span>
+                      </>
+                    );
+
+                    return targetSlug ? (
+                      <a
+                        class="team-member-card team-member-link"
+                        href={`${baseUrl}characters/${targetSlug}/`}
+                        title={`${member} Build öffnen`}
+                      >
+                        {content}
+                      </a>
+                    ) : (
+                      <div class="team-member-card" title={member}>
+                        {content}
+                      </div>
+                    );
+                  })}
+                </div>
+                <p class="rank-note">{team.note}</p>
+              </div>
+            ))}
+          </div>
+        </article>
+      );
+    })}
+  </div>
+
+  <p id="mechanics-empty" hidden>Keine passenden Mechaniken oder Teams gefunden.</p>
+
+  <script is:inline>
+    const mSearch = document.getElementById('mechanics-search');
+    const mCategory = document.getElementById('mechanics-category');
+    const mReset = document.getElementById('mechanics-reset');
+    const mCards = Array.from(document.querySelectorAll('#mechanics-list .mechanic-card'));
+    const mEmpty = document.getElementById('mechanics-empty');
+
+    function filterMechanics() {
+      const q = mSearch ? mSearch.value.trim().toLowerCase() : '';
+      const cat = mCategory ? mCategory.value : 'all';
+      let visible = 0;
+
+      for (const card of mCards) {
+        const cardCat = card.dataset.category || '';
+        const cardText = card.dataset.search || '';
+        const okCat = cat === 'all' || cardCat === cat;
+        const okSearch = !q || cardText.includes(q);
+        const show = okCat && okSearch;
+
+        card.hidden = !show;
+        if (show) visible += 1;
+      }
+
+      if (mEmpty) {
+        mEmpty.hidden = visible > 0;
+      }
+    }
+
+    mSearch?.addEventListener('input', filterMechanics);
+    mCategory?.addEventListener('change', filterMechanics);
+    mReset?.addEventListener('click', () => {
+      if (mSearch) mSearch.value = '';
+      if (mCategory) mCategory.value = 'all';
+      filterMechanics();
+    });
+  </script>
+</BaseLayout>
