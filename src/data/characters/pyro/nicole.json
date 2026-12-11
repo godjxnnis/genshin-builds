@@ -1,0 +1,92 @@
+{
+  "id": "nicole",
+  "name": "Nicole",
+  "rarity": 5,
+  "element": "Pyro",
+  "weaponType": "Catalyst",
+  "role": "Hexerei ATK Buffer / Shield Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Angelos' Heptades",
+      "note": "Best in Slot (Signature) with high Base ATK, ATK%, and team DMG% buffs"
+    },
+    {
+      "rank": 2,
+      "name": "Starcaller's Watch / Skyward Atlas",
+      "note": "Strong 5★ options (Starcaller's Watch for active DMG% buff, Skyward Atlas for high ATK)"
+    },
+    {
+      "rank": 3,
+      "name": "Oathsworn Eye (R5) / Thrilling Tales of Dragon Slayers (R5)",
+      "note": "Best F2P/4★ choices depending on ER needs or hypercarry ATK buffing"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Celestial Gift",
+        "note": "Best in Slot for 2-piece ER and teamwide DMG% buffing"
+      },
+      {
+        "rank": 2,
+        "pieces": "2x ATK% + 2x ATK% / 4x A Day Carved From Rising Winds",
+        "note": "Strong alternatives to maximize ATK scaling on her Skill buff and shield"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "ATK%"
+      ],
+      "circlet": [
+        "ATK%",
+        "CRIT Rate (only if using Favonius Codex)"
+      ]
+    },
+    "substats": [
+      "ATK%",
+      "Energy Recharge (until Burst requirement)",
+      "Flat ATK"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.600 – 4.000 (4.000 ATK maximizes her Skill's flat ATK buff cap)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "135% – 195% (varies by team and weapon; optional if skipping Burst)"
+    },
+    {
+      "stat": "HP",
+      "target": "18.000 – 21.000"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Varka Prune Swirl / Hexerei",
+      "members": [
+        "Varka",
+        "Prune",
+        "Nicole",
+        "Bennett"
+      ],
+      "note": "Combines Hexerei resonance, Anemo/Pyro resonance, shields, and layered ATK/DMG% buffs."
+    },
+    {
+      "name": "Lohen Durin Melt",
+      "members": [
+        "Lohen",
+        "Durin",
+        "Nicole",
+        "Xilonen"
+      ],
+      "note": "Buffs both Lohen and off-field Pyro damage while enabling Hexerei synergy and shielding."
+    }
+  ]
+}

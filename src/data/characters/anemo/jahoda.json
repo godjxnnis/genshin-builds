@@ -1,0 +1,95 @@
+{
+  "id": "jahoda",
+  "name": "Jahoda",
+  "rarity": 4,
+  "element": "Anemo",
+  "weaponType": "Bow",
+  "role": "Moonsign Anemo Healer / VV & Lunar Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Elegy for the End",
+      "note": "Best in Slot for teamwide EM & ATK% buffs"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Warbow",
+      "note": "Top utility pick for Energy Recharge & team energy particles"
+    },
+    {
+      "rank": 3,
+      "name": "Snare Hook / Rainbow Serpent's Rain Bow",
+      "note": "Strong reaction / ER alternatives depending on rotation needs"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Best in Slot when swirling Pyro, Hydro, Electro, or Cryo for RES shred"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Silken Moon's Serenade",
+        "note": "Strong alternative in Moonsign teams for ER and team EM buffs"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "ATK%"
+      ],
+      "goblet": [
+        "ATK%"
+      ],
+      "circlet": [
+        "Healing Bonus",
+        "CRIT Rate",
+        "ATK%"
+      ]
+    },
+    "substats": [
+      "Energy Recharge (until Burst requirement)",
+      "ATK%",
+      "CRIT Rate (especially with Favonius Warbow)",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Energy Recharge",
+      "target": "180% – 220%+ (lower at C2+ / with Favonius)"
+    },
+    {
+      "stat": "ATK",
+      "target": "1.800 – 2.200+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "40% – 60% (if using Favonius Warbow)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Flins Lunar-Charged",
+      "members": [
+        "Flins",
+        "Jahoda",
+        "Ineffa",
+        "Hydro Flex"
+      ],
+      "note": "Consolidates Moonsign level increase, healing, VV RES shred, and buffs."
+    },
+    {
+      "name": "Nefer Lunar-Bloom / Flex Healer",
+      "members": [
+        "Nefer",
+        "Jahoda",
+        "Hydro",
+        "Flex"
+      ],
+      "note": "Provides healing, EM buffing, and strong CRIT buffs at C6 in Moonsign teams."
+    }
+  ]
+}

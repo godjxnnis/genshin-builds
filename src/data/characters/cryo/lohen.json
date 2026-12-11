@@ -1,0 +1,98 @@
+{
+  "id": "lohen",
+  "name": "Lohen",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Polearm",
+  "role": "On-Field Hexerei Cryo DPS (Melt / Freeze / Stellar-Conduct)",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Disaster and Remorse",
+      "note": "Best in Slot (Signature) for personal DMG and team damage output"
+    },
+    {
+      "rank": 2,
+      "name": "Primordial Jade Winged-Spear / Fractured Halo / Staff of Homa",
+      "note": "Top 5★ alternatives depending on CRIT balance, shielding, and rotation"
+    },
+    {
+      "rank": 3,
+      "name": "Deathmatch (R5)",
+      "note": "Best 4★ option for consistent CRIT Rate and ATK"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x A Day Carved From Rising Winds",
+        "note": "Best in Slot for ATK% and extra CRIT Rate with Hexerei / Witch's Eve Rite"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Shimenawa's Reminiscence / 2x ATK% + 2x ATK%",
+        "note": "Strong alternatives while farming or in specific rotations"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "Cryo DMG%",
+        "ATK%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Elemental Mastery (in Melt teams)",
+      "Energy Recharge (as needed for Burst)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "1.800 – 2.200+ (before team/weapon buffs)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "60% – 80% (accounting for set/Cryo resonance buffs)"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "180% – 200%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "100% – 130% (often low in Dual-DPS / Cryo teams)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Lohen Durin Nicole Melt",
+      "members": [
+        "Lohen",
+        "Durin",
+        "Nicole",
+        "Xilonen"
+      ],
+      "note": "Strong Dual-DPS Melt setup pairing Lohen's Cryo application and Hexerei synergy with Durin, Nicole, and RES shred."
+    },
+    {
+      "name": "Lohen Stellar-Conduct",
+      "members": [
+        "Lohen",
+        "Nicole",
+        "Yae Miko",
+        "Odette"
+      ],
+      "note": "Uses Lohen's Cryo application alongside strong off-field Sub-DPS and Nicole's teamwide buffs."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "prune",
+  "name": "Prune",
+  "rarity": 4,
+  "element": "Anemo",
+  "weaponType": "Catalyst",
+  "role": "Hexerei DMG% Buffer / Off-Field Anemo Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Codex",
+      "note": "Top utility choice to cover her high 70-energy Burst cost and feed team energy"
+    },
+    {
+      "rank": 2,
+      "name": "Oathsworn Eye (R5)",
+      "note": "Best 4★ ER & ATK option for smoother Burst uptime"
+    },
+    {
+      "rank": 3,
+      "name": "High-ATK Catalyst (e.g. A Day Carved From Rising Winds / Angelos' Heptades)",
+      "note": "Helps push total ATK higher for stronger ATK-scaled DMG% buffs"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Best in Slot for shredding enemy RES on swirlable elements"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Celestial Gift / 4x Noblesse Oblige",
+        "note": "Strong alternatives for Anemo/ATK teams or when VV RES shred isn't ideal"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "ATK%"
+      ],
+      "circlet": [
+        "ATK%",
+        "CRIT Rate"
+      ]
+    },
+    "substats": [
+      "Energy Recharge (until Burst every rotation)",
+      "ATK%",
+      "CRIT Rate (especially with Favonius Codex)",
+      "Flat ATK"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.500 – 3.000+ (with buffs/Hexerei)"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "190% – 220% (lower with Favonius / C1 / team particles)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "40% – 60% (if using Favonius Codex)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Varka Hexerei Core",
+      "members": [
+        "Varka",
+        "Prune",
+        "Durin",
+        "Nicole"
+      ],
+      "note": "Maximizes Hexerei reaction buffs, DMG% scaling from ATK, and Swirl synergy."
+    }
+  ]
+}
