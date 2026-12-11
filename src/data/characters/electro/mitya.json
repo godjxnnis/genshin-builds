@@ -1,0 +1,88 @@
+{
+  "id": "mitya",
+  "name": "Mitya",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Catalyst",
+  "role": "On-Field Stellar-Conduct DPS / Off-Field Sub-DPS & Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Starsealed Edict",
+      "note": "Best in Slot (Signature) for personal DMG & Stellar-Conduct CRIT"
+    },
+    {
+      "rank": 2,
+      "name": "A Thousand Floating Dreams",
+      "note": "Best 5★ support option for teamwide EM buffs"
+    },
+    {
+      "rank": 3,
+      "name": "Wandering Evenstar (R5) / Dawning Frost (R5)",
+      "note": "Best 4★ options (Evenstar for support, Dawning Frost for DPS)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Gilded Dreams",
+        "note": "Best overall option for high Elemental Mastery"
+      },
+      {
+        "rank": 2,
+        "pieces": "2x EM + 2x EM / 4x Disenchantment in Deep Shadow",
+        "note": "Strong alternatives for personal Stellar-Conduct DMG"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Elemental Mastery",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG",
+        "Elemental Mastery"
+      ]
+    },
+    "substats": [
+      "Energy Recharge (until requirement)",
+      "CRIT Rate / CRIT DMG",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Elemental Mastery",
+      "target": "500 – 600+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "60% – 70%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "155% – 180%"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "120% – 160% (100% at C1+)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Snezhnaya Stellar-Conduct",
+      "members": [
+        "Mitya",
+        "Odette",
+        "Yae Miko",
+        "Valeriy"
+      ],
+      "note": "Core Electro Stellar-Conduct team with strong EM and reaction buffs."
+    }
+  ]
+}

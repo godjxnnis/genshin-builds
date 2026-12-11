@@ -1,0 +1,84 @@
+{
+  "id": "valeriy",
+  "name": "Valeriy",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Sword",
+  "role": "Stellar-Conduct Buffer / Shield Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Finale of the Deep (R5)",
+      "note": "Best in Slot for maximum ATK scaling on his buffs & shield"
+    },
+    {
+      "rank": 2,
+      "name": "Favonius Sword",
+      "note": "Best utility option to solve team & personal Energy Recharge"
+    },
+    {
+      "rank": 3,
+      "name": "Summit Shaper",
+      "note": "Best 5★ option for high ATK and shield strength"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Best in Slot when paired with ATK-scaling teammates"
+      },
+      {
+        "rank": 2,
+        "pieces": "2x ATK% + 2x ATK%",
+        "note": "Easiest way to maximize his ATK-based quill buffs"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%",
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "ATK%"
+      ],
+      "circlet": [
+        "ATK%",
+        "CRIT Rate (with Favonius)"
+      ]
+    },
+    "substats": [
+      "Energy Recharge (until requirement)",
+      "ATK%",
+      "Flat ATK",
+      "CRIT Rate (with Favonius)"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2.200 – 2.600+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "200% – 240% (120% – 150% at C1+)"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "30% – 40% (only if using Favonius Sword)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Mitya Stellar-Conduct Carry",
+      "members": [
+        "Mitya",
+        "Valeriy",
+        "Odette",
+        "Yae Miko"
+      ],
+      "note": "Provides shielding, energy, and dedicated Stellar-Conduct buffs (especially strong at C2/C6)."
+    }
+  ]
+}
