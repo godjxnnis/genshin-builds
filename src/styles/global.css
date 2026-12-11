@@ -1,15 +1,16 @@
 :root {
-  --bg-page: #0c0f14;
-  --bg-surface: #131822;
-  --bg-surface-elevated: #19202e;
-  --bg-input: #0e121a;
-  --border-subtle: #262f40;
-  --border-strong: #374359;
-  --text-primary: #f3f4f6;
-  --text-secondary: #9aa5b8;
-  --accent: #60a5fa;
-  --accent-hover: #93c5fd;
+  --bg-page: #090c12;
+  --bg-surface: rgba(18, 24, 36, 0.92);
+  --bg-surface-elevated: rgba(26, 35, 52, 0.95);
+  --bg-input: #0b0f17;
+  --border-subtle: rgba(148, 163, 184, 0.16);
+  --border-strong: rgba(148, 163, 184, 0.32);
+  --text-primary: #f8fafc;
+  --text-secondary: #9fb0c7;
+  --accent: #38bdf8;
+  --accent-hover: #7dd3fc;
   --gold: #fbbf24;
+  --purple: #c084fc;
 }
 
 *,
@@ -23,6 +24,10 @@ body {
   margin: 0;
   padding: 0;
   background-color: var(--bg-page);
+  background-image:
+    radial-gradient(circle at 15% 0%, rgba(56, 189, 248, 0.11), transparent 42%),
+    radial-gradient(circle at 85% 8%, rgba(192, 132, 252, 0.1), transparent 40%),
+    linear-gradient(180deg, #090c12 0%, #07090e 100%);
   color: var(--text-primary);
   font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   line-height: 1.5;
@@ -48,9 +53,14 @@ img {
 
 /* Header & Navigation */
 .site-header {
-  background: var(--bg-surface);
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(11, 15, 23, 0.82);
+  backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-subtle);
   margin-bottom: 1.5rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
 }
 
 .header-inner {
@@ -58,13 +68,14 @@ img {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  min-height: 56px;
+  min-height: 58px;
 }
 
 .brand {
-  font-size: 1.05rem;
-  font-weight: 700;
+  font-size: 1.08rem;
+  font-weight: 800;
   letter-spacing: -0.01em;
+  text-shadow: 0 0 18px rgba(251, 191, 36, 0.2);
 }
 
 .brand span {
@@ -74,7 +85,7 @@ img {
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: 0.45rem;
   flex-wrap: wrap;
 }
 
@@ -82,32 +93,38 @@ img {
   font-size: 0.88rem;
   font-weight: 600;
   color: var(--text-secondary);
-  padding: 0.38rem 0.72rem;
+  padding: 0.4rem 0.78rem;
   border-radius: 8px;
   border: 1px solid transparent;
-  transition: color 0.14s ease, background-color 0.14s ease, border-color 0.14s ease;
+  transition: color 0.16s ease, background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
 }
 
 .nav-link:hover {
   color: var(--text-primary);
   background: var(--bg-surface-elevated);
+  border-color: var(--border-subtle);
 }
 
 .nav-link.is-active {
   color: var(--text-primary);
-  background: var(--bg-surface-elevated);
-  border-color: var(--border-strong);
+  background: linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(192, 132, 252, 0.14));
+  border-color: rgba(125, 211, 252, 0.4);
+  box-shadow: 0 0 16px rgba(56, 189, 248, 0.16);
 }
 
 main.container {
-  padding-bottom: 3rem;
+  padding-bottom: 3.5rem;
 }
 
 h1 {
-  margin: 0 0 0.6rem;
-  font-size: clamp(1.6rem, 3vw, 2.2rem);
-  font-weight: 700;
-  letter-spacing: -0.02em;
+  margin: 0 0 0.65rem;
+  font-size: clamp(1.65rem, 3.2vw, 2.3rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  background: linear-gradient(90deg, #ffffff 0%, #cbd5e1 65%, #93c5fd 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .page-lead {
@@ -119,7 +136,7 @@ h1 {
 h2 {
   margin: 0 0 0.9rem;
   font-size: 1.2rem;
-  font-weight: 650;
+  font-weight: 700;
 }
 
 h3 {
@@ -137,9 +154,10 @@ h3 {
   gap: 0.9rem;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
-  border-radius: 10px;
-  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  padding: 0.95rem 1.05rem;
   margin-bottom: 0.9rem;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 10px 24px rgba(0, 0, 0, 0.25);
 }
 
 .filter-group {
@@ -152,7 +170,8 @@ h3 {
 
 .filter-group label {
   font-size: 0.78rem;
-  font-weight: 600;
+  font-weight: 700;
+  letter-spacing: 0.03em;
   color: var(--text-secondary);
 }
 
@@ -163,57 +182,60 @@ h3 {
   color: var(--text-primary);
   border: 1px solid var(--border-subtle);
   border-radius: 8px;
-  padding: 0.52rem 0.72rem;
+  padding: 0.54rem 0.74rem;
   font-size: 0.9rem;
   outline: none;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease;
 }
 
 .filter-group input[type="search"]::placeholder {
-  color: #6b768b;
+  color: #64748b;
 }
 
 .filter-group input[type="search"]:focus,
 .filter-group select:focus {
   border-color: var(--accent);
-  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.15);
+  background: #0e1420;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
 }
 
 #reset-filters,
 #mechanics-reset,
 button {
-  background: var(--bg-surface-elevated);
+  background: linear-gradient(180deg, #212c42 0%, #172031 100%);
   color: var(--text-primary);
   border: 1px solid var(--border-strong);
   border-radius: 8px;
-  padding: 0.52rem 0.85rem;
+  padding: 0.54rem 0.9rem;
   font-size: 0.88rem;
-  font-weight: 500;
+  font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.15s ease, border-color 0.15s ease;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  transition: transform 0.12s ease, background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
 }
 
 #reset-filters:hover,
 #mechanics-reset:hover,
 button:hover {
-  background: #222b3d;
-  border-color: #4b5c7a;
+  transform: translateY(-1px);
+  border-color: var(--accent);
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.2);
 }
 
 .result-count {
-  margin: 0 0 0.9rem;
+  margin: 0 0 0.95rem;
   font-size: 0.88rem;
   color: var(--text-secondary);
 }
 
-/* Startseite: Kompaktes Charakter-Roster-Grid */
+/* Startseite: Flashy Charakter-Roster-Grid */
 .roster-grid {
   list-style: none;
   margin: 0;
   padding: 0;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(126px, 1fr));
-  gap: 0.65rem;
+  grid-template-columns: repeat(auto-fill, minmax(128px, 1fr));
+  gap: 0.75rem;
 }
 
 .roster-grid > li[hidden] {
@@ -225,48 +247,88 @@ button:hover {
   display: flex;
   flex-direction: column;
   height: 100%;
-  border-radius: 6px;
+  border-radius: 8px;
   overflow: hidden;
-  background: linear-gradient(180deg, #1d2433 0%, #121722 100%);
+  background: linear-gradient(165deg, #222c40 0%, #121722 65%, #0d1119 100%);
   border: 1px solid var(--border-subtle);
-  transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 6px 16px rgba(0, 0, 0, 0.32);
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.roster-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(circle at 50% 25%, rgba(255, 255, 255, 0.14), transparent 68%);
+  transition: opacity 0.2s ease;
 }
 
 .roster-card.rarity-5 {
-  background: linear-gradient(180deg, rgba(180, 125, 42, 0.42) 0%, #171b24 72%);
-  border-color: rgba(251, 191, 36, 0.35);
+  background: linear-gradient(165deg, rgba(245, 158, 11, 0.42) 0%, rgba(120, 53, 15, 0.22) 48%, #121620 100%);
+  border-color: rgba(251, 191, 36, 0.42);
 }
 
 .roster-card.rarity-4 {
-  background: linear-gradient(180deg, rgba(118, 74, 178, 0.42) 0%, #171b24 72%);
-  border-color: rgba(192, 132, 252, 0.32);
+  background: linear-gradient(165deg, rgba(168, 85, 247, 0.4) 0%, rgba(88, 28, 135, 0.22) 48%, #121620 100%);
+  border-color: rgba(192, 132, 252, 0.38);
 }
 
 .roster-card:hover {
-  transform: translateY(-3px);
-  border-color: var(--accent);
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.38);
+  transform: translateY(-4px);
+  border-color: rgba(125, 211, 252, 0.75);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.16),
+    0 12px 24px rgba(0, 0, 0, 0.48),
+    0 0 18px rgba(56, 189, 248, 0.22);
+}
+
+.roster-card.rarity-5:hover {
+  border-color: rgba(253, 224, 71, 0.85);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 12px 24px rgba(0, 0, 0, 0.5),
+    0 0 20px rgba(251, 191, 36, 0.26);
+}
+
+.roster-card.rarity-4:hover {
+  border-color: rgba(216, 180, 254, 0.85);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.2),
+    0 12px 24px rgba(0, 0, 0, 0.5),
+    0 0 20px rgba(192, 132, 252, 0.26);
+}
+
+.roster-card:hover::after {
+  opacity: 1;
+}
+
+.roster-card:hover .roster-portrait {
+  transform: scale(1.04);
 }
 
 .roster-top-badges {
   position: absolute;
-  top: 5px;
-  left: 5px;
+  top: 6px;
+  left: 6px;
   z-index: 2;
   display: flex;
   align-items: center;
-  gap: 3px;
+  gap: 4px;
 }
 
 .roster-mini-badge {
-  width: 22px;
-  height: 22px;
-  border-radius: 4px;
-  background: rgba(10, 13, 19, 0.78);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  width: 23px;
+  height: 23px;
+  border-radius: 5px;
+  background: rgba(9, 12, 18, 0.84);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
 }
 
 .roster-mini-badge img {
@@ -290,6 +352,7 @@ button:hover {
   height: 100%;
   object-fit: cover;
   object-position: top center;
+  transition: transform 0.22s ease;
 }
 
 .roster-fallback {
@@ -298,21 +361,23 @@ button:hover {
   align-items: center;
   justify-content: center;
   font-size: 1.35rem;
-  font-weight: 700;
+  font-weight: 800;
   color: var(--text-primary);
 }
 
 .roster-namebar {
-  background: rgba(10, 13, 19, 0.9);
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  padding: 0.36rem 0.45rem;
+  position: relative;
+  z-index: 2;
+  background: linear-gradient(180deg, rgba(15, 20, 30, 0.92) 0%, rgba(8, 11, 18, 0.98) 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding: 0.4rem 0.45rem;
   text-align: center;
 }
 
 .roster-name {
   display: block;
-  font-size: 0.78rem;
-  font-weight: 600;
+  font-size: 0.79rem;
+  font-weight: 700;
   line-height: 1.2;
   color: var(--text-primary);
   white-space: nowrap;
@@ -324,19 +389,20 @@ button:hover {
 .hero-title-row {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  gap: 0.85rem;
   min-width: 0;
 }
 
 .hero-avatar {
-  width: 76px;
-  height: 76px;
-  border-radius: 8px;
+  width: 78px;
+  height: 78px;
+  border-radius: 10px;
   object-fit: contain;
-  padding: 2px;
+  padding: 3px;
   flex-shrink: 0;
   border: 2px solid var(--border-strong);
   background: var(--bg-surface-elevated);
+  box-shadow: 0 0 18px rgba(56, 189, 248, 0.15);
 }
 
 .mini-icon {
@@ -358,7 +424,7 @@ button:hover {
   gap: 0.35rem;
   font-size: 0.78rem;
   font-weight: 600;
-  padding: 0.22rem 0.55rem;
+  padding: 0.24rem 0.58rem;
   border-radius: 999px;
   background: var(--bg-surface-elevated);
   border: 1px solid var(--border-subtle);
@@ -366,40 +432,41 @@ button:hover {
 }
 
 .badge-accent {
-  border-color: rgba(96, 165, 250, 0.45);
-  background: rgba(96, 165, 250, 0.14);
-  color: #bfdbfe;
+  border-color: rgba(56, 189, 248, 0.5);
+  background: rgba(56, 189, 248, 0.16);
+  color: #bae6fd;
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.15);
 }
 
 .badge-with-icon {
-  padding-left: 0.4rem;
+  padding-left: 0.42rem;
 }
 
 .badge-rarity-5 {
-  border-color: rgba(251, 191, 36, 0.45);
-  background: rgba(251, 191, 36, 0.14);
+  border-color: rgba(251, 191, 36, 0.55);
+  background: rgba(251, 191, 36, 0.16);
   color: #fde68a;
 }
 
 .badge-rarity-4 {
-  border-color: rgba(192, 132, 252, 0.45);
-  background: rgba(192, 132, 252, 0.14);
+  border-color: rgba(192, 132, 252, 0.55);
+  background: rgba(192, 132, 252, 0.16);
   color: #e9d5ff;
 }
 
-.badge-el-pyro { border-color: rgba(248, 113, 113, 0.45); background: rgba(248, 113, 113, 0.14); color: #fecaca; }
-.badge-el-hydro { border-color: rgba(56, 189, 248, 0.45); background: rgba(56, 189, 248, 0.14); color: #bae6fd; }
-.badge-el-anemo { border-color: rgba(52, 211, 153, 0.45); background: rgba(52, 211, 153, 0.14); color: #a7f3d0; }
-.badge-el-electro { border-color: rgba(167, 139, 250, 0.45); background: rgba(167, 139, 250, 0.14); color: #ddd6fe; }
-.badge-el-dendro { border-color: rgba(163, 230, 53, 0.45); background: rgba(163, 230, 53, 0.14); color: #d9f99d; }
-.badge-el-cryo { border-color: rgba(125, 211, 252, 0.45); background: rgba(125, 211, 252, 0.14); color: #e0f2fe; }
-.badge-el-geo { border-color: rgba(250, 204, 21, 0.45); background: rgba(250, 204, 21, 0.14); color: #fef08a; }
+.badge-el-pyro { border-color: rgba(248, 113, 113, 0.5); background: rgba(248, 113, 113, 0.16); color: #fecaca; }
+.badge-el-hydro { border-color: rgba(56, 189, 248, 0.5); background: rgba(56, 189, 248, 0.16); color: #bae6fd; }
+.badge-el-anemo { border-color: rgba(52, 211, 153, 0.5); background: rgba(52, 211, 153, 0.16); color: #a7f3d0; }
+.badge-el-electro { border-color: rgba(167, 139, 250, 0.5); background: rgba(167, 139, 250, 0.16); color: #ddd6fe; }
+.badge-el-dendro { border-color: rgba(163, 230, 53, 0.5); background: rgba(163, 230, 53, 0.16); color: #d9f99d; }
+.badge-el-cryo { border-color: rgba(125, 211, 252, 0.5); background: rgba(125, 211, 252, 0.16); color: #e0f2fe; }
+.badge-el-geo { border-color: rgba(250, 204, 21, 0.5); background: rgba(250, 204, 21, 0.16); color: #fef08a; }
 
 /* Reactions & Mechanics Seite */
 .mechanics-grid {
   display: flex;
   flex-direction: column;
-  gap: 1.25rem;
+  gap: 1.35rem;
 }
 
 .mechanic-card[hidden] {
@@ -407,10 +474,24 @@ button:hover {
 }
 
 .mechanic-card {
-  background: var(--bg-surface);
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(22, 30, 46, 0.94) 0%, rgba(14, 19, 30, 0.96) 100%);
   border: 1px solid var(--border-subtle);
   border-radius: 12px;
-  padding: 1.2rem;
+  padding: 1.25rem;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 10px 24px rgba(0, 0, 0, 0.3);
+}
+
+.mechanic-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent), var(--purple), var(--gold));
+  opacity: 0.75;
 }
 
 .mechanic-card-top {
@@ -419,7 +500,7 @@ button:hover {
   align-items: center;
   justify-content: space-between;
   gap: 0.5rem;
-  margin-bottom: 0.55rem;
+  margin-bottom: 0.6rem;
 }
 
 .mechanic-card h2 {
@@ -435,14 +516,14 @@ button:hover {
 
 .mechanic-copy {
   margin: 0 0 0.6rem;
-  color: #d6dde9;
+  color: #dbe4f0;
   font-size: 0.92rem;
 }
 
 .mechanic-teams {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 0.8rem;
   margin-top: 1rem;
 }
 
@@ -451,6 +532,7 @@ button:hover {
   display: inline-block;
   margin-bottom: 1rem;
   font-size: 0.9rem;
+  font-weight: 600;
   color: var(--accent);
 }
 
@@ -460,11 +542,14 @@ button:hover {
 }
 
 .hero-card {
-  background: var(--bg-surface);
-  border: 1px solid var(--border-subtle);
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(125deg, rgba(26, 36, 56, 0.95) 0%, rgba(15, 20, 31, 0.95) 60%, rgba(192, 132, 252, 0.1) 100%);
+  border: 1px solid var(--border-strong);
   border-radius: 12px;
-  padding: 1.15rem;
+  padding: 1.2rem;
   margin-bottom: 1.5rem;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 12px 28px rgba(0, 0, 0, 0.35);
 }
 
 .hero-card h1 {
@@ -491,16 +576,16 @@ button:hover {
 
 .guide-eyebrow {
   font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-weight: 800;
+  letter-spacing: 0.1em;
   text-transform: uppercase;
-  color: var(--text-secondary);
+  color: var(--accent-hover);
 }
 
 .guide-block-header h2 {
   margin: 0;
   font-size: 1.25rem;
-  font-weight: 700;
+  font-weight: 750;
   color: var(--text-primary);
 }
 
@@ -510,6 +595,7 @@ button:hover {
   border: 1px solid var(--border-subtle);
   border-radius: 10px;
   overflow-x: auto;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
 .guide-table {
@@ -522,15 +608,16 @@ button:hover {
   background: var(--bg-surface-elevated);
   color: var(--text-secondary);
   font-size: 0.78rem;
-  font-weight: 600;
+  font-weight: 700;
+  letter-spacing: 0.03em;
   text-align: left;
-  padding: 0.65rem 0.9rem;
+  padding: 0.68rem 0.9rem;
   border-bottom: 1px solid var(--border-subtle);
 }
 
 .guide-table tbody tr {
   border-bottom: 1px solid var(--border-subtle);
-  transition: background-color 0.12s ease;
+  transition: background-color 0.14s ease;
 }
 
 .guide-table tbody tr:last-child {
@@ -538,7 +625,7 @@ button:hover {
 }
 
 .guide-table tbody tr:hover {
-  background: rgba(255, 255, 255, 0.02);
+  background: rgba(56, 189, 248, 0.06);
 }
 
 .guide-table tbody td {
@@ -550,8 +637,8 @@ button:hover {
 .col-rank {
   width: 48px;
   text-align: center !important;
-  color: var(--text-secondary);
-  font-weight: 600;
+  color: var(--gold);
+  font-weight: 700;
 }
 
 .col-item {
@@ -581,7 +668,7 @@ button:hover {
 }
 
 .guide-item-name {
-  font-weight: 600;
+  font-weight: 650;
   color: var(--text-primary);
 }
 
@@ -591,6 +678,7 @@ button:hover {
   border: 1px solid var(--border-subtle);
   border-radius: 10px;
   overflow: hidden;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
 .mainstat-row {
@@ -636,6 +724,7 @@ button:hover {
   border: 1px solid var(--border-subtle);
   border-radius: 10px;
   padding: 0.95rem 1.1rem;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 8px 20px rgba(0, 0, 0, 0.25);
 }
 
 .substats-line {
@@ -653,8 +742,9 @@ button:hover {
 .team-box {
   padding: 0.95rem 1rem;
   border-radius: 10px;
-  background: var(--bg-surface-elevated);
+  background: linear-gradient(180deg, rgba(29, 39, 58, 0.92) 0%, rgba(18, 25, 38, 0.95) 100%);
   border: 1px solid var(--border-subtle);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
 }
 
 .team-title {
@@ -677,11 +767,11 @@ button:hover {
   align-items: center;
   gap: 0.45rem;
   padding: 0.5rem;
-  border-radius: 6px;
+  border-radius: 8px;
   background: var(--bg-input);
   border: 1px solid var(--border-subtle);
   text-align: center;
-  transition: transform 0.14s ease, border-color 0.14s ease, background-color 0.14s ease;
+  transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .team-member-link {
@@ -689,9 +779,10 @@ button:hover {
 }
 
 .team-member-link:hover {
-  transform: translateY(-2px);
+  transform: translateY(-3px);
   border-color: var(--accent);
-  background: #141b27;
+  background: #131c2e;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.4), 0 0 14px rgba(56, 189, 248, 0.2);
 }
 
 .team-member-link:hover .team-member-name {
@@ -699,14 +790,15 @@ button:hover {
 }
 
 .team-member-card.is-current {
-  border-color: rgba(251, 191, 36, 0.45);
+  border-color: rgba(251, 191, 36, 0.55);
+  box-shadow: 0 0 12px rgba(251, 191, 36, 0.14);
 }
 
 .team-member-icon,
 .team-member-fallback {
   width: 106px;
   height: 106px;
-  border-radius: 4px;
+  border-radius: 6px;
   object-fit: contain;
   padding: 2px;
   flex-shrink: 0;
@@ -724,11 +816,11 @@ button:hover {
 
 .team-member-name {
   font-size: 0.8rem;
-  font-weight: 600;
+  font-weight: 650;
   line-height: 1.25;
   color: var(--text-primary);
   overflow-wrap: anywhere;
-  transition: color 0.14s ease;
+  transition: color 0.15s ease;
 }
 
 .rank-note {
@@ -740,7 +832,7 @@ button:hover {
 @media (max-width: 640px) {
   .roster-grid {
     grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
-    gap: 0.5rem;
+    gap: 0.55rem;
   }
 
   .mainstat-row {
