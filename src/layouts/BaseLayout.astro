@@ -16,7 +16,7 @@ const isHomeActive = !isMechanicsActive;
 ---
 
 <!doctype html>
-<html lang="de">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -29,9 +29,9 @@ const isHomeActive = !isMechanicsActive;
           Genshin <span>Builds</span>
         </a>
 
-        <nav class="site-nav" aria-label="Hauptnavigation">
+        <nav class="site-nav" aria-label="Main navigation">
           <a class={`nav-link ${isHomeActive ? 'is-active' : ''}`} href={baseUrl}>
-            Charaktere
+            Characters
           </a>
           <a class={`nav-link ${isMechanicsActive ? 'is-active' : ''}`} href={mechanicsHref}>
             Reactions &amp; Mechanics
