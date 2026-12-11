@@ -1,0 +1,126 @@
+{
+  "id": "odette",
+  "name": "Odette",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Sword",
+  "role": "Off-Field Cryo Sub-DPS & Stellar Enabler",
+  "energyRecharge": "Low priority; her Elemental Skill carries most of her value and her Burst is not required every rotation.",
+  "rotation": "Cast Elemental Skill to summon Solo Dance Double, trigger follow-up Enhanced Skill for Stellar Glimmer damage, then swap to your carry.",
+  "talentPriority": "Elemental Skill > Elemental Burst (optional/situation-dependent), Normal Attack can be left low.",
+  "constellations": "Functional at C0; C1/C2 add strong personal scaling, RES shred, and team buff value.",
+  "combatNotes": [
+    "Focus on Elemental Skill and her follow-up Enhanced Skill rather than forcing Burst uptime every cycle.",
+    "Stacking ATK helps scale her Stellar Glimmer bonuses alongside CRIT Rate and CRIT DMG.",
+    "Pairs smoothly with Stellar-Conduct or Stellar-Swirl drivers and supports."
+  ],
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Whitelake Frostfeather",
+      "note": "Signature Best in Slot for her personal damage and Stellar reaction scaling."
+    },
+    {
+      "rank": 2,
+      "name": "Beyond the Chrysalis",
+      "note": "Very strong 5★ alternative, especially in Stellar Swirl setups."
+    },
+    {
+      "rank": 3,
+      "name": "Finale of the Deep",
+      "note": "Reliable craftable option when 5★ swords are unavailable or in use elsewhere."
+    },
+    {
+      "rank": 4,
+      "name": "Emberwell",
+      "note": "Snezhnaya craftable alternative; best when team element requirements match its passive."
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Disenchantment in Deep Shadow",
+        "note": "Top pick for boosting Stellar-Conduct / Superconduct damage when no better holder is on the team."
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Heart of the Furnace",
+        "note": "Strong alternative set for Stellar setups depending on team distribution."
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Useful support option if another teammate already covers the primary Stellar set."
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "ATK%",
+        "Cryo DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate / CRIT DMG",
+      "ATK%",
+      "Elemental Mastery"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "ATK",
+      "target": "2,000 – 2,500+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "70% – 85%"
+    },
+    {
+      "stat": "CRIT DMG",
+      "target": "150% – 200%+"
+    },
+    {
+      "stat": "Energy Recharge",
+      "target": "100% – 120% (Low priority)"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Stellar-Conduct Carry Core",
+      "members": [
+        "Sandrone",
+        "Odette",
+        "Yae Miko",
+        "Alyosha"
+      ],
+      "note": "Core Stellar-Conduct composition pairing Odette's off-field Cryo and Stellar buffs with Electro sub-DPS and sustain."
+    },
+    {
+      "name": "Cyno Stellar-Conduct",
+      "members": [
+        "Cyno",
+        "Odette",
+        "Mitya",
+        "Alyosha"
+      ],
+      "note": "Strong Electro on-field option utilizing Stellar-Conduct alongside off-field support and sustain."
+    },
+    {
+      "name": "Stellar Swirl Setup",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Odette",
+        "Faruzan",
+        "Sucrose"
+      ],
+      "note": "Focuses on Cryo + Anemo Stellar Swirl damage and resistance shred."
+    }
+  ]
+}

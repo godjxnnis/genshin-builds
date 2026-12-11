@@ -1,0 +1,108 @@
+{
+  "id": "alyosha",
+  "name": "Alyosha",
+  "rarity": 4,
+  "element": "Electro",
+  "weaponType": "Polearm",
+  "role": "Electro Support & Battery",
+  "energyRecharge": "160% – 200%+ (prioritize smooth Burst uptime and Favonius proc consistency if using Favonius Lance).",
+  "rotation": "Deploy off-field supports first, then cast Alyosha's Elemental Skill and Burst right before switching to your on-field carry so they catch particles.",
+  "talentPriority": "Elemental Skill > Elemental Burst (Normal Attack can be left low).",
+  "constellations": "Functional at C0; higher constellations (such as C6) add extra team/EM utility and smoother rotation value.",
+  "combatNotes": [
+    "Swap into your on-field carry immediately after casting Skill/Burst when running Favonius Lance so energy particles go to the carry.",
+    "His 18-second Burst cooldown fits longer on-field rotations better than very short ones.",
+    "CRIT Rate matters if you equip Favonius Lance so particle generation triggers reliably."
+  ],
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Lance",
+      "note": "Top practical support/battery polearm for helping the team and on-field DPS with energy."
+    },
+    {
+      "rank": 2,
+      "name": "Symphonist of Scents",
+      "note": "High-value 5★ buffing option when energy requirements are already covered."
+    },
+    {
+      "rank": 3,
+      "name": "Kitain Cross Spear / \"The Catch\"",
+      "note": "Solid F2P/craftable alternatives if Favonius Lance is occupied on another character."
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Flexible general support set providing a teamwide ATK buff when teammates do not overlap."
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Alternative support set when team buffing and sustain fit the rotation."
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Heart of the Furnace",
+        "note": "Niche option if he can trigger Stellar-Conduct consistently in your specific lineup."
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge",
+        "ATK%"
+      ],
+      "goblet": [
+        "ATK%",
+        "Electro DMG%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "ATK%"
+      ]
+    },
+    "substats": [
+      "Energy Recharge",
+      "CRIT Rate",
+      "ATK%"
+    ]
+  },
+  "endgameStats": [
+    {
+      "stat": "Energy Recharge",
+      "target": "160% – 200%+"
+    },
+    {
+      "stat": "CRIT Rate",
+      "target": "50% – 70% (with Favonius Lance)"
+    },
+    {
+      "stat": "ATK",
+      "target": "1,600 – 2,100+"
+    }
+  ],
+  "teams": [
+    {
+      "name": "Stellar-Conduct Carry Core",
+      "members": [
+        "Sandrone",
+        "Odette",
+        "Yae Miko",
+        "Alyosha"
+      ],
+      "note": "Supports Stellar-Conduct teams with Electro resonance, sustain/utility, and particle generation."
+    },
+    {
+      "name": "Cyno Stellar-Conduct",
+      "members": [
+        "Cyno",
+        "Odette",
+        "Mitya",
+        "Alyosha"
+      ],
+      "note": "Pairs with Cyno's longer field time while supporting team energy and reaction uptime."
+    }
+  ]
+}
