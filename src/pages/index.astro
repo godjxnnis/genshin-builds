@@ -45,15 +45,15 @@ const characters: CharacterItem[] = Object.entries(characterModules)
       weaponTypeIconUrl: weaponType ? getWeaponTypeIconUrl(weaponType) : undefined,
     };
   })
-  .sort((a, b) => a.name.localeCompare(b.name, 'de'));
+  .sort((a, b) => a.name.localeCompare(b.name, 'en'));
 
 const elements = Array.from(
   new Set(characters.map((c) => c.element).filter((v): v is string => Boolean(v)))
-).sort((a, b) => a.localeCompare(b, 'de'));
+).sort((a, b) => a.localeCompare(b, 'en'));
 
 const weaponTypes = Array.from(
   new Set(characters.map((c) => c.weaponType).filter((v): v is string => Boolean(v)))
-).sort((a, b) => a.localeCompare(b, 'de'));
+).sort((a, b) => a.localeCompare(b, 'en'));
 
 const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   ? import.meta.env.BASE_URL
@@ -61,15 +61,15 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
 ---
 
 <BaseLayout title="Genshin Builds">
-  <h1>Charakter-Builds</h1>
+  <h1>Character Builds</h1>
 
   <div class="filters">
     <div class="filter-group">
-      <label for="search-filter">Charakter suchen</label>
+      <label for="search-filter">Search character</label>
       <input
         id="search-filter"
         type="search"
-        placeholder="z. B. Furina, Alhaitham..."
+        placeholder="e.g. Furina, Alhaitham..."
         autocomplete="off"
       />
     </div>
@@ -77,7 +77,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     <div class="filter-group">
       <label for="element-filter">Element</label>
       <select id="element-filter">
-        <option value="all">Alle Elemente</option>
+        <option value="all">All Elements</option>
         {elements.map((el) => (
           <option value={el}>{el}</option>
         ))}
@@ -85,9 +85,9 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     </div>
 
     <div class="filter-group">
-      <label for="weapon-filter">Waffentyp</label>
+      <label for="weapon-filter">Weapon Type</label>
       <select id="weapon-filter">
-        <option value="all">Alle Waffentypen</option>
+        <option value="all">All Weapon Types</option>
         {weaponTypes.map((wt) => (
           <option value={wt}>{wt}</option>
         ))}
@@ -95,18 +95,18 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     </div>
 
     <div class="filter-group">
-      <label for="roster-filter">Mein Kader</label>
+      <label for="roster-filter">My Roster</label>
       <select id="roster-filter">
-        <option value="all">Alle Charaktere</option>
-        <option value="owned">Nur mein Kader (✓)</option>
-        <option value="missing">Noch nicht markiert</option>
+        <option value="all">All Characters</option>
+        <option value="owned">Owned Only (✓)</option>
+        <option value="missing">Not Marked Yet</option>
       </select>
     </div>
 
-    <button id="reset-filters" type="button">Filter zurücksetzen</button>
+    <button id="reset-filters" type="button">Reset Filters</button>
   </div>
 
-  <p id="result-count" class="result-count">{characters.length} Charaktere</p>
+  <p id="result-count" class="result-count">{characters.length} Characters</p>
 
   <ul id="character-list" class="roster-grid">
     {characters.map((char) => (
@@ -116,11 +116,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
         data-element={char.element ?? ''}
         data-weapon={char.weaponType ?? ''}
       >
-        <a
-          class={`roster-card ${char.rarity ? `rarity-${char.rarity}` : ''}`}
-          href={`${baseUrl}characters/${char.slug}/`}
-          title={char.role ? `${char.name} – ${char.role}` : char.name}
-        >
+        <article class={`roster-card ${char.rarity ? `rarity-${char.rarity}` : ''}`}>
           <div class="roster-top-badges">
             {char.element && char.elementIconUrl && (
               <span class="roster-mini-badge" title={char.element}>
@@ -148,117 +144,175 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
             )}
           </div>
 
-          <span class="roster-owned-badge" title="Im eigenen Kader" hidden>✓</span>
+          <a
+            class="roster-card-link"
+            href={`${baseUrl}characters/${char.slug}/`}
+            title={char.role ? `${char.name} – ${char.role}` : char.name}
+          >
+            <div class="roster-media">
+              <img
+                class="roster-portrait"
+                src={char.iconUrl}
+                alt={char.name}
+                width="140"
+                height="160"
+                loading="lazy"
+                onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='flex';"
+              />
+              <span class="roster-fallback" style="display:none;" aria-hidden="true">
+                {char.name.slice(0, 2).toUpperCase()}
+              </span>
+            </div>
 
-          <div class="roster-media">
-            <img
-              class="roster-portrait"
-              src={char.iconUrl}
-              alt={char.name}
-              width="140"
-              height="160"
-              loading="lazy"
-              onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='flex';"
-            />
-            <span class="roster-fallback" style="display:none;" aria-hidden="true">
-              {char.name.slice(0, 2).toUpperCase()}
-            </span>
-          </div>
+            <div class="roster-namebar">
+              <span class="roster-name">{char.name}</span>
+            </div>
+          </a>
 
-          <div class="roster-namebar">
-            <span class="roster-name">{char.name}</span>
-          </div>
-        </a>
+          <button
+            class="roster-hover-btn"
+            type="button"
+            data-roster-toggle={char.slug}
+            data-char-name={char.name}
+            aria-pressed="false"
+          >
+            + Add to My Roster
+          </button>
+        </article>
       </li>
     ))}
   </ul>
 
-  <p id="empty-state" hidden>Keine passenden Charaktere gefunden.</p>
+  <p id="empty-state" hidden>No matching characters found.</p>
 
   <script is:inline>
-    const ROSTER_STORAGE_KEY = 'genshin_owned_characters_v1';
+    (function () {
+      const ROSTER_STORAGE_KEY = 'genshin_owned_characters_v1';
+      const CHECK_MARK = '\u2713';
 
-    function loadOwnedSet() {
-      try {
-        const raw = localStorage.getItem(ROSTER_STORAGE_KEY);
-        const parsed = raw ? JSON.parse(raw) : [];
-        return new Set(Array.isArray(parsed) ? parsed : []);
-      } catch {
-        return new Set();
-      }
-    }
-
-    const searchInput = document.getElementById('search-filter');
-    const elementSelect = document.getElementById('element-filter');
-    const weaponSelect = document.getElementById('weapon-filter');
-    const rosterSelect = document.getElementById('roster-filter');
-    const resetButton = document.getElementById('reset-filters');
-    const items = Array.from(document.querySelectorAll('#character-list li'));
-    const countEl = document.getElementById('result-count');
-    const emptyEl = document.getElementById('empty-state');
-
-    function syncOwnedBadges(ownedSet) {
-      for (const item of items) {
-        const slug = item.dataset.slug || '';
-        const isOwned = ownedSet.has(slug);
-        item.dataset.owned = isOwned ? 'true' : 'false';
-        const badge = item.querySelector('.roster-owned-badge');
-        if (badge) {
-          badge.hidden = !isOwned;
+      function loadOwnedSet() {
+        try {
+          const raw = localStorage.getItem(ROSTER_STORAGE_KEY);
+          const parsed = raw ? JSON.parse(raw) : [];
+          return new Set(Array.isArray(parsed) ? parsed : []);
+        } catch {
+          return new Set();
         }
       }
-    }
 
-    function applyFilters() {
-      const ownedSet = loadOwnedSet();
-      syncOwnedBadges(ownedSet);
-
-      const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
-      const selectedElement = elementSelect ? elementSelect.value : 'all';
-      const selectedWeapon = weaponSelect ? weaponSelect.value : 'all';
-      const selectedRoster = rosterSelect ? rosterSelect.value : 'all';
-      let visibleCount = 0;
-
-      for (const item of items) {
-        const itemName = item.dataset.name || '';
-        const itemElement = item.dataset.element || '';
-        const itemWeapon = item.dataset.weapon || '';
-        const isOwned = item.dataset.owned === 'true';
-
-        const matchesSearch = !query || itemName.includes(query);
-        const matchesElement = selectedElement === 'all' || itemElement === selectedElement;
-        const matchesWeapon = selectedWeapon === 'all' || itemWeapon === selectedWeapon;
-        const matchesRoster =
-          selectedRoster === 'all' ||
-          (selectedRoster === 'owned' && isOwned) ||
-          (selectedRoster === 'missing' && !isOwned);
-
-        const show = matchesSearch && matchesElement && matchesWeapon && matchesRoster;
-        item.hidden = !show;
-        if (show) visibleCount += 1;
+      function saveOwnedSet(set) {
+        try {
+          localStorage.setItem(ROSTER_STORAGE_KEY, JSON.stringify(Array.from(set)));
+        } catch {}
       }
 
-      if (countEl) {
-        countEl.textContent = `${visibleCount} ${visibleCount === 1 ? 'Charakter' : 'Charaktere'} (${ownedSet.size} im Kader)`;
-      }
-      if (emptyEl) {
-        emptyEl.hidden = visibleCount > 0;
-      }
-    }
+      const searchInput = document.getElementById('search-filter');
+      const elementSelect = document.getElementById('element-filter');
+      const weaponSelect = document.getElementById('weapon-filter');
+      const rosterSelect = document.getElementById('roster-filter');
+      const resetButton = document.getElementById('reset-filters');
+      const characterList = document.getElementById('character-list');
+      const items = Array.from(document.querySelectorAll('#character-list li'));
+      const countEl = document.getElementById('result-count');
+      const emptyEl = document.getElementById('empty-state');
 
-    searchInput?.addEventListener('input', applyFilters);
-    elementSelect?.addEventListener('change', applyFilters);
-    weaponSelect?.addEventListener('change', applyFilters);
-    rosterSelect?.addEventListener('change', applyFilters);
-    resetButton?.addEventListener('click', () => {
-      if (searchInput) searchInput.value = '';
-      if (elementSelect) elementSelect.value = 'all';
-      if (weaponSelect) weaponSelect.value = 'all';
-      if (rosterSelect) rosterSelect.value = 'all';
+      function syncOwnedButtons(ownedSet) {
+        for (const item of items) {
+          const slug = item.dataset.slug || '';
+          const isOwned = ownedSet.has(slug);
+          item.dataset.owned = isOwned ? 'true' : 'false';
+
+          const btn = item.querySelector('.roster-hover-btn[data-roster-toggle]');
+          if (btn) {
+            const charName = btn.dataset.charName || slug;
+            btn.setAttribute('aria-pressed', String(isOwned));
+            btn.classList.toggle('is-owned', isOwned);
+            btn.textContent = isOwned ? CHECK_MARK + ' In My Roster' : '+ Add to My Roster';
+            btn.title = isOwned
+              ? 'Remove ' + charName + ' from My Roster'
+              : 'Add ' + charName + ' to My Roster';
+          }
+        }
+      }
+
+      function applyFilters() {
+        const ownedSet = loadOwnedSet();
+        syncOwnedButtons(ownedSet);
+
+        const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
+        const selectedElement = elementSelect ? elementSelect.value : 'all';
+        const selectedWeapon = weaponSelect ? weaponSelect.value : 'all';
+        const selectedRoster = rosterSelect ? rosterSelect.value : 'all';
+        let visibleCount = 0;
+
+        for (const item of items) {
+          const itemName = item.dataset.name || '';
+          const itemElement = item.dataset.element || '';
+          const itemWeapon = item.dataset.weapon || '';
+          const isOwned = item.dataset.owned === 'true';
+
+          const matchesSearch = !query || itemName.includes(query);
+          const matchesElement = selectedElement === 'all' || itemElement === selectedElement;
+          const matchesWeapon = selectedWeapon === 'all' || itemWeapon === selectedWeapon;
+          const matchesRoster =
+            selectedRoster === 'all' ||
+            (selectedRoster === 'owned' && isOwned) ||
+            (selectedRoster === 'missing' && !isOwned);
+
+          const show = matchesSearch && matchesElement && matchesWeapon && matchesRoster;
+          item.hidden = !show;
+          if (show) visibleCount += 1;
+        }
+
+        if (countEl) {
+          const label = visibleCount === 1 ? 'Character' : 'Characters';
+          countEl.textContent = visibleCount + ' ' + label + ' (' + ownedSet.size + ' in roster)';
+        }
+        if (emptyEl) {
+          emptyEl.hidden = visibleCount > 0;
+        }
+      }
+
+      if (characterList) {
+        characterList.addEventListener('click', function (event) {
+          const rawTarget = event.target;
+          if (!(rawTarget instanceof Element)) return;
+          const btn = rawTarget.closest('[data-roster-toggle]');
+          if (!btn) return;
+
+          event.preventDefault();
+          event.stopPropagation();
+
+          const slug = btn.getAttribute('data-roster-toggle') || '';
+          if (!slug) return;
+
+          const ownedSet = loadOwnedSet();
+          if (ownedSet.has(slug)) {
+            ownedSet.delete(slug);
+          } else {
+            ownedSet.add(slug);
+          }
+          saveOwnedSet(ownedSet);
+          applyFilters();
+        });
+      }
+
+      if (searchInput) searchInput.addEventListener('input', applyFilters);
+      if (elementSelect) elementSelect.addEventListener('change', applyFilters);
+      if (weaponSelect) weaponSelect.addEventListener('change', applyFilters);
+      if (rosterSelect) rosterSelect.addEventListener('change', applyFilters);
+      if (resetButton) {
+        resetButton.addEventListener('click', function () {
+          if (searchInput) searchInput.value = '';
+          if (elementSelect) elementSelect.value = 'all';
+          if (weaponSelect) weaponSelect.value = 'all';
+          if (rosterSelect) rosterSelect.value = 'all';
+          applyFilters();
+        });
+      }
+
+      window.addEventListener('storage', applyFilters);
       applyFilters();
-    });
-
-    window.addEventListener('storage', applyFilters);
-    applyFilters();
+    })();
   </script>
 </BaseLayout>
