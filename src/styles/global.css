@@ -11,6 +11,7 @@
   --accent-hover: #7dd3fc;
   --gold: #fbbf24;
   --purple: #c084fc;
+  --emerald: #34d399;
 }
 
 *,
@@ -337,6 +338,29 @@ button:hover {
   object-fit: contain;
 }
 
+.roster-owned-badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  z-index: 2;
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.9);
+  color: #06241b;
+  border: 1px solid rgba(167, 243, 208, 0.85);
+  font-size: 0.78rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+}
+
+.roster-owned-badge[hidden] {
+  display: none;
+}
+
 .roster-media {
   position: relative;
   aspect-ratio: 4 / 4.6;
@@ -527,10 +551,18 @@ button:hover {
   margin-top: 1rem;
 }
 
-/* Detailseite: Kopfbereich & Sektionen */
+/* Detailseite: Topbar, Combat & Sektionen */
+.detail-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
 .back-link {
   display: inline-block;
-  margin-bottom: 1rem;
   font-size: 0.9rem;
   font-weight: 600;
   color: var(--accent);
@@ -539,6 +571,13 @@ button:hover {
 .back-link:hover {
   color: var(--accent-hover);
   text-decoration: underline;
+}
+
+.owned-toggle-btn.is-owned {
+  background: linear-gradient(180deg, rgba(16, 185, 129, 0.24) 0%, rgba(6, 78, 59, 0.35) 100%);
+  border-color: rgba(52, 211, 153, 0.75);
+  color: #a7f3d0;
+  box-shadow: 0 0 14px rgba(52, 211, 153, 0.2);
 }
 
 .hero-card {
@@ -554,6 +593,50 @@ button:hover {
 
 .hero-card h1 {
   margin-bottom: 0.5rem;
+}
+
+.combat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 0.85rem;
+}
+
+.combat-box {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 0.95rem 1.05rem;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+
+.combat-label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.4rem;
+}
+
+.combat-text {
+  margin: 0 0 0.45rem;
+  font-size: 0.9rem;
+  color: #dbe4f0;
+}
+
+.combat-text:last-child {
+  margin-bottom: 0;
+}
+
+.combat-tips-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  color: #cbd5e1;
 }
 
 .build-sections {
@@ -761,6 +844,7 @@ button:hover {
 }
 
 .team-member-card {
+  position: relative;
   width: 124px;
   display: flex;
   flex-direction: column;
@@ -772,6 +856,28 @@ button:hover {
   border: 1px solid var(--border-subtle);
   text-align: center;
   transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.member-owned-dot {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  z-index: 2;
+  width: 20px;
+  height: 20px;
+  border-radius: 999px;
+  background: rgba(16, 185, 129, 0.92);
+  color: #06241b;
+  border: 1px solid rgba(167, 243, 208, 0.85);
+  font-size: 0.72rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.member-owned-dot[hidden] {
+  display: none;
 }
 
 .team-member-link {

@@ -108,9 +108,9 @@ const mechanics: MechanicCard[] = [
         note: 'Solide Variante, wenn dir neuere 5★-Supports fehlen: Anemo-Swirl und Cryo-Anbindung laufen flüssig.',
       },
       {
-        name: 'Cryo-Traveler + Bestand-Anemo/Heiler',
+        name: 'Bestands-Anemo/Heiler-Setup',
         members: ['Dendro Traveler', 'Sucrose', 'Qiqi', 'Diona'],
-        note: 'Praktischer Ansatz mit älteren Cryo- und Anemo-Figuren, um Reaktionen und Heilung abzudecken.',
+        note: 'Praktischer Ansatz mit älteren Figuren, um Reaktionen und Heilung abzudecken.',
       },
     ],
   },
@@ -280,6 +280,11 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
                     const targetSlug = resolveMemberSlug(member);
                     const content = (
                       <>
+                        {targetSlug && (
+                          <span class="member-owned-dot" data-member-slug={targetSlug} title="Im Kader" hidden>
+                            ✓
+                          </span>
+                        )}
                         <img
                           class="team-member-icon"
                           src={getCharacterIconUrl(member)}
@@ -323,6 +328,27 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
   <p id="mechanics-empty" hidden>Keine passenden Mechaniken oder Teams gefunden.</p>
 
   <script is:inline>
+    const ROSTER_STORAGE_KEY = 'genshin_owned_characters_v1';
+
+    function loadOwnedSet() {
+      try {
+        const raw = localStorage.getItem(ROSTER_STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return new Set(Array.isArray(parsed) ? parsed : []);
+      } catch {
+        return new Set();
+      }
+    }
+
+    function syncMechanicsOwnedDots() {
+      const ownedSet = loadOwnedSet();
+      const dots = document.querySelectorAll('.member-owned-dot[data-member-slug]');
+      for (const dot of dots) {
+        const mSlug = dot.getAttribute('data-member-slug') || '';
+        dot.hidden = !ownedSet.has(mSlug);
+      }
+    }
+
     const mSearch = document.getElementById('mechanics-search');
     const mCategory = document.getElementById('mechanics-category');
     const mReset = document.getElementById('mechanics-reset');
@@ -330,6 +356,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     const mEmpty = document.getElementById('mechanics-empty');
 
     function filterMechanics() {
+      syncMechanicsOwnedDots();
       const q = mSearch ? mSearch.value.trim().toLowerCase() : '';
       const cat = mCategory ? mCategory.value : 'all';
       let visible = 0;
@@ -357,5 +384,8 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
       if (mCategory) mCategory.value = 'all';
       filterMechanics();
     });
+
+    window.addEventListener('storage', filterMechanics);
+    filterMechanics();
   </script>
 </BaseLayout>

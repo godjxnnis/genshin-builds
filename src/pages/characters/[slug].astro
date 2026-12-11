@@ -39,6 +39,11 @@ interface CharacterData {
   element?: string;
   weaponType?: string;
   role?: string;
+  energyRecharge?: string;
+  rotation?: string;
+  combatNotes?: string[];
+  talentPriority?: string;
+  constellations?: string;
   weapons?: WeaponItem[];
   artifacts?: {
     sets?: ArtifactSetItem[];
@@ -74,7 +79,6 @@ export function getStaticPaths() {
       return { slug, name, fileSlug, character };
     });
 
-  // Lookup-Map für Team-Verlinkungen aufbauen
   const slugLookup: Record<string, string> = {};
   for (const item of entries) {
     const keys = [
@@ -170,10 +174,54 @@ const endgameStats = (character.endgameStats ?? []).filter(
 const teams = (character.teams ?? []).filter(
   (team): team is TeamItem => Array.isArray(team?.members) && team.members.length > 0
 );
+
+// Combat / ER / Rotation (nutzt JSON-Felder falls vorhanden, sonst sinnvolle Richtwerte)
+const erFromEndgame = endgameStats.find((e) =>
+  /er|energy|aufladerate/i.test(e.stat)
+)?.target;
+const hasFavWeapon = sortedWeapons.some((w) => /favonius/i.test(w.name));
+
+const energyRechargeInfo =
+  character.energyRecharge ||
+  erFromEndgame ||
+  (hasFavWeapon
+    ? 'Mit Favonius-Waffen im Team sinkt der ER-Bedarf spürbar; bei Burst-Abhängigkeit zuerst ER-Zielwerte sichern.'
+    : 'ER-Anforderungen hängen stark von Team-Partikeln, Favonius-Procs und Rotationslänge ab.');
+
+const rotationInfo =
+  character.rotation ||
+  'Support-/Shield-/Off-Field-Fähigkeiten zuerst aktivieren, Buffs/Res-Shred auslösen und den On-Field-Charakter mit voller Buff-Laufzeit einsetzen.';
+
+const combatTips =
+  Array.isArray(character.combatNotes) && character.combatNotes.length > 0
+    ? character.combatNotes
+    : [
+        'Achte darauf, dass Buff- und Off-Field-Dauern zur Feldzeit deines Main-DPS passen.',
+        hasFavWeapon
+          ? 'Favonius-Effekte profitieren von etwas CRIT Rate, damit Team-Energie zuverlässig fließt.'
+          : 'Bei knapper Energie im Wiedereinstieg lieber auf einen ER-Sanduhr oder eine Batterie im Team setzen.',
+        'Nach einer Pause lieber zuerst konstante Rotation und Energie-Kreislauf testen, bevor du auf perfekte Substat-Roll-Jagd gehst.',
+      ];
+
+const talentPriorityInfo =
+  character.talentPriority || 'Elementarfähigkeit & Spezialfähigkeit priorisieren (bei reinen Normal-Attack-Carries auch Standardangriff).';
+const constellationsInfo =
+  character.constellations || 'Auf C0 voll funktionsfähig; frühe Konstellationen bieten meist Komfort, Energie oder Team-Buffs.';
 ---
 
 <BaseLayout title={`${displayName} – Genshin Builds`}>
-  <a class="back-link" href={baseUrl}>← Zurück zur Übersicht</a>
+  <div class="detail-topbar">
+    <a class="back-link" href={baseUrl}>← Zurück zur Übersicht</a>
+    <button
+      id="toggle-owned-btn"
+      class="owned-toggle-btn"
+      type="button"
+      data-slug={slug}
+      aria-pressed="false"
+    >
+      <span id="toggle-owned-text">+ Im Kader markieren</span>
+    </button>
+  </div>
 
   <section class="hero-card">
     <div class="hero-title-row">
@@ -181,8 +229,8 @@ const teams = (character.teams ?? []).filter(
         class="hero-avatar"
         src={heroIconUrl}
         alt={displayName}
-        width="76"
-        height="76"
+        width="78"
+        height="78"
         onerror="this.style.display='none'"
       />
       <div>
@@ -224,6 +272,35 @@ const teams = (character.teams ?? []).filter(
   </section>
 
   <div class="build-sections">
+    <section class="guide-block">
+      <div class="guide-block-header">
+        <span class="guide-eyebrow">Combat &amp; ER</span>
+        <h2>Rotation, Energy Recharge &amp; Spielweise</h2>
+      </div>
+      <div class="combat-grid">
+        <div class="combat-box">
+          <span class="combat-label">Energy Recharge (ER)</span>
+          <p class="combat-text">{energyRechargeInfo}</p>
+        </div>
+        <div class="combat-box">
+          <span class="combat-label">Grundrotation</span>
+          <p class="combat-text">{rotationInfo}</p>
+        </div>
+        <div class="combat-box">
+          <span class="combat-label">Talente &amp; Konstellationen</span>
+          <p class="combat-text"><strong>Talente:</strong> {talentPriorityInfo}</p>
+          <p class="combat-text"><strong>Konstellationen:</strong> {constellationsInfo}</p>
+        </div>
+      </div>
+      <div class="guide-panel-body">
+        <ul class="combat-tips-list">
+          {combatTips.map((tip) => (
+            <li>{tip}</li>
+          ))}
+        </ul>
+      </div>
+    </section>
+
     {sortedWeapons.length > 0 && (
       <section class="guide-block">
         <div class="guide-block-header">
@@ -398,6 +475,11 @@ const teams = (character.teams ?? []).filter(
                   const isCurrent = targetSlug === slug;
                   const cardContent = (
                     <>
+                      {targetSlug && (
+                        <span class="member-owned-dot" data-member-slug={targetSlug} title="Im Kader" hidden>
+                          ✓
+                        </span>
+                      )}
                       <img
                         class="team-member-icon"
                         src={getCharacterIconUrl(member)}
@@ -439,4 +521,62 @@ const teams = (character.teams ?? []).filter(
       </section>
     )}
   </div>
+
+  <script is:inline>
+    const ROSTER_STORAGE_KEY = 'genshin_owned_characters_v1';
+
+    function loadOwnedSet() {
+      try {
+        const raw = localStorage.getItem(ROSTER_STORAGE_KEY);
+        const parsed = raw ? JSON.parse(raw) : [];
+        return new Set(Array.isArray(parsed) ? parsed : []);
+      } catch {
+        return new Set();
+      }
+    }
+
+    function saveOwnedSet(set) {
+      try {
+        localStorage.setItem(ROSTER_STORAGE_KEY, JSON.stringify(Array.from(set)));
+      } catch {}
+    }
+
+    const toggleBtn = document.getElementById('toggle-owned-btn');
+    const toggleText = document.getElementById('toggle-owned-text');
+    const currentSlug = toggleBtn ? toggleBtn.dataset.slug || '' : '';
+
+    function refreshRosterUi() {
+      const ownedSet = loadOwnedSet();
+      const isOwned = currentSlug ? ownedSet.has(currentSlug) : false;
+
+      if (toggleBtn) {
+        toggleBtn.setAttribute('aria-pressed', String(isOwned));
+        toggleBtn.classList.toggle('is-owned', isOwned);
+      }
+      if (toggleText) {
+        toggleText.textContent = isOwned ? '✓ Im Kader' : '+ Im Kader markieren';
+      }
+
+      const memberDots = document.querySelectorAll('.member-owned-dot[data-member-slug]');
+      for (const dot of memberDots) {
+        const mSlug = dot.getAttribute('data-member-slug') || '';
+        dot.hidden = !ownedSet.has(mSlug);
+      }
+    }
+
+    toggleBtn?.addEventListener('click', () => {
+      if (!currentSlug) return;
+      const ownedSet = loadOwnedSet();
+      if (ownedSet.has(currentSlug)) {
+        ownedSet.delete(currentSlug);
+      } else {
+        ownedSet.add(currentSlug);
+      }
+      saveOwnedSet(ownedSet);
+      refreshRosterUi();
+    });
+
+    window.addEventListener('storage', refreshRosterUi);
+    refreshRosterUi();
+  </script>
 </BaseLayout>
