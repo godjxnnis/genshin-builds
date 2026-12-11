@@ -4,27 +4,27 @@
   "rarity": 5,
   "element": "Electro",
   "weaponType": "Polearm",
-  "role": "On-Field Quickbloom Main DPS",
+  "role": "On-Field Main DPS",
   "weapons": [
     {
       "rank": 1,
       "name": "Staff of the Scarlet Sands",
-      "note": "Best in Slot (Signature, massiver Vorsprung)"
+      "note": "Best in Slot (Signature, massive lead in EM-scaling teams)"
     },
     {
       "rank": 2,
       "name": "Staff of Homa / Primordial Jade Winged-Spear",
-      "note": "Starke 5★ Alternativen"
+      "note": "Strong 5★ stat-stick alternatives"
     },
     {
       "rank": 3,
       "name": "Ballad of the Fjords (R5) / Deathmatch (R5)",
-      "note": "Beste 4★ Battle-Pass-Optionen"
+      "note": "Best 4★ Battle Pass options"
     },
     {
       "rank": 4,
       "name": "White Tassel (R5)",
-      "note": "Beste F2P-Option"
+      "note": "Best F2P option"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Thundering Fury",
-        "note": "Best in Slot für häufigere Skills und geringeren ER-Bedarf"
+        "note": "Best in Slot for extra Skill casts and lower ER requirements"
       },
       {
         "rank": 2,
         "pieces": "4x Gilded Dreams",
-        "note": "Fast gleichwertig, besonders mit Signature-Waffe"
+        "note": "Very close alternative, especially with Staff of the Scarlet Sands"
       }
     ],
     "mainStats": {
@@ -63,7 +63,7 @@
   "endgameStats": [
     {
       "stat": "ATK",
-      "target": "1.500 – 1.800+"
+      "target": "1,500 – 1,800+"
     },
     {
       "stat": "CRIT Rate",
@@ -84,6 +84,36 @@
   ],
   "teams": [
     {
+      "name": "Stellar-Conduct (Odette & Mitya)",
+      "members": [
+        "Cyno",
+        "Odette",
+        "Mitya",
+        "Alyosha"
+      ],
+      "note": "Top current setup using Stellar-Conduct buffs, off-field Cryo/Electro application, and sustain; Diona or Yae Miko can substitute depending on your roster."
+    },
+    {
+      "name": "Lunar-Charged Core",
+      "members": [
+        "Cyno",
+        "Columbina",
+        "Ineffa",
+        "Sucrose"
+      ],
+      "note": "Leverages Lunar-Charged alongside Cyno's on-field Electro attacks, off-field sub-DPS, and energy support."
+    },
+    {
+      "name": "Chevreuse Overload",
+      "members": [
+        "Cyno",
+        "Durin",
+        "Chevreuse",
+        "Fischl"
+      ],
+      "note": "Strong Overload composition with Pyro/Electro resistance shred and reliable off-field battery support."
+    },
+    {
       "name": "Cyno Premium Quickbloom",
       "members": [
         "Cyno",
@@ -91,7 +121,7 @@
         "Nahida",
         "Baizhu"
       ],
-      "note": "Löst alle Multi-Wave- und Energie-Probleme perfekt."
+      "note": "Classic Quickbloom core that handles multi-wave content and energy needs smoothly when newer Snezhnaya or Lunar supports are missing."
     }
   ]
 }
