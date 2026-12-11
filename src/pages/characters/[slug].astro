@@ -142,6 +142,18 @@ function resolveMemberSlug(memberName: string): string | undefined {
   return partialKey ? slugLookup[partialKey] : undefined;
 }
 
+function isEnergyRechargeStat(statLabel: string): boolean {
+  const normalized = statLabel.trim().toLowerCase();
+  if (!normalized) return false;
+  if (/mastery|\bem\b/.test(normalized)) return false;
+  return (
+    normalized === 'er' ||
+    /\ber\b/.test(normalized) ||
+    /energy\s*recharge/.test(normalized) ||
+    /aufladerate/.test(normalized)
+  );
+}
+
 const displayName = character.name ?? 'Character';
 const heroIconUrl = getCharacterIconUrl(displayName || slug);
 const elementIconUrl = character.element ? getElementIconUrl(character.element) : undefined;
@@ -175,9 +187,8 @@ const teams = (character.teams ?? []).filter(
   (team): team is TeamItem => Array.isArray(team?.members) && team.members.length > 0
 );
 
-const erFromEndgame = endgameStats.find((e) =>
-  /er|energy/i.test(e.stat)
-)?.target;
+const erFromEndgame = endgameStats.find((e) => isEnergyRechargeStat(e.stat))?.target;
+const nonErEndgameStats = endgameStats.filter((e) => !isEnergyRechargeStat(e.stat));
 const hasFavWeapon = sortedWeapons.some((w) => /favonius/i.test(w.name));
 
 const energyRechargeInfo =
@@ -185,7 +196,7 @@ const energyRechargeInfo =
   erFromEndgame ||
   (hasFavWeapon
     ? 'Favonius weapons on the team reduce ER needs noticeably; prioritize burst uptime first when burst-reliant.'
-    : 'ER requirements depend on team particle generation, Favonius procs, and rotation length.');
+    : 'ER needs depend on team energy particles, rotation length, and whether Burst uptime is required every cycle.');
 
 const rotationInfo =
   character.rotation ||
@@ -290,6 +301,14 @@ const constellationsInfo =
           <p class="combat-text"><strong>Talents:</strong> {talentPriorityInfo}</p>
           <p class="combat-text"><strong>Constellations:</strong> {constellationsInfo}</p>
         </div>
+        {nonErEndgameStats.length > 0 && (
+          <div class="combat-box">
+            <span class="combat-label">Scaling &amp; Stat Targets</span>
+            {nonErEndgameStats.map((item) => (
+              <p class="combat-text"><strong>{item.stat}:</strong> {item.target}</p>
+            ))}
+          </div>
+        )}
       </div>
       <div class="guide-panel-body">
         <ul class="combat-tips-list">
