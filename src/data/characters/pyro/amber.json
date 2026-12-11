@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Elegy for the End",
-      "note": "Best in Slot für Support (EM + ATK-Buff)"
+      "note": "Best in Slot for Support (EM + ATK-Buff)"
     },
     {
       "rank": 2,
       "name": "The First Great Magic / Aqua Simulacra",
-      "note": "Beste Optionen für Charged-Shot-DPS"
+      "note": "Beste Optionen for Charged-Shot-DPS"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Sharpshooter's Oath (R5)",
-      "note": "Beste 3★ F2P-Option für Weakspot-Sniping"
+      "note": "Beste 3★ F2P-Option for Weakspot-Sniping"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Instructor",
-        "note": "Best in Slot als Support in Hu Tao / Melt Teams"
+        "note": "Best in Slot as Support in Hu Tao / Melt Teams"
       },
       {
         "rank": 2,
@@ -56,7 +56,7 @@
     },
     "substats": [
       "Energy Recharge",
-      "CRIT Rate (für Favonius)",
+      "CRIT Rate (for Favonius)",
       "CRIT DMG",
       "ATK%"
     ]
@@ -80,7 +80,7 @@
         "Kazuha",
         "Amber"
       ],
-      "note": "Schneller 40-Energie-Burst für Pyro-Swirl und Elegy-Buff."
+      "note": "Schneller 40-energy-Burst for Pyro-Swirl and Elegy-Buff."
     }
   ]
 }

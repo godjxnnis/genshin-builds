@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Deathmatch (R5)",
-      "note": "Beste 4★ Battle-Pass-Option"
+      "note": "Best 4★ Battle Pass option"
     },
     {
       "rank": 4,
       "name": "Blackcliff Pole / Tamayuratei no Ohanashi",
-      "note": "Beste F2P-Optionen"
+      "note": "Best F2P options"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Blizzard Strayer",
-        "note": "Best in Slot in Freeze-Teams"
+        "note": "Best in Slot in Freeze teams"
       },
       {
         "rank": 2,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Best in Slot in Furina-Teams"
+        "note": "Best in Slot in Furina teams"
       }
     ],
     "mainStats": {

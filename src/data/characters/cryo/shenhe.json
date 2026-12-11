@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Calamity Queller",
-      "note": "Best in Slot (Signature, höchste Base-ATK 741)"
+      "note": "Best in Slot (Signature, highest Base ATK at 741)"
     },
     {
       "rank": 2,
       "name": "Engulfing Lightning",
-      "note": "Löst ER-Bedarf und gibt hohen ATK-Bonus"
+      "note": "Eases ER needs and grants a strong ATK buff"
     },
     {
       "rank": 3,
       "name": "Favonius Lance",
-      "note": "Beste 4★ Option für Team-Energie"
+      "note": "Best 4★ option for Team-energy"
     },
     {
       "rank": 4,
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot für Team-ATK-Buff"
+        "note": "Best in Slot for team ATK buff"
       },
       {
         "rank": 2,
@@ -56,7 +56,7 @@
       "Energy Recharge",
       "ATK%",
       "Flat ATK",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
@@ -78,7 +78,7 @@
         "Furina",
         "Shenhe"
       ],
-      "note": "Verstärkt jeden Cryo-Treffer über Icy Quills."
+      "note": "Boosts Cryo hits via Icy Quills."
     }
   ]
 }

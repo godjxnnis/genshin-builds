@@ -51,7 +51,7 @@
       "HP%",
       "Flat HP",
       "Energy Recharge",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
@@ -73,7 +73,7 @@
         "Kirara",
         "Kazuha"
       ],
-      "note": "Starker Schild plus +12% Elemental DMG auf C6."
+      "note": "Starker shield plus +12% Elemental DMG auf C6."
     }
   ]
 }

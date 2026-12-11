@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Aqua Simulacra",
-      "note": "Best in Slot (Signature, bei ausreichend ER)"
+      "note": "Best in Slot (Signature, at ausreichend ER)"
     },
     {
       "rank": 2,
       "name": "Elegy for the End",
-      "note": "Best in Slot für Team-Support (EM + ATK-Buff)"
+      "note": "Best in Slot for Team-Support (EM + ATK-Buff)"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Slingshot (R5)",
-      "note": "Starke 3★ CRIT-Option bei niedrigem ER-Bedarf"
+      "note": "Starke 3★ CRIT-Option at niedrigem ER-Bedarf"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Emblem of Severed Fate",
-        "note": "Unangefochtener Best in Slot"
+        "note": "Undisputed Best in Slot"
       },
       {
         "rank": 2,
@@ -87,7 +87,7 @@
         "Xingqiu",
         "Zhongli"
       ],
-      "note": "Der goldene Standard für Single-Target-Hydro-Applikation."
+      "note": "Der goldene Standard for Single-Target-Hydro-Applikation."
     }
   ]
 }

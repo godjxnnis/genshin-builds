@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "The Widsith (R5)",
-      "note": "Beste 4★ Option"
+      "note": "Best 4★ option"
     },
     {
       "rank": 4,
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Unangefochtener Best in Slot"
+        "note": "Undisputed Best in Slot"
       },
       {
         "rank": 2,
@@ -86,7 +86,7 @@
         "Bennett",
         "Thoma"
       ],
-      "note": "Höchstes Schadenspotenzial durch Reverse-Melt auf Charged Attacks."
+      "note": "Höchstes DMGspotenzial durch Reverse-Melt auf Charged Attacks."
     },
     {
       "name": "Escoffier Freeze",
@@ -96,7 +96,7 @@
         "Furina",
         "Shenhe"
       ],
-      "note": "Sehr komfortabel und stark gegen einfrierbare Gegner."
+      "note": "Sehr komfortabel and stark gegen einfrierbare Gegner."
     }
   ]
 }

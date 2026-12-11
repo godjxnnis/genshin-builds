@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Dialogues of the Desert Sages (R5)",
-      "note": "Best in Slot Event-Waffe (HP% + Energie)"
+      "note": "Best in Slot Event-Waffe (HP% + energy)"
     },
     {
       "rank": 2,
@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Rightful Reward (R5)",
-      "note": "Sehr gute Fontaine-Schmiedewaffe (HP% + Energie)"
+      "note": "Sehr gute Fontaine-Schmiedewaffe (HP% + energy)"
     },
     {
       "rank": 4,
       "name": "Favonius Lance",
-      "note": "Für Team-Energie (benötigt CRIT Rate)"
+      "note": "Für Team-energy (benötigt CRIT Rate)"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot für zusätzlichen +20% ATK-Buff"
+        "note": "Best in Slot for zusätzlichen +20% ATK-Buff"
       },
       {
         "rank": 2,
@@ -56,13 +56,13 @@
       "HP%",
       "Energy Recharge",
       "Flat HP",
-      "CRIT Rate (nur mit Favonius)"
+      "CRIT Rate (nur with Favonius)"
     ]
   },
   "endgameStats": [
     {
       "stat": "HP",
-      "target": "40.000 (Maximum für ihren +40% ATK-Passivbuff)"
+      "target": "40.000 (Maximum for ihren +40% ATK-Passivbuff)"
     },
     {
       "stat": "Energy Recharge",
@@ -88,7 +88,7 @@
         "Chevreuse",
         "Thoma"
       ],
-      "note": "Extrem starkes und flüssiges Aggravate-freies Team."
+      "note": "Extrem starkes and flüssiges Aggravate-freies Team."
     }
   ]
 }

@@ -14,12 +14,12 @@
     {
       "rank": 2,
       "name": "Aqua Simulacra / Elegy for the End",
-      "note": "Starke 5★ Alternativen"
+      "note": "Strong 5★ alternatives"
     },
     {
       "rank": 3,
       "name": "Favonius Warbow",
-      "note": "Beste 4★ Energie-Option"
+      "note": "Beste 4★ energy-Option"
     },
     {
       "rank": 4,
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Golden Troupe",
-        "note": "Best in Slot für Off-Field-Schaden"
+        "note": "Best in Slot for Off-Field-DMG"
       },
       {
         "rank": 2,
@@ -87,7 +87,7 @@
         "Columbina",
         "Illuga"
       ],
-      "note": "Verstärkt Geo- und Lunar-Crystallize-Teams."
+      "note": "Verstärkt Geo- and Lunar-Crystallize-Teams."
     }
   ]
 }

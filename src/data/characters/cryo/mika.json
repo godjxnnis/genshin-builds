@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Favonius Lance",
-      "note": "Unangefochtener Best in Slot"
+      "note": "Undisputed Best in Slot"
     },
     {
       "rank": 2,
       "name": "Dialogues of the Desert Sages (R5)",
-      "note": "Beste Event-Alternative (HP% + Energie)"
+      "note": "Beste Event-Alternative (HP% + energy)"
     },
     {
       "rank": 3,
@@ -27,12 +27,12 @@
       {
         "rank": 1,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot als Support"
+        "note": "Best in Slot as a support"
       },
       {
         "rank": 2,
         "pieces": "4x Song of Days Past",
-        "note": "Gute Alternative für Normal-Attack-Carries"
+        "note": "Good alternative for Normal Attack carries"
       }
     ],
     "mainStats": {
@@ -51,7 +51,7 @@
     "substats": [
       "Energy Recharge",
       "HP%",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
@@ -73,7 +73,7 @@
         "Furina",
         "Mika"
       ],
-      "note": "Kombiniert Team-Heilung mit bis zu +25% ATK-Speed."
+      "note": "Combines party healing with up to +25% ATK SPD."
     }
   ]
 }

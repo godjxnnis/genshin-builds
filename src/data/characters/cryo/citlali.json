@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Thrilling Tales of Dragon Slayers (R5)",
-      "note": "Best in Slot für Pyro/Hydro-Hypercarries (+48% ATK)"
+      "note": "Best in Slot for Pyro/Hydro-Hypercarries (+48% ATK)"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Sacrificial Fragments (R5)",
-      "note": "Beste 4★ EM-Option für stärkere Schilde"
+      "note": "Best 4★ EM option for stronger shields"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Scroll of the Hero of Cinder City",
-        "note": "Unangefochtener Best in Slot (+40% Elemental DMG)"
+        "note": "Undisputed Best in Slot (+40% Elemental DMG)"
       },
       {
         "rank": 2,
         "pieces": "4x Tenacity of the Millelith",
-        "note": "Nur falls bereits ein anderer Natlan-Support Cinder City trägt"
+        "note": "Only if another Natlan support already holds Cinder City"
       }
     ],
     "mainStats": {
@@ -77,7 +77,7 @@
         "Xilonen",
         "Bennett"
       ],
-      "note": "Bietet Pyro/Hydro-RES-Shred, Schild, Cinder City und Melt-Setup."
+      "note": "Provides Pyro/Hydro RES shred, shielding, Cinder City buffs, and Melt setup."
     },
     {
       "name": "Arlecchino Melt",
@@ -87,7 +87,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Ermöglicht verlässliche Melt-Treffer mit eingebautem Schild."
+      "note": "Enables consistent Melt hits with built-in shielding."
     }
   ]
 }

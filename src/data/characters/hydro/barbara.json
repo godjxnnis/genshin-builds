@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Thrilling Tales of Dragon Slayers (R5)",
-      "note": "Best in Slot für Support (+48% ATK-Buff)"
+      "note": "Best in Slot for Support (+48% ATK-Buff)"
     },
     {
       "rank": 2,
       "name": "Prototype Amber (R5)",
-      "note": "Für extra Heilung und Energie"
+      "note": "Für extra healing and energy"
     },
     {
       "rank": 3,
       "name": "Sacrificial Fragments (R5)",
-      "note": "Best in Slot als On-Field-Driver in Nilou-Bloom"
+      "note": "Best in Slot as On-Field-Driver in Nilou-Bloom"
     }
   ],
   "artifacts": {
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Ocean-Hued Clam",
-        "note": "Best in Slot für Heilung und passiven Schaden"
+        "note": "Best in Slot for healing and passiven DMG"
       },
       {
         "rank": 2,

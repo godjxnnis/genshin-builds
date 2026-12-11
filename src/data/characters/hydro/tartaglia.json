@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "The Viridescent Hunt (R5)",
-      "note": "Beste 4★ Option (Battle Pass, gruppiert Gegner für Riptide)"
+      "note": "Best 4★ option (Battle Pass, gruppiert Gegner for Riptide)"
     },
     {
       "rank": 4,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Nymph's Dream",
-        "note": "Best in Slot für Gesamtschaden"
+        "note": "Best in Slot for Gesamtschaden"
       },
       {
         "rank": 2,
         "pieces": "4x Heart of Depth",
-        "note": "Fast gleichwertige und leicht farmbare Alternative"
+        "note": "Fast gleichwertige and leicht farmbare Alternative"
       }
     ],
     "mainStats": {
@@ -90,7 +90,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Eines der zeitlosesten Meta-Teams für AoE-Content."
+      "note": "Eines der zeitlosesten Meta-Teams for AoE-Content."
     }
   ]
 }

@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Finale of the Deep (R5)",
-      "note": "Höherer Schaden als Amenoma mit Heiler im Team"
+      "note": "Höherer DMG als Amenoma with Heiler im Team"
     }
   ],
   "artifacts": {
@@ -66,7 +66,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "35% – 45% (mit Blizzard Strayer + Cryo-Resonanz)"
+      "target": "35% – 45% (with Blizzard Strayer + Cryo resonance)"
     },
     {
       "stat": "CRIT DMG",
@@ -74,7 +74,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "130% – 145% (110% mit Amenoma R5)"
+      "target": "130% – 145% (110% with R5 Amenoma)"
     }
   ],
   "teams": [
@@ -86,7 +86,7 @@
         "Furina",
         "Shenhe"
       ],
-      "note": "Modernes Premium-Freeze-Team mit maximalem RES-Shred."
+      "note": "Strong Freeze lineup with high RES shred and off-field damage."
     }
   ]
 }

@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Lost Prayer to the Sacred Winds",
-      "note": "Sehr stark durch CRIT Rate und Movement Speed"
+      "note": "Sehr stark durch CRIT Rate and Movement Speed"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Prototype Amber (R5)",
-      "note": "Best in Slot für C4 Shield-Support (Tankfei)"
+      "note": "Best in Slot for C4 Shield-Support (Tankfei)"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Crimson Witch of Flames",
-        "note": "Best in Slot für Vaporize DPS"
+        "note": "Best in Slot for Vaporize DPS"
       },
       {
         "rank": 2,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Best in Slot mit Furina"
+        "note": "Best in Slot with Furina"
       },
       {
         "rank": 3,
@@ -102,7 +102,7 @@
         "Kazuha",
         "Yanfei"
       ],
-      "note": "Nutzt Yanfeis C4-Schild und Pyro-Resonanz für Swirl-Setups."
+      "note": "Nutzt Yanfeis C4-shield and Pyro-Resonanz for Swirl-Setups."
     }
   ]
 }

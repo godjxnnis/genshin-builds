@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Rainslasher (R5) / Mailed Flower (R5)",
-      "note": "Beste F2P/Gacha-4★-Optionen für Vape/Melt"
+      "note": "Beste F2P/Gacha-4★-Optionen for Vape/Melt"
     }
   ],
   "artifacts": {
@@ -67,7 +67,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "44% – 64% (mit MH 4pc + C6)"
+      "target": "44% – 64% (with 4pc Marechaussee Hunter + C6)"
     },
     {
       "stat": "CRIT DMG",
@@ -79,7 +79,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "120% – 140% (110% mit C4)"
+      "target": "120% – 140% (110% with C4)"
     }
   ],
   "teams": [
@@ -91,7 +91,7 @@
         "Citlali",
         "Bennett"
       ],
-      "note": "Auf C6 auf Augenhöhe mit Top-5★-Carries."
+      "note": "Auf C6 auf Augenhöhe with Top-5★-Carries."
     },
     {
       "name": "Furina Vaporize Plunge",
@@ -101,7 +101,7 @@
         "Furina",
         "Bennett"
       ],
-      "note": "Extrem hoher AoE- und Single-Target-Schaden."
+      "note": "Extrem high AoE- and Single-Target-DMG."
     }
   ]
 }

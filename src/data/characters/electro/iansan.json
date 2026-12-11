@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Favonius Lance",
-      "note": "Beste 4★ Allround-Option für Energie"
+      "note": "Beste 4★ Allround-Option for energy"
     },
     {
       "rank": 3,
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Scroll of the Hero of Cinder City",
-        "note": "Unangefochtener Best in Slot (+40% Elemental DMG)"
+        "note": "Undisputed Best in Slot (+40% Elemental DMG)"
       },
       {
         "rank": 2,
@@ -51,13 +51,13 @@
     "substats": [
       "ATK%",
       "Energy Recharge",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
     {
       "stat": "ATK",
-      "target": "2.600 – 3.000+ (skaliert ihren Bennett-ähnlichen ATK-Buff)"
+      "target": "2,600 – 3,000+ (scales her Bennett-like ATK buff)"
     },
     {
       "stat": "Energy Recharge",
@@ -73,7 +73,7 @@
         "Chevreuse",
         "Mavuika"
       ],
-      "note": "Funktioniert perfekt mit beweglichen Carries wie Varesa, Kinich oder Xiao."
+      "note": "Funktioniert perfekt with beweglichen Carries wie Varesa, Kinich or Xiao."
     }
   ]
 }

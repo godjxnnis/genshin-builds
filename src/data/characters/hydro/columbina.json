@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Sacrificial Jade (R5)",
-      "note": "Beste 4★ Battle-Pass-Option"
+      "note": "Best 4★ Battle Pass option"
     },
     {
       "rank": 4,
       "name": "Prototype Amber (R5)",
-      "note": "Beste F2P-Option (HP%, Heilung und Energie)"
+      "note": "Best F2P option (HP%, healing and energy)"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Aubade of Morningstar and Moon",
-        "note": "Best in Slot für Off-Field Lunar-Reaktionsschaden"
+        "note": "Best in Slot for Off-Field Lunar-Reaktionsschaden"
       },
       {
         "rank": 2,
         "pieces": "4x Golden Troupe",
-        "note": "Sehr starke Alternative für Skill-Schaden"
+        "note": "Sehr starke Alternative for Skill-DMG"
       }
     ],
     "mainStats": {
@@ -88,7 +88,7 @@
         "Columbina",
         "Nahida"
       ],
-      "note": "Ermöglicht verlässliche Verdant-Dew- und Lunar-Bloom-Reaktionen."
+      "note": "Ermöglicht verlässliche Verdant-Dew- and Lunar-Bloom-Reaktionen."
     },
     {
       "name": "Lunar-Charged Carry",
@@ -98,7 +98,7 @@
         "Columbina",
         "Sucrose"
       ],
-      "note": "Starker Off-Field-Hydro-Enabler für Lunar-Charged-Teams."
+      "note": "Starker Off-Field-Hydro-Enabler for Lunar-Charged-Teams."
     }
   ]
 }

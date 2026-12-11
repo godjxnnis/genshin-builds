@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Mailed Flower (R5) / Rainslasher (R5)",
-      "note": "Best in Slot für Thundering Furry (Rainbow-Burgeon)"
+      "note": "Best in Slot for Thundering Furry (Rainbow-Burgeon)"
     },
     {
       "rank": 2,
       "name": "Beacon of the Reed Sea / Song of Broken Pines",
-      "note": "Beste 5★ Optionen für Physical DPS"
+      "note": "Best 5★ optionen for Physical DPS"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Favonius Greatsword",
-      "note": "Alternative für ER in Thundering Furry"
+      "note": "Alternative for ER in Thundering Furry"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Flower of Paradise Lost / 4x Gilded Dreams",
-        "note": "Best in Slot für Thundering Furry"
+        "note": "Best in Slot for Thundering Furry"
       },
       {
         "rank": 2,
@@ -79,7 +79,7 @@
         "Xingqiu",
         "Bennett (C6)"
       ],
-      "note": "Löst gleichzeitig Overload, Burgeon, Hyperbloom und Electro-Charged aus."
+      "note": "Löst gleichzeitig Overload, Burgeon, Hyperbloom and Electro-Charged aus."
     }
   ]
 }

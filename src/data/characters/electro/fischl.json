@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Polar Star / Aqua Simulacra",
-      "note": "Beste 5★ Optionen"
+      "note": "Best 5★ optionen"
     },
     {
       "rank": 2,
       "name": "The Stringless (R5)",
-      "note": "Beste 4★ Option (oft besser als viele 5★-Bögen in Aggravate)"
+      "note": "Best 4★ option (oft besser als viele 5★-Bögen in Aggravate)"
     },
     {
       "rank": 3,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Golden Troupe",
-        "note": "Unangefochtener Best in Slot (+70% Oz-Schaden)"
+        "note": "Undisputed Best in Slot (+70% Oz-DMG)"
       },
       {
         "rank": 2,
         "pieces": "4x Tenacity of the Millelith",
-        "note": "Nur für reine Support-Builds"
+        "note": "Nur for reine Support-Builds"
       }
     ],
     "mainStats": {
@@ -91,7 +91,7 @@
         "Nahida",
         "Kazuha"
       ],
-      "note": "Fischls A4-Passiv macht in Aggravate oft mehr Schaden als der Main-DPS."
+      "note": "Fischls A4-Passiv macht in Aggravate oft mehr DMG als der Main-DPS."
     }
   ]
 }

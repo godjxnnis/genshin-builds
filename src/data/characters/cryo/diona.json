@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Sacrificial Bow (R3–R5)",
-      "note": "Best in Slot für doppelte Cryo-Partikel und Schild-Reset"
+      "note": "Best in Slot for double Cryo particles and shield reset"
     },
     {
       "rank": 2,
       "name": "Favonius Warbow",
-      "note": "Sehr starke Energie-Batterie für das gesamte Team"
+      "note": "Very strong energy battery for the whole team"
     },
     {
       "rank": 3,
@@ -27,12 +27,12 @@
       {
         "rank": 1,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot für Team-ATK-Buff"
+        "note": "Best in Slot for team ATK buff"
       },
       {
         "rank": 2,
         "pieces": "4x Instructor",
-        "note": "Sehr stark in Melt-Teams (zusammen mit C6 +320 EM)"
+        "note": "Very strong in Melt teams (up to +320 EM with C6)"
       }
     ],
     "mainStats": {
@@ -73,7 +73,7 @@
         "Kazuha",
         "Diona"
       ],
-      "note": "Deckt Schild, Heilung und Energie in einem Charakter ab."
+      "note": "Covers shielding, healing, and energy in a single slot."
     }
   ]
 }

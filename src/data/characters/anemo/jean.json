@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Favonius Sword",
-      "note": "Best in Slot für Team-Energie"
+      "note": "Best in Slot for team energy"
     },
     {
       "rank": 2,
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Viridescent Venerer",
-        "note": "Unangefochtener Best in Slot"
+        "note": "Undisputed Best in Slot"
       }
     ],
     "mainStats": {
@@ -47,7 +47,7 @@
     "substats": [
       "Energy Recharge",
       "ATK%",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
@@ -69,7 +69,7 @@
         "Jean",
         "Fischl"
       ],
-      "note": "Kombiniert VV-RES-Shred und Team-Vollheilung in einem Slot."
+      "note": "Combines VV RES shred and full-party healing in a single slot."
     }
   ]
 }

@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Thrilling Tales of Dragon Slayers (R5)",
-      "note": "Best in Slot für Freeze-Support (+48% ATK-Buff)"
+      "note": "Best in Slot for Freeze-Support (+48% ATK-Buff)"
     },
     {
       "rank": 2,
       "name": "Everlasting Moonglow",
-      "note": "Signature-Waffe für On-Field-Driver-Builds"
+      "note": "Signature-Waffe for On-Field-Driver-Builds"
     },
     {
       "rank": 3,
       "name": "Sacrificial Fragments (R5)",
-      "note": "Best in Slot für Nilou-Bloom-Teams"
+      "note": "Best in Slot for Nilou-Bloom-Teams"
     },
     {
       "rank": 4,
       "name": "Prototype Amber (R5)",
-      "note": "Beste F2P-Option für On-Field-Heilung und Energie"
+      "note": "Best F2P option for On-Field-healing and energy"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Tenacity of the Millelith",
-        "note": "Best in Slot in Freeze-Teams"
+        "note": "Best in Slot in Freeze teams"
       },
       {
         "rank": 2,
         "pieces": "4x Ocean-Hued Clam",
-        "note": "Best in Slot als On-Field-Driver (Mono Hydro / Taser)"
+        "note": "Best in Slot as On-Field-Driver (Mono Hydro / Taser)"
       },
       {
         "rank": 3,
@@ -100,7 +100,7 @@
         "Kazuha",
         "Sangonomiya Kokomi"
       ],
-      "note": "Bietet Heilung, Hydro-Aura und TTDS-Buff in einem Slot."
+      "note": "Bietet healing, Hydro-Aura and TTDS-Buff in einem Slot."
     }
   ]
 }

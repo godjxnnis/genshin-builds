@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Sacrificial Jade (R5)",
-      "note": "Beste 4★ Option (Vorsicht wegen CRIT-Rate-Overcap)"
+      "note": "Best 4★ option (Vorsicht wegen CRIT-Rate-Overcap)"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "The Widsith (R5)",
-      "note": "Extrem hoher Burst-Schaden bei gutem RNG-Buff"
+      "note": "Extrem high Burst-DMG at gutem RNG-Buff"
     }
   ],
   "artifacts": {
@@ -66,7 +66,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "55% – 60% (mit Obsidian Codex 4pc)"
+      "target": "55% – 60% (with 4pc Obsidian Codex)"
     },
     {
       "stat": "CRIT DMG",
@@ -86,7 +86,7 @@
         "Xilonen",
         "Nahida"
       ],
-      "note": "Maximiert den Schaden ihrer Sharky-Bites durch Forward-Vaporize."
+      "note": "Maximiert den DMG ihrer Sharky-Bites durch Forward-Vaporize."
     },
     {
       "name": "Burn-Vape F2P",

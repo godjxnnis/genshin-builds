@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "The Widsith (R5)",
-      "note": "Beste 4★ Option für hohe Burst-Fenster"
+      "note": "Best 4★ option for hohe Burst-Fenster"
     },
     {
       "rank": 4,
       "name": "Dodoco Tales (R5) / Flowing Purity (R5)",
-      "note": "Beste F2P-Optionen"
+      "note": "Best F2P options"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Best in Slot mit Furina"
+        "note": "Best in Slot with Furina"
       },
       {
         "rank": 2,
         "pieces": "2x Crimson Witch + 2x ATK% (18%)",
-        "note": "Flexibel und konstant in Mono Pyro"
+        "note": "Flexibel and konstant in Mono Pyro"
       }
     ],
     "mainStats": {

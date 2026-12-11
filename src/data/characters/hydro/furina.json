@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Favonius Sword",
-      "note": "Exzellent bei hohem Team-Energiebedarf"
+      "note": "Exzellent at high Team-ER needs"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Golden Troupe",
-        "note": "Best in Slot für Off-Field-Skill-Schaden (+70% DMG)"
+        "note": "Best in Slot for Off-Field-Skill-DMG (+70% DMG)"
       },
       {
         "rank": 2,
         "pieces": "4x Tenacity of the Millelith",
-        "note": "Nischen-Option für reine Support-Builds"
+        "note": "Nischen-Option for reine Support-Builds"
       }
     ],
     "mainStats": {
@@ -63,7 +63,7 @@
   "endgameStats": [
     {
       "stat": "HP",
-      "target": "35.000 – 40.000 (für Maximum ihres Passiv-Buffs)"
+      "target": "35,000 – 40,000 (for max passive buff)"
     },
     {
       "stat": "CRIT Rate",
@@ -75,7 +75,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "150% – 200% (je nach Team/Solo-Hydro)"
+      "target": "150% – 200% (depending on team / solo Hydro)"
     }
   ],
   "teams": [
@@ -87,7 +87,7 @@
         "Kazuha",
         "Xilonen"
       ],
-      "note": "Benötigt einen Team-Heiler (Xilonen, Jean, Xianyun, Baizhu) für Fanfare-Stacks."
+      "note": "Benötigt einen Team-Heiler (Xilonen, Jean, Xianyun, Baizhu) for Fanfare-Stacks."
     }
   ]
 }

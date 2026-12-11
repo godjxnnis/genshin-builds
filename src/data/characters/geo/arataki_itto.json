@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Serpent Spine (R5)",
-      "note": "Beste 4★ Battle-Pass-Option (besser als andere 5★-Waffen)"
+      "note": "Best 4★ Battle Pass option (besser als andere 5★-Waffen)"
     },
     {
       "rank": 3,
@@ -27,12 +27,12 @@
       {
         "rank": 1,
         "pieces": "4x Husk of Opulent Dreams",
-        "note": "Unangefochtener Best in Slot"
+        "note": "Undisputed Best in Slot"
       },
       {
         "rank": 2,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Best in Slot in Teams mit Furina"
+        "note": "Best in Slot in Furina teams"
       }
     ],
     "mainStats": {
@@ -61,7 +61,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "75% – 85% (55–64% mit MH)"
+      "target": "75% – 85% (55% – 64% with Marechaussee Hunter)"
     },
     {
       "stat": "CRIT DMG",
@@ -81,7 +81,7 @@
         "Chiori",
         "Zhongli"
       ],
-      "note": "Maximiert Gorous 3-Geo-Buffs und die Energie-Generierung."
+      "note": "Maximiert Gorous 3-Geo-Buffs and die energy-Generierung."
     }
   ]
 }

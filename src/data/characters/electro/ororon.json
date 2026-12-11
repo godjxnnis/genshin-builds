@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Elegy for the End",
-      "note": "Best in Slot für Team-Buffs"
+      "note": "Best in Slot for team buffs"
     },
     {
       "rank": 2,
       "name": "Favonius Warbow",
-      "note": "Beste 4★ Energie-Option"
+      "note": "Beste 4★ energy-Option"
     },
     {
       "rank": 3,
       "name": "The Stringless (R5) / Alley Hunter (R5)",
-      "note": "Beste 4★ Optionen für persönlichen Schaden"
+      "note": "Best 4★ optionen for persönlichen DMG"
     }
   ],
   "artifacts": {
@@ -27,12 +27,12 @@
       {
         "rank": 1,
         "pieces": "4x Scroll of the Hero of Cinder City",
-        "note": "Unangefochtener Best in Slot (triggert auch Off-Field)"
+        "note": "Undisputed Best in Slot (triggert auch Off-Field)"
       },
       {
         "rank": 2,
         "pieces": "4x Golden Troupe",
-        "note": "Für persönlichen Sub-DPS-Schaden"
+        "note": "Für persönlichen Sub-DPS-DMG"
       }
     ],
     "mainStats": {
@@ -82,7 +82,7 @@
         "Ororon",
         "Bennett"
       ],
-      "note": "Bietet Off-Field-Cinder-City-Buffs und Taunt."
+      "note": "Bietet Off-Field-Cinder-City-Buffs and Taunt."
     }
   ]
 }

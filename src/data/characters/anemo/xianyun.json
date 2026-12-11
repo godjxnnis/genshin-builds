@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Crane's Echoing Call",
-      "note": "Best in Slot (Signature, massiver Plunge-Buff + Energie)"
+      "note": "Best in Slot (Signature, massiver Plunge-Buff + energy)"
     },
     {
       "rank": 2,
@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Favonius Codex",
-      "note": "Beste dauerhafte 4★ Option für Team-Energie"
+      "note": "Best consistent 4★ option for team energy"
     },
     {
       "rank": 4,
       "name": "Flowing Purity (R5) / Skyward Atlas",
-      "note": "Hohe Base-ATK für maximalen Plunge-Buff"
+      "note": "High Base ATK for max Plunge buff"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Viridescent Venerer",
-        "note": "Best in Slot für Pyro/Hydro/Cryo/Electro Plunge-Carries"
+        "note": "Best in Slot for Pyro / Hydro / Cryo / Electro Plunge carries"
       },
       {
         "rank": 2,
         "pieces": "4x Song of Days Past / 4x Noblesse Oblige",
-        "note": "Best in Slot für Anemo/Geo/Dendro Carries (Xiao, Gaming mit VV-Support)"
+        "note": "Best in Slot for Anemo / Geo / Dendro carries (Xiao, Gaming with VV support)"
       }
     ],
     "mainStats": {
@@ -57,17 +57,17 @@
       "Energy Recharge",
       "ATK%",
       "Flat ATK",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
     {
       "stat": "ATK",
-      "target": "3.500 – 4.500 (Cap für ihren Plunge-Buff liegt bei 4.500 ATK)"
+      "target": "3,500 – 4,500 (Plunge buff cap is at 4,500 ATK)"
     },
     {
       "stat": "Energy Recharge",
-      "target": "160% – 200% (140% mit Signature)"
+      "target": "160% – 200% (140% with Signature)"
     }
   ],
   "teams": [
@@ -79,7 +79,7 @@
         "Furina",
         "Bennett"
       ],
-      "note": "Ermöglicht jedem Nahkämpfer Plunge-Spam und heilt Furinas Drain."
+      "note": "Enables Plunge attacks for melee carries while healing Furina's HP drain."
     }
   ]
 }

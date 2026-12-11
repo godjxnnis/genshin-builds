@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Favonius Lance",
-      "note": "Best in Slot für Energie-Support"
+      "note": "Best in Slot for energy-Support"
     },
     {
       "rank": 2,
       "name": "Kitain Cross Spear (R5) / Dragon's Bane",
-      "note": "Für EM-Skalierung bei ausreichend ER"
+      "note": "Für EM-Skalierung at ausreichend ER"
     },
     {
       "rank": 3,
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Silken Moon's Serenade",
-        "note": "Best in Slot für Lunar-Crystallize-Teams"
+        "note": "Best in Slot for Lunar-Crystallize-Teams"
       },
       {
         "rank": 2,
@@ -52,7 +52,7 @@
     "substats": [
       "Energy Recharge",
       "Elemental Mastery",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
@@ -74,7 +74,7 @@
         "Columbina",
         "Zhongli"
       ],
-      "note": "Dedicated 4★-Support für Zibai und Lunar-Crystallize."
+      "note": "Dedicated 4★-Support for Zibai and Lunar-Crystallize."
     }
   ]
 }

@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Favonius Lance",
-      "note": "Best in Slot für Energie-Support"
+      "note": "Best in Slot for energy-Support"
     },
     {
       "rank": 2,
       "name": "Rightful Reward (R5)",
-      "note": "Beste F2P-Option (HP% + Energie)"
+      "note": "Best F2P option (HP% + energy)"
     },
     {
       "rank": 3,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot als Support"
+        "note": "Best in Slot as a support"
       },
       {
         "rank": 2,
         "pieces": "4x Instructor",
-        "note": "Sehr stark in Arlecchino- oder Mualani-Vape-Teams"
+        "note": "Sehr stark in Arlecchino- or Mualani-Vape-Teams"
       },
       {
         "rank": 3,
@@ -61,7 +61,7 @@
     "substats": [
       "Energy Recharge",
       "HP%",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
@@ -83,7 +83,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Auf C6 ermöglicht Candace AoE-Hydro-Applikation für Arlecchino."
+      "note": "Auf C6 ermöglicht Candace AoE-Hydro-Applikation for Arlecchino."
     }
   ]
 }

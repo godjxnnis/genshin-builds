@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Engulfing Lightning",
-      "note": "Best in Slot (löst ER-Bedarf und gibt ATK)"
+      "note": "Best in Slot (löst ER-Bedarf and gibt ATK)"
     },
     {
       "rank": 2,
       "name": "Staff of the Scarlet Sands / Staff of Homa",
-      "note": "Maximaler Schaden bei ausreichend ER"
+      "note": "Maximaler DMG at ausreichend ER"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Favonius Lance",
-      "note": "Sehr gut bei extremem Energiebedarf"
+      "note": "Sehr gut at extremem ER needs"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Emblem of Severed Fate",
-        "note": "Unangefochtener Best in Slot"
+        "note": "Undisputed Best in Slot"
       },
       {
         "rank": 2,
         "pieces": "4x Crimson Witch of Flames",
-        "note": "Nur bei niedrigem ER-Bedarf sinnvoll"
+        "note": "Nur at niedrigem ER-Bedarf sinnvoll"
       }
     ],
     "mainStats": {
@@ -64,7 +64,7 @@
   "endgameStats": [
     {
       "stat": "ATK",
-      "target": "1.500 – 1.800+ (vor Bennett-Buff)"
+      "target": "1,500 – 1,800+ (before Bennett buff)"
     },
     {
       "stat": "CRIT Rate",
@@ -80,7 +80,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "180% – 230% (je nach Team)"
+      "target": "180% – 230% (depending on team)"
     }
   ],
   "teams": [
@@ -92,7 +92,7 @@
         "Xingqiu",
         "Bennett"
       ],
-      "note": "Eines der zuverlässigsten und stärksten 4★-Kern-Teams."
+      "note": "Eines der zuverlässigsten and stärksten 4★-Kern-Teams."
     },
     {
       "name": "Childe International",
@@ -102,7 +102,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Extremer AoE-Schaden durch Pyronado-Vaporize."
+      "note": "Extremer AoE-DMG durch Pyronado-Vaporize."
     }
   ]
 }

@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Silken Moon's Serenade",
-        "note": "Best in Slot für Lunar-Bloom-Support"
+        "note": "Best in Slot for Lunar-Bloom-Support"
       },
       {
         "rank": 2,
@@ -78,7 +78,7 @@
         "Columbina",
         "Nahida"
       ],
-      "note": "Ermöglicht Bloom- und Lunar-Bloom-Crits für das gesamte Team."
+      "note": "Ermöglicht Bloom- and Lunar-Bloom-Crits for das gesamte Team."
     },
     {
       "name": "Nilou Superbloom",
@@ -88,7 +88,7 @@
         "Nahida",
         "Sangonomiya Kokomi"
       ],
-      "note": "Massives Upgrade für klassische Nilou-Bloom-Teams."
+      "note": "Massives Upgrade for klassische Nilou-Bloom-Teams."
     }
   ]
 }

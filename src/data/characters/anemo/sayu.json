@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Favonius Greatsword",
-      "note": "Best in Slot für Team-Energie"
+      "note": "Best in Slot for team energy"
     },
     {
       "rank": 2,
@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Skyward Pride / Wolf's Gravestone",
-      "note": "Beste 5★ Optionen"
+      "note": "Best 5★ optionen"
     }
   ],
   "artifacts": {
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Viridescent Venerer",
-        "note": "Unangefochtener Best in Slot"
+        "note": "Undisputed Best in Slot"
       }
     ],
     "mainStats": {
@@ -48,13 +48,13 @@
       "Energy Recharge",
       "Elemental Mastery",
       "ATK%",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
     {
       "stat": "Elemental Mastery",
-      "target": "600 – 850+ (besonders ab C6)"
+      "target": "600 – 850+ (especially at C6+)"
     },
     {
       "stat": "Energy Recharge",
@@ -70,7 +70,7 @@
         "Fischl",
         "Sayu"
       ],
-      "note": "Gute 4★-Alternative zu Jean für Furina-Teams."
+      "note": "Strong 4★ alternative to Jean for Furina teams."
     }
   ]
 }

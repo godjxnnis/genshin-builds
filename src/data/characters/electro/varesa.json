@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "The Widsith (R5)",
-      "note": "Beste 4★ Option"
+      "note": "Best 4★ option"
     },
     {
       "rank": 4,
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Long Night's Oath",
-        "note": "Best in Slot für Plunge-Angriffe (+100% Plunge DMG)"
+        "note": "Best in Slot for Plunge-Angriffe (+100% Plunge DMG)"
       },
       {
         "rank": 2,
@@ -65,7 +65,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "75% – 85% (55–60% mit Obsidian)"
+      "target": "75% – 85% (55–60% with Obsidian)"
     },
     {
       "stat": "CRIT DMG",
@@ -85,7 +85,7 @@
         "Chevreuse",
         "Mavuika"
       ],
-      "note": "Extrem hoher Plunge-Schaden ohne auf Xianyun angewiesen zu sein."
+      "note": "Extrem high Plunge-DMG without auf Xianyun angewiesen zu sein."
     },
     {
       "name": "Hypercarry Plunge",
@@ -95,7 +95,7 @@
         "Furina",
         "Iansan"
       ],
-      "note": "Maximiert Plunge-Multiplikatoren und Team-Buffs."
+      "note": "Maximiert Plunge-Multiplikatoren and Team-Buffs."
     }
   ]
 }

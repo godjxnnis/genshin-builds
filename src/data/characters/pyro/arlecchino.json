@@ -14,17 +14,17 @@
     {
       "rank": 2,
       "name": "Primordial Jade Winged-Spear",
-      "note": "Starke 5★ Alternative"
+      "note": "Strong 5★ alternative"
     },
     {
       "rank": 3,
       "name": "Deathmatch (R5)",
-      "note": "Beste 4★ Option (Battle Pass)"
+      "note": "Best 4★ option (Battle Pass)"
     },
     {
       "rank": 4,
       "name": "White Tassel (R5)",
-      "note": "Beste F2P-Option"
+      "note": "Best F2P option"
     }
   ],
   "artifacts": {
@@ -91,7 +91,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Höchster Single-Target-Schaden; Zhongli als Komfort-Option statt Kazuha."
+      "note": "Höchster Single-Target-DMG; Zhongli als Komfort-Option instead of Kazuha."
     },
     {
       "name": "Chevreuse Overload",
@@ -101,7 +101,7 @@
         "Chevreuse",
         "Bennett"
       ],
-      "note": "Sehr F2P-freundlich und extrem stabil ohne Vape-Setup."
+      "note": "Sehr F2P-freundlich and extrem stabil without Vape-Setup."
     }
   ]
 }

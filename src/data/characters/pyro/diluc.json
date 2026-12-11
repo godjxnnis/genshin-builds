@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Beacon of the Reed Sea",
-      "note": "Best in Slot für CRIT-Statistik"
+      "note": "Best in Slot for CRIT-Statistik"
     },
     {
       "rank": 2,
       "name": "Wolf's Gravestone",
-      "note": "Klassische Signature-Alternative mit Team-ATK-Buff"
+      "note": "Klassische Signature-Alternative with Team-ATK-Buff"
     },
     {
       "rank": 3,
       "name": "Serpent Spine (R5)",
-      "note": "Beste 4★ Option (Battle Pass)"
+      "note": "Best 4★ option (Battle Pass)"
     },
     {
       "rank": 4,
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Best in Slot mit Furina + Xianyun"
+        "note": "Best in Slot with Furina + Xianyun"
       }
     ],
     "mainStats": {
@@ -86,7 +86,7 @@
         "Furina",
         "Bennett"
       ],
-      "note": "Nutzt Dilucs extrem hohen Plunge-Multiplikator."
+      "note": "Nutzt Dilucs extrem high Plunge-Multiplikator."
     },
     {
       "name": "Classic Vaporize",
@@ -96,7 +96,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Solides Standard-Team für Einsteiger und Veteranen."
+      "note": "Solides Standard-Team for Einsteiger and Veteranen."
     }
   ]
 }

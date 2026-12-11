@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Black Tassel (R5)",
-      "note": "Best in Slot für maximalen Schild (46.9% HP)"
+      "note": "Best in Slot for maximalen shield (46.9% HP)"
     },
     {
       "rank": 2,
       "name": "Favonius Lance",
-      "note": "Beste Option für Team-Energie"
+      "note": "Best option for team energy"
     },
     {
       "rank": 3,
       "name": "Staff of Homa",
-      "note": "Beste 5★ Option für Hybrid-Burst-Schaden"
+      "note": "Best 5★ option for Hybrid-Burst-DMG"
     }
   ],
   "artifacts": {
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Tenacity of the Millelith",
-        "note": "Best in Slot (+20% ATK & +30% Schildstärke)"
+        "note": "Best in Slot (+20% ATK & +30% shieldstärke)"
       },
       {
         "rank": 2,
@@ -50,7 +50,7 @@
     "substats": [
       "HP%",
       "Flat HP",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
@@ -60,7 +60,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "45%+ (nur mit Favonius Lance)"
+      "target": "45%+ (nur with Favonius Lance)"
     }
   ],
   "teams": [
@@ -72,7 +72,7 @@
         "Bennett",
         "Zhongli"
       ],
-      "note": "Bietet den stärksten Schild im Spiel plus -20% All-RES-Shred."
+      "note": "Bietet den stärksten shield im Spiel plus -20% All-RES-Shred."
     }
   ]
 }

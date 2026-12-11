@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Deathmatch (R5) / Ballad of the Fjords (R5)",
-      "note": "Beste 4★ Battle-Pass-Optionen"
+      "note": "Best 4★ Battle Pass options"
     },
     {
       "rank": 4,
@@ -68,7 +68,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "65% – 70% (mit Night of the Sky's Unveiling)"
+      "target": "65% – 70% (with Night of the Sky's Unveiling)"
     },
     {
       "stat": "CRIT DMG",
@@ -92,7 +92,7 @@
         "Columbina",
         "Sucrose"
       ],
-      "note": "Maximiert Lunar-Charged-Schaden mit voller Nod-Krai-Resonanz."
+      "note": "Maximiert Lunar-Charged-DMG with voller Nod-Krai-Resonanz."
     }
   ]
 }

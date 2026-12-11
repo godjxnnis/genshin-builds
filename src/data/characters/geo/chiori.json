@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Harbinger of Dawn (R5)",
-      "note": "Beste F2P-Option (3★, solange HP > 90% bleibt)"
+      "note": "Best F2P option (3★, solange HP > 90% bleibt)"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Golden Troupe",
-        "note": "Best in Slot als Off-Field Sub-DPS"
+        "note": "Best in Slot as Off-Field Sub-DPS"
       },
       {
         "rank": 2,
@@ -81,7 +81,7 @@
         "Furina",
         "Bennett"
       ],
-      "note": "Auf C0 ideal mit Geo-Konstrukten (Zhongli/Itto), ab C1 universell mit jedem Geo."
+      "note": "Auf C0 ideal with Geo-Konstrukten (Zhongli/Itto), ab C1 universell with jedem Geo."
     }
   ]
 }

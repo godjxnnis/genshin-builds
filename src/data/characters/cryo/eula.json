@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Beacon of the Reed Sea",
-      "note": "Best in Slot für konstante CRIT-Rate auf dem Burst"
+      "note": "Best in Slot for consistent CRIT Rate on Burst"
     },
     {
       "rank": 2,
       "name": "Song of Broken Pines",
-      "note": "Signature-Waffe mit ATK-Speed-Buff"
+      "note": "Signature weapon with ATK SPD buff"
     },
     {
       "rank": 3,
       "name": "Serpent Spine (R5)",
-      "note": "Beste 4★ Option (Battle Pass)"
+      "note": "Best 4★ option (Battle Pass)"
     },
     {
       "rank": 4,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Pale Flame",
-        "note": "Unangefochtener Best in Slot"
+        "note": "Undisputed Best in Slot"
       },
       {
         "rank": 2,
         "pieces": "2x Pale Flame + 2x Bloodstained Chivalry",
-        "note": "Konstante Alternative ohne Stack-Management"
+        "note": "Consistent alternative without stack management"
       }
     ],
     "mainStats": {
@@ -65,7 +65,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "75% – 85%+ (kritisch für den einen Burst-Hit)"
+      "target": "75% – 85%+ (critical for the single Burst nuke)"
     },
     {
       "stat": "CRIT DMG",
@@ -85,7 +85,7 @@
         "Furina",
         "Mika"
       ],
-      "note": "Mika (besonders C6) heilt Furinas Drain und bufft Physical CRIT DMG."
+      "note": "Mika (especially C6) helps heal Furina's drain and buffs Physical CRIT DMG."
     }
   ]
 }

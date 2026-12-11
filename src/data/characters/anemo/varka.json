@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Serpent Spine (R5)",
-      "note": "Beste 4★ Battle-Pass-Option"
+      "note": "Best 4★ Battle Pass option"
     },
     {
       "rank": 4,
       "name": "Tidal Shadow (R5) / Ultimate Overlord's Mega Magic Sword",
-      "note": "Beste F2P-Optionen"
+      "note": "Best F2P options"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Desert Pavilion Chronicle",
-        "note": "Best in Slot für Anemo-Normal/Charged-Attack-Carries"
+        "note": "Best in Slot for Anemo Normal / Charged Attack carries"
       },
       {
         "rank": 2,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Best in Slot in Teams mit Furina"
+        "note": "Best in Slot in Furina teams"
       }
     ],
     "mainStats": {
@@ -66,7 +66,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "75% – 85% (55–64% mit MH)"
+      "target": "75% – 85% (55% – 64% with Marechaussee Hunter)"
     },
     {
       "stat": "CRIT DMG",
@@ -86,7 +86,7 @@
         "Furina",
         "Bennett"
       ],
-      "note": "Nutzt Faruzans C6-Buffs und Furinas DMG-Bonus."
+      "note": "Takes advantage of Faruzan C6 buffs and Furina's DMG% bonus."
     }
   ]
 }

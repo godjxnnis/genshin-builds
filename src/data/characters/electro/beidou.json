@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Wolf's Gravestone / Beacon of the Reed Sea",
-      "note": "Beste 5★ Optionen"
+      "note": "Best 5★ optionen"
     },
     {
       "rank": 2,
       "name": "Serpent Spine (R5)",
-      "note": "Beste 4★ Option (snapshottet Stacks beim Burst)"
+      "note": "Best 4★ option (snapshottet Stacks beim Burst)"
     },
     {
       "rank": 3,
       "name": "Favonius Greatsword",
-      "note": "Beste Option bei hohem Energiebedarf"
+      "note": "Beste Option at high ER needs"
     },
     {
       "rank": 4,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Emblem of Severed Fate",
-        "note": "Unangefochtener Best in Slot"
+        "note": "Undisputed Best in Slot"
       },
       {
         "rank": 2,
         "pieces": "2x Thundering Fury + 2x Noblesse",
-        "note": "Nur bei niedrigem ER-Bedarf"
+        "note": "Nur at niedrigem ER-Bedarf"
       }
     ],
     "mainStats": {
@@ -74,7 +74,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "160% – 200% (mit Fischl als Batterie)"
+      "target": "160% – 200% (with Fischl as battery)"
     }
   ],
   "teams": [

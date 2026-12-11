@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Flower of Paradise Lost",
-        "note": "Best in Slot für maximalen Hyperbloom-Schaden"
+        "note": "Best in Slot for maximalen Hyperbloom-DMG"
       },
       {
         "rank": 2,
         "pieces": "4x Gilded Dreams",
-        "note": "Fast gleichwertige und resin-effizientere Alternative"
+        "note": "Fast gleichwertige and resin-effizientere Alternative"
       }
     ],
     "mainStats": {
@@ -60,7 +60,7 @@
   "endgameStats": [
     {
       "stat": "Level",
-      "target": "90/90 (zwingend erforderlich für Reaktionsschaden)"
+      "target": "90/90 (essential for reaction DMG)"
     },
     {
       "stat": "Elemental Mastery",
@@ -80,7 +80,7 @@
         "Xingqiu",
         "Kuki Shinobu"
       ],
-      "note": "Eines der stärksten und konsistentesten Meta-Teams."
+      "note": "Eines der stärksten and konsistentesten Meta-Teams."
     }
   ]
 }

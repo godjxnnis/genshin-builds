@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Sacrificial Sword",
-      "note": "Best in Slot für 100% Skill-Uptime und Partikel"
+      "note": "Best in Slot for 100% Skill uptime and particles"
     },
     {
       "rank": 2,
       "name": "Favonius Sword",
-      "note": "Beste Option für Team-Energie"
+      "note": "Best option for team energy"
     },
     {
       "rank": 3,
       "name": "Aquila Favonia / Skyward Blade",
-      "note": "5★ Optionen für hohe Heilung / Energie"
+      "note": "5★ options for high healing / energy"
     }
   ],
   "artifacts": {
@@ -27,12 +27,12 @@
       {
         "rank": 1,
         "pieces": "4x Ocean-Hued Clam",
-        "note": "Best in Slot (wandelt Overheal in AoE-Schaden um)"
+        "note": "Best in Slot (wandelt Overheal in AoE-DMG um)"
       },
       {
         "rank": 2,
         "pieces": "4x Tenacity of the Millelith",
-        "note": "Für ATK-Support mit Sacrificial Sword"
+        "note": "For ATK support with Sacrificial Sword"
       }
     ],
     "mainStats": {
@@ -51,7 +51,7 @@
     "substats": [
       "Energy Recharge",
       "ATK%",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
@@ -73,7 +73,7 @@
         "Xingqiu",
         "Kuki Shinobu"
       ],
-      "note": "Fridge-Hyperbloom-Variante mit enormer Überlebensfähigkeit."
+      "note": "Fridge Hyperbloom variant with high sustain."
     }
   ]
 }

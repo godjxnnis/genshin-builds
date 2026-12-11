@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Staff of Homa / Primordial Jade Winged-Spear",
-      "note": "Best in Slot (Homa leicht vorne mit Xianyun)"
+      "note": "Best in Slot (Homa slightly ahead with Xianyun)"
     },
     {
       "rank": 2,
@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Deathmatch (R5)",
-      "note": "Beste 4★ Battle-Pass-Option"
+      "note": "Best 4★ Battle Pass option"
     },
     {
       "rank": 4,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Best in Slot mit Homa/CRIT-DMG-Waffe"
+        "note": "Best in Slot with Homa / CRIT DMG weapons"
       },
       {
         "rank": 2,
         "pieces": "4x Vermillion Hereafter",
-        "note": "Gleichwertiger Best in Slot, besonders mit Jade-Spear"
+        "note": "Competitive Best in Slot, especially with Primordial Jade Winged-Spear"
       },
       {
         "rank": 3,
@@ -79,7 +79,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "120% – 135% (mit C6 Faruzan + Xianyun)"
+      "target": "120% – 135% (with C6 Faruzan + Xianyun)"
     }
   ],
   "teams": [
@@ -91,7 +91,7 @@
         "Furina",
         "Xianyun"
       ],
-      "note": "Das absolute Traumteam für Xiao mit extremem Single-Target- & AoE-DPS."
+      "note": "Top setup for Xiao with strong single-target and AoE damage."
     }
   ]
 }

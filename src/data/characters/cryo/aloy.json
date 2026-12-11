@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "The Stringless (R5)",
-      "note": "Beste 4★ Option für Melt-Burst-Schaden"
+      "note": "Best 4★ option for Melt Burst DMG"
     },
     {
       "rank": 3,
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Emblem of Severed Fate",
-        "note": "Best in Slot für Burst-Schaden"
+        "note": "Best in Slot for Burst DMG"
       },
       {
         "rank": 2,
@@ -82,7 +82,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Kazuha zieht Aloys Bomben zusammen für sofortige Coil-Stacks."
+      "note": "Anemo grouping helps gather Aloy's Bomblets for faster Coil stacks."
     }
   ]
 }

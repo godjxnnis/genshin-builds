@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Wolf-Fang (R5) / The Black Sword (R5)",
-      "note": "Beste 4★ Battle-Pass-Optionen"
+      "note": "Best 4★ Battle Pass options"
     },
     {
       "rank": 4,
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Thundering Fury",
-        "note": "Unangefochtener Best in Slot für Aggravate"
+        "note": "Undisputed Best in Slot for Aggravate"
       },
       {
         "rank": 2,
@@ -66,7 +66,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "70% – 80% (bekommt +15% CRIT Rate nach Burst)"
+      "target": "70% – 80% (gains +15% CRIT Rate after Burst)"
     },
     {
       "stat": "CRIT DMG",
@@ -86,7 +86,7 @@
         "Nahida",
         "Kazuha"
       ],
-      "note": "Schnelles Quickswap-Team mit extrem vielen Aggravate-Auslösern."
+      "note": "Schnelles Quickswap-Team with extrem vielen Aggravate-Auslösern."
     }
   ]
 }

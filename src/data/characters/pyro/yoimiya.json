@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Rust (R5)",
-      "note": "Beste 4★ Option, oft besser als 5★-Bögen"
+      "note": "Best 4★ option, oft besser als 5★-Bögen"
     },
     {
       "rank": 4,
       "name": "Slingshot (R5)",
-      "note": "Überraschend starke 3★ F2P-Option mit Bennett"
+      "note": "Überraschend starke 3★ F2P-Option with Bennett"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Shimenawa's Reminiscence",
-        "note": "Best in Slot für Normal-Attack-Schaden"
+        "note": "Best in Slot for Normal-Attack-DMG"
       },
       {
         "rank": 2,
         "pieces": "4x Crimson Witch of Flames",
-        "note": "Gut für Vaporize und regelmäßige Bursts"
+        "note": "Gut for Vaporize and regelmäßige Bursts"
       }
     ],
     "mainStats": {
@@ -86,7 +86,7 @@
         "Xingqiu",
         "Zhongli"
       ],
-      "note": "Unterbrechungsresistenz ist entscheidend für ihre N5-Kombo."
+      "note": "Unterbrechungsresistenz ist entscheidend for ihre N5-Kombo."
     },
     {
       "name": "Overvape",
@@ -96,7 +96,7 @@
         "Fischl",
         "Bennett"
       ],
-      "note": "Kombiniert Vaporize und Overload gegen Bosse."
+      "note": "Kombiniert Vaporize and Overload gegen Bosse."
     }
   ]
 }

@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Favonius Codex",
-      "note": "Best in Slot (löst ihren hohen ER-Bedarf)"
+      "note": "Best in Slot (löst ihren high ER-Bedarf)"
     },
     {
       "rank": 2,
       "name": "Thrilling Tales of Dragon Slayers (R5)",
-      "note": "Best in Slot für ATK-Hypercarries bei genug ER"
+      "note": "Best in Slot for ATK hypercarries when ER needs are met"
     },
     {
       "rank": 3,
       "name": "Prototype Amber (R5)",
-      "note": "Zusätzliche Heilung und Energie"
+      "note": "Extra healing and energy"
     }
   ],
   "artifacts": {
@@ -27,12 +27,12 @@
       {
         "rank": 1,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot als Support"
+        "note": "Best in Slot as a support"
       },
       {
         "rank": 2,
         "pieces": "4x Tenacity of the Millelith",
-        "note": "Gute Alternative mit Hold-Skill"
+        "note": "Good alternative using Hold Skill"
       }
     ],
     "mainStats": {
@@ -50,13 +50,13 @@
     "substats": [
       "Energy Recharge",
       "ATK%",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
     {
       "stat": "ATK",
-      "target": "1.800 – 2.200+ (skaliert Heilung)"
+      "target": "1,800 – 2,200+ (scales healing)"
     },
     {
       "stat": "Energy Recharge",
@@ -72,7 +72,7 @@
         "Kazuha",
         "Charlotte"
       ],
-      "note": "Sofortige Team-Vollheilung für maximale Furina-Fanfare-Stacks."
+      "note": "Burst party-wide healing helps stack Furina's Fanfare quickly."
     }
   ]
 }

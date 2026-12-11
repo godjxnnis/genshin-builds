@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Beacon of the Reed Sea",
-      "note": "Best in Slot für persönlichen Schaden"
+      "note": "Best in Slot for persönlichen DMG"
     },
     {
       "rank": 2,
       "name": "Favonius Greatsword",
-      "note": "Best in Slot als Support / Energie-Batterie"
+      "note": "Best in Slot as Support / energy-Batterie"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Mailed Flower (R5)",
-      "note": "Beste Option für Burgeon-Builds"
+      "note": "Beste Option for Burgeon-Builds"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Tenacity of the Millelith",
-        "note": "Best in Slot als Support"
+        "note": "Best in Slot as a support"
       },
       {
         "rank": 2,
         "pieces": "4x Emblem of Severed Fate",
-        "note": "Best in Slot als Burst DPS (ab C1/C2)"
+        "note": "Best in Slot as Burst DPS (ab C1/C2)"
       },
       {
         "rank": 3,
@@ -92,7 +92,7 @@
         "Kazuha",
         "Dehya"
       ],
-      "note": "Bietet Unterbrechungsresistenz und gelegentliche Vapes."
+      "note": "Bietet Unterbrechungsresistenz and gelegentliche Vapes."
     },
     {
       "name": "Ganyu Burn-Melt",
@@ -102,7 +102,7 @@
         "Bennett",
         "Dehya"
       ],
-      "note": "Hält Burning-Aura stabil für Ganyus Charged Shots."
+      "note": "Hält Burning-Aura stabil for Ganyus Charged Shots."
     }
   ]
 }

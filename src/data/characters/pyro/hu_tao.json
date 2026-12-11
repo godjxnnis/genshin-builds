@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Ballad of the Fjords (R5)",
-      "note": "Beste 4★ Option (Battle Pass)"
+      "note": "Best 4★ option (Battle Pass)"
     },
     {
       "rank": 4,
       "name": "Dragon's Bane (R5)",
-      "note": "Beste Gacha-4★-Option für Vaporize"
+      "note": "Beste Gacha-4★-Option for Vaporize"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Best in Slot in Teams mit Furina"
+        "note": "Best in Slot in Furina teams"
       },
       {
         "rank": 2,
         "pieces": "4x Crimson Witch of Flames",
-        "note": "Best in Slot ohne Furina"
+        "note": "Best in Slot without Furina"
       }
     ],
     "mainStats": {
@@ -91,7 +91,7 @@
         "Yelan",
         "Xianyun"
       ],
-      "note": "Plunge-Vaporize-Variante mit extrem hohem Gesamtschaden."
+      "note": "Plunge-Vaporize-Variante with extrem high Gesamtschaden."
     },
     {
       "name": "Classic Double Hydro",
@@ -101,7 +101,7 @@
         "Yelan",
         "Zhongli"
       ],
-      "note": "Sehr sicher dank Schild und starker Hydro-Applikation."
+      "note": "Sehr sicher dank shield and starker Hydro-Applikation."
     }
   ]
 }

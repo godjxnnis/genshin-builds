@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Thrilling Tales of Dragon Slayers (R5)",
-      "note": "Best in Slot für ATK-Hypercarries"
+      "note": "Best in Slot for ATK hypercarries"
     },
     {
       "rank": 2,
       "name": "Favonius Codex",
-      "note": "Für hohen Energiebedarf im Team"
+      "note": "Für high ER needs im Team"
     },
     {
       "rank": 3,
       "name": "Prototype Amber (R5)",
-      "note": "F2P-Option für zusätzliche Team-Heilung"
+      "note": "F2P-Option for zusätzliche Team-healing"
     }
   ],
   "artifacts": {
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot als Support"
+        "note": "Best in Slot as a support"
       },
       {
         "rank": 2,
@@ -52,7 +52,7 @@
     "substats": [
       "Energy Recharge",
       "HP%",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
@@ -74,7 +74,7 @@
         "Kazuha",
         "Layla"
       ],
-      "note": "Solide 4★-Hydro-Option für Freeze und Lunar-Reaktionen."
+      "note": "Solide 4★-Hydro-Option for Freeze and Lunar-Reaktionen."
     }
   ]
 }

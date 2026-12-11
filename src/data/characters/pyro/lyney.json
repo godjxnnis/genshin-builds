@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Scion of the Blazing Sun (R5)",
-      "note": "Beste 4★ Option (Battle Pass)"
+      "note": "Best 4★ option (Battle Pass)"
     },
     {
       "rank": 4,
@@ -85,7 +85,7 @@
         "Kazuha",
         "Zhongli"
       ],
-      "note": "Nutzt Lyneys Passive für maximalen Schaden gegen Pyro-betroffene Gegner."
+      "note": "Nutzt Lyneys Passive for maximalen DMG gegen Pyro-betroffene Gegner."
     },
     {
       "name": "Chevreuse Overload",
@@ -95,7 +95,7 @@
         "Chevreuse",
         "Bennett"
       ],
-      "note": "Starke Alternative mit RES-Shred durch Chevreuse."
+      "note": "Starke Alternative with RES-Shred durch Chevreuse."
     }
   ]
 }

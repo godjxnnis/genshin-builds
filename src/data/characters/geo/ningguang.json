@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Thrilling Tales of Dragon Slayers (R5) / Prototype Amber",
-      "note": "Für Navia- oder Geo-Support-Builds"
+      "note": "Für Navia- or Geo-Support-Builds"
     }
   ],
   "artifacts": {
@@ -27,12 +27,12 @@
       {
         "rank": 1,
         "pieces": "4x Nighttime Whispers in the Echoing Woods",
-        "note": "Best in Slot für persönlichen Schaden"
+        "note": "Best in Slot for persönlichen DMG"
       },
       {
         "rank": 2,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot als Support für Navia"
+        "note": "Best in Slot as Support for Navia"
       }
     ],
     "mainStats": {
@@ -80,7 +80,7 @@
         "Xiangling",
         "Bennett"
       ],
-      "note": "Gibt +12% Geo DMG durch den Jade Screen und erzeugt Geo-Partikel."
+      "note": "Gibt +12% Geo DMG durch den Jade Screen and erzeugt Geo-Partikel."
     }
   ]
 }

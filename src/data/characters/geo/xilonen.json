@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Peak Patrol Song",
-      "note": "Best in Slot (Signature, bis zu +25.6% All Elemental DMG für das Team)"
+      "note": "Best in Slot (Signature, bis zu +25.6% All Elemental DMG for das Team)"
     },
     {
       "rank": 2,
       "name": "Favonius Sword",
-      "note": "Beste 4★ Allround-Option (löst Energie für das ganze Team)"
+      "note": "Beste 4★ Allround-Option (löst energy for das ganze Team)"
     },
     {
       "rank": 3,
       "name": "Flute of Ezpitzal (R5)",
-      "note": "Beste F2P-Schmiedewaffe (DEF% für Heilung und Signature-Passiv)"
+      "note": "Beste F2P-Schmiedewaffe (DEF% for healing and Signature-Passiv)"
     },
     {
       "rank": 4,
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Scroll of the Hero of Cinder City",
-        "note": "Unangefochtener Best in Slot (+40% Elemental DMG)"
+        "note": "Undisputed Best in Slot (+40% Elemental DMG)"
       },
       {
         "rank": 2,
@@ -57,13 +57,13 @@
     "substats": [
       "Energy Recharge",
       "DEF%",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
     {
       "stat": "DEF",
-      "target": "2.800 – 3.400+ (3.200+ nötig für vollen Signature-Buff)"
+      "target": "2,800 – 3,400+ (3,200+ needed for full Signature buff)"
     },
     {
       "stat": "Energy Recharge",
@@ -79,7 +79,7 @@
         "Xilonen",
         "Bennett"
       ],
-      "note": "Funktioniert in jedem Team mit mindestens 2 Pyro/Hydro/Cryo/Electro-Charakteren."
+      "note": "Funktioniert in jedem Team with mindestens 2 Pyro/Hydro/Cryo/Electro-Charakteren."
     }
   ]
 }

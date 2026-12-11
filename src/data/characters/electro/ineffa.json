@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Ballad of the Fjords (R5) / Deathmatch (R5)",
-      "note": "Beste 4★ Battle-Pass-Optionen"
+      "note": "Best 4★ Battle Pass options"
     },
     {
       "rank": 4,
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Aubade of Morningstar and Moon",
-        "note": "Best in Slot für Off-Field Lunar-Charged-Schaden"
+        "note": "Best in Slot for Off-Field Lunar-Charged-DMG"
       },
       {
         "rank": 2,
@@ -63,7 +63,7 @@
   "endgameStats": [
     {
       "stat": "ATK",
-      "target": "2.000 – 2.400+ (skaliert Schild und Lunar-Charged-Passiv)"
+      "target": "2,000 – 2,400+ (scales shield and Lunar-Charged passive)"
     },
     {
       "stat": "CRIT Rate",
@@ -87,7 +87,7 @@
         "Columbina",
         "Sucrose"
       ],
-      "note": "Unverzichtbarer Partner für Flins und Lunar-Charged-Comps."
+      "note": "Unverzichtbarer Partner for Flins and Lunar-Charged-Comps."
     },
     {
       "name": "Neuvillette Lunar-Taser",
@@ -97,7 +97,7 @@
         "Ineffa",
         "Kazuha"
       ],
-      "note": "Bietet Schild, Off-Field-Schaden und Lunar-Charged-Reaktionen."
+      "note": "Bietet shield, Off-Field-DMG and Lunar-Charged-Reaktionen."
     }
   ]
 }

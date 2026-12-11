@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Elegy for the End",
-      "note": "Best in Slot für Team-Support"
+      "note": "Best in Slot for Team-Support"
     },
     {
       "rank": 2,
       "name": "Sacrificial Bow (R3–R5)",
-      "note": "Beste 4★ Option für doppelte Dendro-Applikation"
+      "note": "Best 4★ option for doppelte Dendro-Applikation"
     },
     {
       "rank": 3,
       "name": "Favonius Warbow",
-      "note": "Beste F2P-Option für Team-Energie"
+      "note": "Best F2P option for Team-energy"
     }
   ],
   "artifacts": {
@@ -50,7 +50,7 @@
     },
     "substats": [
       "Energy Recharge",
-      "CRIT Rate (für Favonius)",
+      "CRIT Rate (for Favonius)",
       "ATK%",
       "Elemental Mastery"
     ]
@@ -74,7 +74,7 @@
         "Sangonomiya Kokomi",
         "Collei"
       ],
-      "note": "Schnelle Frontloaded-Dendro-Applikation für maximale Bloom-Kerne."
+      "note": "Schnelle Frontloaded-Dendro-Applikation for maximale Bloom-Kerne."
     }
   ]
 }

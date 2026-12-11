@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "The First Great Magic / Hunter's Path",
-      "note": "Best in Slot (TFGM für Freeze, Hunter's Path für Melt)"
+      "note": "Best in Slot (TFGM for Freeze, Hunter's Path for Melt)"
     },
     {
       "rank": 2,
@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Scion of the Blazing Sun (R5)",
-      "note": "Beste 4★ Battle-Pass-Option"
+      "note": "Best 4★ Battle Pass option"
     },
     {
       "rank": 4,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Wanderer's Troupe",
-        "note": "Best in Slot für Melt"
+        "note": "Best in Slot for Melt"
       },
       {
         "rank": 2,
         "pieces": "4x Blizzard Strayer",
-        "note": "Best in Slot für Freeze"
+        "note": "Best in Slot for Freeze"
       }
     ],
     "mainStats": {
@@ -86,7 +86,7 @@
         "Bennett",
         "Dehya"
       ],
-      "note": "Höchster Single-Target-Schaden ohne nahe an Gegner stehen zu müssen."
+      "note": "Strong ranged damage without needing to stay right next to enemies."
     },
     {
       "name": "Morgana Freeze",

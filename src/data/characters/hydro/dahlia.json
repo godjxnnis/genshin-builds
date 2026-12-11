@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Favonius Sword",
-      "note": "Best in Slot für Team-Energie"
+      "note": "Best in Slot for team energy"
     },
     {
       "rank": 2,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot als Team-Buffer"
+        "note": "Best in Slot as Team-Buffer"
       },
       {
         "rank": 2,
         "pieces": "4x Song of Days Past",
-        "note": "Starke Alternative für Heilungs-Teams"
+        "note": "Starke Alternative for healings-Teams"
       }
     ],
     "mainStats": {
@@ -56,7 +56,7 @@
     "substats": [
       "Energy Recharge",
       "HP%",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
@@ -78,7 +78,7 @@
         "Furina",
         "Dahlia"
       ],
-      "note": "Unterstützt Cryo/Hydro-Teams mit Heilung und Hydro-Resonanz."
+      "note": "Unterstützt Cryo/Hydro-Teams with healing and Hydro-Resonanz."
     }
   ]
 }

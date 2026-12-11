@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Serpent Spine (R5)",
-      "note": "Beste 4★ Battle-Pass-Option"
+      "note": "Best 4★ Battle Pass option"
     },
     {
       "rank": 3,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Unangefochtener Best in Slot in Teams mit Furina"
+        "note": "Undisputed Best in Slot in Teams with Furina"
       },
       {
         "rank": 2,
         "pieces": "4x Husk of Opulent Dreams",
-        "note": "Best in Slot ohne Furina"
+        "note": "Best in Slot without Furina"
       }
     ],
     "mainStats": {
@@ -62,7 +62,7 @@
   "endgameStats": [
     {
       "stat": "DEF",
-      "target": "2.100 – 2.500+ (ab C6 skaliert Burst stark mit DEF)"
+      "target": "2,100 – 2,500+ (at C6+, Burst scales strongly with DEF)"
     },
     {
       "stat": "CRIT Rate",
@@ -74,7 +74,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "130% – 150% (Noelle erzeugt selbst keine Partikel)"
+      "target": "130% – 150% (Noelle generates no particles on her own)"
     }
   ],
   "teams": [
@@ -86,7 +86,7 @@
         "Yelan",
         "Xilonen"
       ],
-      "note": "Noelle heilt das gesamte Team während ihrer Angriffe und stackt Furina mühelos."
+      "note": "Noelle heilt das gesamte Team während ihrer Angriffe and stackt Furina mühelos."
     }
   ]
 }

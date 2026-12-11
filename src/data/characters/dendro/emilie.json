@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Deathmatch (R5)",
-      "note": "Beste 4★ Battle-Pass-Option"
+      "note": "Best 4★ Battle Pass option"
     },
     {
       "rank": 4,
       "name": "Missive Windspear (R5) / Tamayuratei no Ohanashi (R5)",
-      "note": "Beste F2P-Optionen"
+      "note": "Best F2P options"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Unfinished Reverie",
-        "note": "Unangefochtener Best in Slot (+50% DMG bei Burning)"
+        "note": "Undisputed Best in Slot (+50% DMG at Burning)"
       },
       {
         "rank": 2,
@@ -61,7 +61,7 @@
   "endgameStats": [
     {
       "stat": "ATK",
-      "target": "2.400+ (Cap für ihren Passiv-Bonus)"
+      "target": "2.400+ (Cap for ihren Passiv-Bonus)"
     },
     {
       "stat": "CRIT Rate",
@@ -85,7 +85,7 @@
         "Xiangling",
         "Bennett"
       ],
-      "note": "Liefert enormen Off-Field-Dendro-Schaden ohne auf Gegner-Wellen angewiesen zu sein."
+      "note": "Liefert enormen Off-Field-Dendro-DMG without auf Gegner-Wellen angewiesen zu sein."
     }
   ]
 }

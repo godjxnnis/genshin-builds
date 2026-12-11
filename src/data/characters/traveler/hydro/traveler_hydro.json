@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Favonius Sword",
-      "note": "Unangefochtener Best in Slot"
+      "note": "Undisputed Best in Slot"
     },
     {
       "rank": 2,
@@ -39,7 +39,7 @@
     },
     "substats": [
       "Energy Recharge",
-      "CRIT Rate (für Favonius)",
+      "CRIT Rate (for Favonius)",
       "HP%"
     ]
   },
@@ -62,7 +62,7 @@
         "Kazuha",
         "Layla"
       ],
-      "note": "Erzeugt Sourcewater Droplets, die Neuvillette für schnelle Charged Attacks absorbieren kann."
+      "note": "Erzeugt Sourcewater Droplets, die Neuvillette for schnelle Charged Attacks absorbieren kann."
     }
   ]
 }

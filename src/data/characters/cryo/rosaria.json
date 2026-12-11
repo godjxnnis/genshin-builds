@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Staff of the Scarlet Sands",
-      "note": "Best in Slot für Reverse-Melt-Sub-DPS"
+      "note": "Best in Slot for Reverse Melt sub-DPS"
     },
     {
       "rank": 2,
       "name": "Favonius Lance",
-      "note": "Best in Slot für Freeze- & Energy-Support"
+      "note": "Best in Slot for Freeze and energy support"
     },
     {
       "rank": 3,
       "name": "The Catch (R5)",
-      "note": "Beste F2P-Option für Burst-Schaden"
+      "note": "Best F2P option for Burst DMG"
     },
     {
       "rank": 4,
       "name": "Deathmatch (R5)",
-      "note": "Maximiert ihren CRIT-Rate-Buff für das Team"
+      "note": "Maximizes her CRIT Rate buff for the team"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Emblem of Severed Fate",
-        "note": "Best in Slot für Schaden"
+        "note": "Best in Slot for DMG"
       },
       {
         "rank": 2,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot als Support in Freeze/Eula-Teams"
+        "note": "Best in Slot as a support in Freeze / Eula teams"
       }
     ],
     "mainStats": {
@@ -63,7 +63,7 @@
   "endgameStats": [
     {
       "stat": "CRIT Rate",
-      "target": "75% – 88% (teilt bis zu 15% ihrer CRIT Rate mit dem Team)"
+      "target": "75% – 88% (shares up to 15% CRIT Rate with the team)"
     },
     {
       "stat": "CRIT DMG",
@@ -83,7 +83,7 @@
         "Xiangling",
         "Bennett"
       ],
-      "note": "Extrem starkes und günstiges Quickswap-Melt-Team."
+      "note": "Accessible quickswap Reverse Melt setup."
     }
   ]
 }

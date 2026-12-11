@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Favonius Sword",
-      "note": "Beste Allround-Option bei hohem Energiebedarf"
+      "note": "Best all-around option under high ER needs"
     },
     {
       "rank": 4,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Viridescent Venerer",
-        "note": "Unangefochtener Best in Slot (-40% Elemental RES)"
+        "note": "Undisputed Best in Slot (-40% Elemental RES)"
       },
       {
         "rank": 2,
         "pieces": "4x Instructor",
-        "note": "Nischen-Option für reine Reaktions-Teams"
+        "note": "Nischen-Option for reine Reaktions-Teams"
       }
     ],
     "mainStats": {
@@ -55,13 +55,13 @@
     "substats": [
       "Energy Recharge",
       "Elemental Mastery",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
     {
       "stat": "Elemental Mastery",
-      "target": "900 – 1.050+ (gibt +36% bis +42% Elemental DMG Bonus)"
+      "target": "900 – 1,050+ (grants +36% to +42% Elemental DMG Bonus)"
     },
     {
       "stat": "Energy Recharge",
@@ -77,7 +77,7 @@
         "Kazuha",
         "Xilonen"
       ],
-      "note": "Einer der wertvollsten Supports für jedes Pyro/Hydro/Cryo/Electro-Team."
+      "note": "One of the most valuable supports for Pyro, Hydro, Cryo, and Electro teams."
     }
   ]
 }

@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "The Black Sword (R5)",
-      "note": "Beste 4★ Option (Battle Pass)"
+      "note": "Best 4★ option (Battle Pass)"
     },
     {
       "rank": 4,
       "name": "Kagotsurube Isshin / Amenoma Kageuchi",
-      "note": "Beste F2P-Optionen"
+      "note": "Best F2P options"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Echoes of an Offering",
-        "note": "Best in Slot bei niedrigem Ping (<60ms)"
+        "note": "Best in Slot at niedrigem Ping (<60ms)"
       },
       {
         "rank": 3,
@@ -91,7 +91,7 @@
         "Kuki Shinobu",
         "Yelan"
       ],
-      "note": "Extrem einsteigerfreundlich und verlässlich."
+      "note": "Extrem einsteigerfreundlich and verlässlich."
     },
     {
       "name": "Ayato Soup",
@@ -101,7 +101,7 @@
         "Bennett",
         "Kazuha"
       ],
-      "note": "Starker AoE-Schaden durch überlagerte Reaktionen."
+      "note": "Starker AoE-DMG durch überlagerte Reaktionen."
     }
   ]
 }

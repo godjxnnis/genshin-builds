@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Favonius Sword",
-      "note": "Best in Slot für Team-Energie"
+      "note": "Best in Slot for team energy"
     },
     {
       "rank": 2,
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Scroll of the Hero of Cinder City",
-        "note": "Unangefochtener Best in Slot (+40% Elemental DMG)"
+        "note": "Undisputed Best in Slot (+40% Elemental DMG)"
       },
       {
         "rank": 2,
@@ -51,7 +51,7 @@
     },
     "substats": [
       "Energy Recharge",
-      "CRIT Rate (für Favonius)",
+      "CRIT Rate (for Favonius)",
       "ATK%",
       "Elemental Mastery"
     ]
@@ -75,7 +75,7 @@
         "Xilonen",
         "Nahida"
       ],
-      "note": "Kostenlose Alternative zu Mavuika für Off-Field-Pyro und Cinder City."
+      "note": "Kostenlose Alternative zu Mavuika for Off-Field-Pyro and Cinder City."
     }
   ]
 }

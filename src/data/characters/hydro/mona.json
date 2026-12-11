@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Thrilling Tales of Dragon Slayers (R5)",
-      "note": "Best in Slot für Hypercarry- und Freeze-Buffs"
+      "note": "Best in Slot for Hypercarry- and Freeze-Buffs"
     },
     {
       "rank": 2,
       "name": "Favonius Codex",
-      "note": "Beste Option für hohe Energie-Anforderungen"
+      "note": "Beste Option for hohe energy-Anforderungen"
     },
     {
       "rank": 3,
       "name": "Prototype Amber (R5)",
-      "note": "Macht Mona zum Heiler in Furina- oder Freeze-Teams"
+      "note": "Macht Mona zum Heiler in Furina- or Freeze-Teams"
     },
     {
       "rank": 4,
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot als Support"
+        "note": "Best in Slot as a support"
       },
       {
         "rank": 2,
@@ -60,7 +60,7 @@
     },
     "substats": [
       "Energy Recharge",
-      "CRIT Rate (für Favonius)",
+      "CRIT Rate (for Favonius)",
       "CRIT DMG",
       "ATK%"
     ]
@@ -68,7 +68,7 @@
   "endgameStats": [
     {
       "stat": "Energy Recharge",
-      "target": "220% – 260%+ (als Solo-Hydro-Support)"
+      "target": "220% – 260%+ (as solo Hydro support)"
     },
     {
       "stat": "CRIT Rate",

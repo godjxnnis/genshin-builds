@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Elegy for the End",
-      "note": "Best in Slot für Team-Buffs"
+      "note": "Best in Slot for team buffs"
     },
     {
       "rank": 2,
@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "The Stringless (R5)",
-      "note": "Für Melt-Sub-DPS-Schaden"
+      "note": "Für Melt-Sub-DPS-DMG"
     }
   ],
   "artifacts": {
@@ -27,12 +27,12 @@
       {
         "rank": 1,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot als Support"
+        "note": "Best in Slot as a support"
       },
       {
         "rank": 2,
         "pieces": "4x Emblem of Severed Fate",
-        "note": "Für persönlichen Sub-DPS-Schaden"
+        "note": "Für persönlichen Sub-DPS-DMG"
       }
     ],
     "mainStats": {
@@ -77,7 +77,7 @@
         "Furina",
         "Escoffier"
       ],
-      "note": "Solider Cryo-Sub-DPS und Partikel-Generator."
+      "note": "Reliable Cryo sub-DPS and energy particle generator."
     }
   ]
 }

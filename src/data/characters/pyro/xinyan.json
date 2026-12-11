@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Redhorn Stonethresher",
-      "note": "Best in Slot für CRIT DMG und DEF-Skalierung"
+      "note": "Best in Slot for CRIT DMG and DEF-Skalierung"
     },
     {
       "rank": 2,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Favonius Greatsword / Sacrificial Greatsword",
-      "note": "Für Support/Schild-Builds"
+      "note": "Für Support/shield-Builds"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "2x Pale Flame + 2x Bloodstained Chivalry",
-        "note": "Best in Slot für Physical Burst DPS"
+        "note": "Best in Slot for Physical Burst DPS"
       },
       {
         "rank": 2,
         "pieces": "4x Tenacity of the Millelith",
-        "note": "Für reinen Schild-Support"
+        "note": "Für reinen shield-Support"
       }
     ],
     "mainStats": {
@@ -68,7 +68,7 @@
     },
     {
       "stat": "CRIT DMG",
-      "target": "180% – 220%+ (C2 gibt 100% Burst-CRIT-Rate)"
+      "target": "180% – 220%+ (C2 grants 100% Burst CRIT Rate)"
     },
     {
       "stat": "Energy Recharge",
@@ -84,7 +84,7 @@
         "Rosaria",
         "Bennett"
       ],
-      "note": "Nutzt Superconduct und C2-Burst-Crit."
+      "note": "Nutzt Superconduct and C2-Burst-Crit."
     }
   ]
 }

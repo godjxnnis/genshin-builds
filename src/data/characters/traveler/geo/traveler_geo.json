@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Favonius Sword",
-      "note": "Best in Slot als Batterie"
+      "note": "Best in Slot as Batterie"
     },
     {
       "rank": 2,
       "name": "Primordial Jade Cutter / Mistsplitter Reforged",
-      "note": "Für Quickswap-Sub-DPS-Schaden"
+      "note": "Für Quickswap-Sub-DPS-DMG"
     },
     {
       "rank": 3,
       "name": "Harbinger of Dawn (R5)",
-      "note": "Beste F2P-Option für Schaden"
+      "note": "Best F2P option for DMG"
     }
   ],
   "artifacts": {
@@ -27,12 +27,12 @@
       {
         "rank": 1,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot als Support"
+        "note": "Best in Slot as a support"
       },
       {
         "rank": 2,
         "pieces": "4x Emblem of Severed Fate",
-        "note": "Für persönlichen Schaden"
+        "note": "Für persönlichen DMG"
       }
     ],
     "mainStats": {
@@ -73,7 +73,7 @@
         "Xiangling",
         "Bennett"
       ],
-      "note": "Gibt +10% CRIT Rate im Burst-Feld und erzeugt viele Geo-Partikel."
+      "note": "Gibt +10% CRIT Rate im Burst-Feld and erzeugt viele Geo-Partikel."
     }
   ]
 }

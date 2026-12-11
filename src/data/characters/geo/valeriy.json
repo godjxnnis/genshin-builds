@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Favonius Greatsword",
-      "note": "Best in Slot für Team-Energie"
+      "note": "Best in Slot for team energy"
     },
     {
       "rank": 2,
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Husk of Opulent Dreams",
-        "note": "Best in Slot für DEF-Skalierung"
+        "note": "Best in Slot for DEF-Skalierung"
       },
       {
         "rank": 2,
@@ -74,7 +74,7 @@
         "Furina",
         "Bennett"
       ],
-      "note": "Solide 4★-Geo-Option für Kristallisation und Schutz."
+      "note": "Solide 4★-Geo-Option for Kristallisation and Schutz."
     }
   ]
 }

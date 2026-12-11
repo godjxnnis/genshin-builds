@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Favonius Greatsword",
-      "note": "Best in Slot für Support und Energie"
+      "note": "Best in Slot for Support and energy"
     },
     {
       "rank": 2,
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Noblesse Oblige",
-        "note": "Best in Slot als Support"
+        "note": "Best in Slot as a support"
       },
       {
         "rank": 2,
@@ -51,7 +51,7 @@
     "substats": [
       "Energy Recharge",
       "HP%",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [

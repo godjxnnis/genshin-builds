@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "A Thousand Floating Dreams / Kagura's Verity",
-      "note": "Starke 5★ Alternativen"
+      "note": "Strong 5★ alternatives"
     },
     {
       "rank": 3,
@@ -65,7 +65,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "65% – 70% (mit Night of the Sky's Unveiling)"
+      "target": "65% – 70% (with Night of the Sky's Unveiling)"
     },
     {
       "stat": "CRIT DMG",
@@ -81,7 +81,7 @@
         "Columbina",
         "Nahida"
       ],
-      "note": "Verbraucht Verdant Dew für extrem starke Lunar-Bloom-Treffer."
+      "note": "Verbraucht Verdant Dew for extrem starke Lunar-Bloom-Treffer."
     }
   ]
 }

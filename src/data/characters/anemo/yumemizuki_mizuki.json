@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Magic Guide (R5) / Hakushin Ring (R5)",
-      "note": "Beste F2P-Optionen (Hakushin in Taser)"
+      "note": "Best F2P options (Hakushin Ring in Taser)"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Viridescent Venerer",
-        "note": "Unangefochtener Best in Slot"
+        "note": "Undisputed Best in Slot"
       }
     ],
     "mainStats": {
@@ -54,7 +54,7 @@
   "endgameStats": [
     {
       "stat": "Level",
-      "target": "90/90 (zwingend für Swirl-Schaden)"
+      "target": "90/90 (crucial for Swirl DMG)"
     },
     {
       "stat": "Elemental Mastery",
@@ -74,7 +74,7 @@
         "Fischl",
         "Ororon"
       ],
-      "note": "Bufft Swirl-Schaden des gesamten Teams und heilt während des Schwebens."
+      "note": "Buffs teamwide Swirl DMG and heals while floating."
     }
   ]
 }

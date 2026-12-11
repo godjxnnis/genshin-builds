@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Favonius Sword",
-      "note": "Unangefochtener Best in Slot (löst hohen ER-Bedarf)"
+      "note": "Undisputed Best in Slot (löst high ER-Bedarf)"
     },
     {
       "rank": 2,
       "name": "Sacrificial Sword",
-      "note": "Für doppelten Skill und mehr Partikel"
+      "note": "For extra Skill charge and more particles"
     },
     {
       "rank": 3,
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Deepwood Memories",
-        "note": "Unangefochtener Best in Slot"
+        "note": "Undisputed Best in Slot"
       }
     ],
     "mainStats": {
@@ -43,7 +43,7 @@
     },
     "substats": [
       "Energy Recharge",
-      "CRIT Rate (für Favonius)",
+      "CRIT Rate (for Favonius)",
       "Elemental Mastery"
     ]
   },
@@ -66,7 +66,7 @@
         "Collei",
         "Barbara"
       ],
-      "note": "Stärkste Traveler-Variante für Dendro-Teams ohne Nahida."
+      "note": "Stärkste Traveler-Variante for Dendro-Teams without Nahida."
     }
   ]
 }

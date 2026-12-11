@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Mailed Flower (R5) / Forest Regalia (R5)",
-      "note": "Beste F2P/Event-Optionen für EM und Energie"
+      "note": "Beste F2P/Event-Optionen for EM and energy"
     }
   ],
   "artifacts": {
@@ -22,7 +22,7 @@
       {
         "rank": 1,
         "pieces": "4x Deepwood Memories",
-        "note": "Best in Slot als Solo-Dendro"
+        "note": "Best in Slot as Solo-Dendro"
       },
       {
         "rank": 2,
@@ -46,7 +46,7 @@
     "substats": [
       "Energy Recharge",
       "Elemental Mastery",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [

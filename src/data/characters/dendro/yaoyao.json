@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Favonius Lance",
-      "note": "Best in Slot für Team-Energie"
+      "note": "Best in Slot for team energy"
     },
     {
       "rank": 2,
       "name": "Dialogues of the Desert Sages (R5)",
-      "note": "Beste Event-Heiler-Waffe (HP% + Energie)"
+      "note": "Beste Event-Heiler-Waffe (HP% + energy)"
     },
     {
       "rank": 3,
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Deepwood Memories",
-        "note": "Best in Slot als alleiniger Dendro-Support"
+        "note": "Best in Slot as alleiniger Dendro-Support"
       },
       {
         "rank": 2,
@@ -56,7 +56,7 @@
     "substats": [
       "HP%",
       "Energy Recharge",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
@@ -78,7 +78,7 @@
         "Yaoyao",
         "Kazuha"
       ],
-      "note": "Komfortable 4★-Heiler-Option für Aggravate."
+      "note": "Komfortable 4★-Heiler-Option for Aggravate."
     }
   ]
 }

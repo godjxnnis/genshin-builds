@@ -14,12 +14,12 @@
     {
       "rank": 2,
       "name": "A Thousand Floating Dreams / Skyward Atlas",
-      "note": "Starke 5★ Alternativen"
+      "note": "Strong 5★ alternatives"
     },
     {
       "rank": 3,
       "name": "The Widsith (R5)",
-      "note": "Beste 4★ Option"
+      "note": "Best 4★ option"
     },
     {
       "rank": 4,
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Golden Troupe",
-        "note": "Best in Slot als Off-Field Sub-DPS"
+        "note": "Best in Slot as Off-Field Sub-DPS"
       },
       {
         "rank": 2,
         "pieces": "4x Gilded Dreams",
-        "note": "Best in Slot als On-Field Aggravate Driver"
+        "note": "Best in Slot as On-Field Aggravate Driver"
       }
     ],
     "mainStats": {
@@ -79,7 +79,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "110% – 145% (je nachdem ob Burst jede Rotation genutzt wird)"
+      "target": "110% – 145% (depending on whether Burst is cast every rotation)"
     }
   ],
   "teams": [
@@ -91,7 +91,7 @@
         "Nahida",
         "Zhongli"
       ],
-      "note": "Perfekte Cooldown-Abstimmung für schnelles Quickswap-Gameplay."
+      "note": "Perfekte Cooldown-Abstimmung for schnelles Quickswap-Gameplay."
     },
     {
       "name": "Yae Aggravate",
@@ -101,7 +101,7 @@
         "Nahida",
         "Kazuha"
       ],
-      "note": "Extremer Einzelziel- und Multi-Target-Schaden."
+      "note": "Extremer Einzelziel- and Multi-Target-DMG."
     }
   ]
 }

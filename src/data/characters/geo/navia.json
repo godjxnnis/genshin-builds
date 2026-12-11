@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Serpent Spine (R5)",
-      "note": "Beste 4★ Battle-Pass-Option (nahe an 5★-Waffen)"
+      "note": "Best 4★ Battle Pass option (nahe an 5★-Waffen)"
     },
     {
       "rank": 4,
       "name": "Ultimate Overlord's Mega Magic Sword (R5) / Tidal Shadow (R5)",
-      "note": "Beste F2P-Optionen"
+      "note": "Best F2P options"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Nighttime Whispers in the Echoing Woods",
-        "note": "Unangefochtener Best in Slot (+50% Geo DMG)"
+        "note": "Undisputed Best in Slot (+50% Geo DMG)"
       },
       {
         "rank": 2,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Sehr stark in Teams mit Furina"
+        "note": "Sehr stark in Teams with Furina"
       }
     ],
     "mainStats": {
@@ -65,7 +65,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "75% – 85%+ (kritisch für den Skill-Schuss)"
+      "target": "75% – 85%+ (crucial for the Skill shot)"
     },
     {
       "stat": "CRIT DMG",
@@ -85,7 +85,7 @@
         "Furina",
         "Bennett"
       ],
-      "note": "Xilonen liefert Geo-Resonanz, Cinder City, Heilung und Kristalle."
+      "note": "Xilonen liefert Geo-Resonanz, Cinder City, healing and Kristalle."
     }
   ]
 }

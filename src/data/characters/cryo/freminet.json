@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Beacon of the Reed Sea / Song of Broken Pines",
-      "note": "Beste 5★ Optionen"
+      "note": "Best 5★ optionen"
     },
     {
       "rank": 2,
       "name": "Serpent Spine (R5)",
-      "note": "Beste 4★ Option (Battle Pass)"
+      "note": "Best 4★ option (Battle Pass)"
     },
     {
       "rank": 3,
@@ -27,12 +27,12 @@
       {
         "rank": 1,
         "pieces": "4x Pale Flame",
-        "note": "Best in Slot für Physical Pers-Timer-Builds"
+        "note": "Best in Slot for Physical build"
       },
       {
         "rank": 2,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Best in Slot mit Furina"
+        "note": "Best in Slot with Furina"
       }
     ],
     "mainStats": {
@@ -80,7 +80,7 @@
         "Fischl",
         "Mika"
       ],
-      "note": "Aktiviert Shatter für Freminets +40% DMG-Passiv."
+      "note": "Triggers Shatter to support Freminet's DMG bonuses."
     }
   ]
 }

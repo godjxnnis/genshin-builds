@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Prototype Amber (R5)",
-      "note": "Best in Slot für fast alle Teams (HP% + Energie + Team-Heal)"
+      "note": "Best in Slot for fast alle Teams (HP% + energy + Team-Heal)"
     },
     {
       "rank": 2,
@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Favonius Codex",
-      "note": "Für zusätzlichen Team-Energie-Support"
+      "note": "Für zusätzlichen Team-energy-Support"
     },
     {
       "rank": 4,
       "name": "Thrilling Tales of Dragon Slayers (R5)",
-      "note": "Für ATK-Carries bei sehr hohem ER aus Substats"
+      "note": "Für ATK-Carries at sehr high ER aus Substats"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Song of Days Past / 4x Ocean-Hued Clam",
-        "note": "Best in Slot in Furina-Teams"
+        "note": "Best in Slot in Furina teams"
       }
     ],
     "mainStats": {
@@ -62,7 +62,7 @@
   "endgameStats": [
     {
       "stat": "HP",
-      "target": "45.000 – 50.000 (Cap für seinen Reaktions-Buff)"
+      "target": "45.000 – 50.000 (Cap for seinen Reaktions-Buff)"
     },
     {
       "stat": "Energy Recharge",
@@ -78,7 +78,7 @@
         "Nahida",
         "Baizhu"
       ],
-      "note": "Deckt Team-Heilung, Dendro-Resonanz und Unterbrechungsresistenz ab."
+      "note": "Deckt Team-healing, Dendro-Resonanz and Unterbrechungsresistenz ab."
     }
   ]
 }

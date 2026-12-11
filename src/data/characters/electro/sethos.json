@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Hunter's Path",
-      "note": "Best in Slot (Signature für EM-Charged-Attacks)"
+      "note": "Best in Slot (Signature for EM-Charged-Attacks)"
     },
     {
       "rank": 2,
       "name": "The First Great Magic / Aqua Simulacra",
-      "note": "Starke 5★ Alternativen"
+      "note": "Strong 5★ alternatives"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Scion of the Blazing Sun (R5)",
-      "note": "Beste 4★ Battle-Pass-Option"
+      "note": "Best 4★ Battle Pass option"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Wanderer's Troupe",
-        "note": "Best in Slot (funktioniert für Charged Shots und Burst-Shots)"
+        "note": "Best in Slot (funktioniert for Charged Shots and Burst-Shots)"
       },
       {
         "rank": 2,
@@ -86,7 +86,7 @@
         "Nahida",
         "Kazuha"
       ],
-      "note": "Extrem starker 4★-Carry mit hohen Aggravate-Zahlen."
+      "note": "Extrem starker 4★-Carry with high Aggravate-Zahlen."
     }
   ]
 }

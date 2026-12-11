@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "The Black Sword (R5)",
-      "note": "Beste 4★ Battle-Pass-Option"
+      "note": "Best 4★ Battle Pass option"
     },
     {
       "rank": 4,
       "name": "Finale of the Deep (R5) / Calamity of Eshu (R5)",
-      "note": "Beste F2P-Optionen (Bond of Life Synergie)"
+      "note": "Best F2P options (Bond of Life Synergie)"
     }
   ],
   "artifacts": {
@@ -37,7 +37,7 @@
       {
         "rank": 2,
         "pieces": "4x Thundering Fury",
-        "note": "Sehr stark in Aggravate für verkürzte Cooldowns"
+        "note": "Sehr stark in Aggravate for verkürzte Cooldowns"
       },
       {
         "rank": 3,
@@ -70,7 +70,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "65% – 80% (bekommt +20% CRIT Rate aus eigenem Passiv)"
+      "target": "65% – 80% (gains +20% CRIT Rate from passive)"
     },
     {
       "stat": "CRIT DMG",
@@ -100,7 +100,7 @@
         "Chevreuse",
         "Mavuika"
       ],
-      "note": "Starke Alternative ohne Dendro."
+      "note": "Starke Alternative without Dendro."
     }
   ]
 }

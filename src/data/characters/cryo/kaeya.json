@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Mistsplitter Reforged / Primordial Jade Cutter",
-      "note": "Beste 5★ Optionen"
+      "note": "Best 5★ optionen"
     },
     {
       "rank": 2,
       "name": "Favonius Sword",
-      "note": "Best in Slot als Cryo-Batterie"
+      "note": "Best in Slot as a Cryo battery"
     },
     {
       "rank": 3,
       "name": "Wolf-Fang (R5)",
-      "note": "Beste 4★ Battle-Pass-Option für Sub-DPS"
+      "note": "Best 4★ Battle Pass option for sub-DPS"
     },
     {
       "rank": 4,
       "name": "Lion's Roar (R5) / Amenoma Kageuchi",
-      "note": "Starke 4★ Alternativen (Lion's Roar in Melt)"
+      "note": "Strong 4★ alternatives (Lion's Roar in Melt)"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Emblem of Severed Fate",
-        "note": "Best in Slot für Reverse-Melt und allgemeinen Sub-DPS"
+        "note": "Best in Slot for Reverse Melt and general sub-DPS"
       },
       {
         "rank": 2,
         "pieces": "4x Blizzard Strayer",
-        "note": "Best in Slot in Freeze-Teams"
+        "note": "Best in Slot in Freeze teams"
       },
       {
         "rank": 3,
@@ -93,7 +93,7 @@
         "Xiangling",
         "Bennett"
       ],
-      "note": "Kaeyas Burst hat kein ICD und schmilzt zuverlässig."
+      "note": "Kaeya's Burst applies Cryo consistently for Reverse Melt setups."
     }
   ]
 }

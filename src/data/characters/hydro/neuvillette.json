@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Sacrificial Jade (R5)",
-      "note": "Beste 4★ Option (Battle Pass, nahe an Signature)"
+      "note": "Best 4★ option (Battle Pass, nahe an Signature)"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Prototype Amber (R5)",
-      "note": "Beste F2P-Option (HP%, Heilung und Energie)"
+      "note": "Best F2P option (HP%, healing and energy)"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Unangefochtener Best in Slot (+36% CRIT Rate)"
+        "note": "Undisputed Best in Slot (+36% CRIT Rate)"
       },
       {
         "rank": 2,
@@ -63,7 +63,7 @@
   "endgameStats": [
     {
       "stat": "HP",
-      "target": "36.000 – 42.000+ (mit Hydro-Resonanz)"
+      "target": "36,000 – 42,000+ (with Hydro resonance)"
     },
     {
       "stat": "CRIT Rate",
@@ -87,7 +87,7 @@
         "Kazuha",
         "Xilonen"
       ],
-      "note": "Eines der stärksten und komfortabelsten Teams im Spiel."
+      "note": "Eines der stärksten and komfortabelsten Teams im Spiel."
     },
     {
       "name": "F2P Electro-Charged",
@@ -97,7 +97,7 @@
         "Sucrose",
         "Layla"
       ],
-      "note": "Sehr stark auch ohne weitere 5★-Charaktere."
+      "note": "Sehr stark auch without weitere 5★-Charaktere."
     }
   ]
 }

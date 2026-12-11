@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Hakushin Ring (R5)",
-      "note": "Beste F2P-Option für Electro-Charged/Taser"
+      "note": "Best F2P option for Electro-Charged / Taser"
     }
   ],
   "artifacts": {
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Viridescent Venerer",
-        "note": "Best in Slot als Anemo-Driver"
+        "note": "Best in Slot as an Anemo driver"
       },
       {
         "rank": 2,
@@ -74,7 +74,7 @@
         "Ororon",
         "Fischl"
       ],
-      "note": "Bufft Swirl- und Electro-Charged-Schaden basierend auf Nightsoul-Punkten."
+      "note": "Buffs Swirl and Electro-Charged DMG based on Nightsoul points."
     }
   ]
 }

@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Key of Khaj-Nisut",
-      "note": "Best in Slot (einziges 5★ HP%-Schwert für maximalen Schild)"
+      "note": "Best in Slot (only 5★ HP% sword for max shield)"
     },
     {
       "rank": 2,
@@ -19,7 +19,7 @@
     {
       "rank": 3,
       "name": "Favonius Sword",
-      "note": "Beste Allround-Option für Team-Energie"
+      "note": "Best all-around option for team energy"
     }
   ],
   "artifacts": {
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Tenacity of the Millelith",
-        "note": "Unangefochtener Best in Slot (100% Uptime durch Shooting Stars)"
+        "note": "Undisputed Best in Slot (100% uptime via Shooting Stars)"
       },
       {
         "rank": 2,
@@ -51,7 +51,7 @@
       "HP%",
       "Flat HP",
       "Energy Recharge",
-      "CRIT Rate (für Favonius)"
+      "CRIT Rate (for Favonius)"
     ]
   },
   "endgameStats": [
@@ -73,7 +73,7 @@
         "Bennett",
         "Layla"
       ],
-      "note": "Zweitstärkster Schild im Spiel nach Zhongli + Cryo-CRIT-Buff."
+      "note": "Strong Cryo shield alongside CRIT support."
     }
   ]
 }

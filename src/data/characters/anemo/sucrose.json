@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Sacrificial Fragments (R3–R5)",
-      "note": "Best in Slot (EM + zusätzlicher Skill-Charge)"
+      "note": "Best in Slot (EM + extra Skill charge)"
     },
     {
       "rank": 2,
       "name": "Thrilling Tales of Dragon Slayers (R5)",
-      "note": "Best in Slot für ATK-Hypercarries"
+      "note": "Best in Slot for ATK hypercarries"
     },
     {
       "rank": 3,
       "name": "Hakushin Ring (R5)",
-      "note": "Sehr stark in Taser- und Aggravate-Teams"
+      "note": "Very strong in Taser and Aggravate teams"
     }
   ],
   "artifacts": {
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Viridescent Venerer",
-        "note": "Unangefochtener Best in Slot"
+        "note": "Undisputed Best in Slot"
       }
     ],
     "mainStats": {
@@ -49,7 +49,7 @@
   "endgameStats": [
     {
       "stat": "Level",
-      "target": "90/90 (wichtig für Swirl-Schaden)"
+      "target": "90/90 (important for Swirl DMG)"
     },
     {
       "stat": "Elemental Mastery",
@@ -69,7 +69,7 @@
         "Columbina",
         "Sucrose"
       ],
-      "note": "Teilt über 200 EM mit dem gesamten Team."
+      "note": "Shares 200+ EM with the entire team."
     }
   ]
 }

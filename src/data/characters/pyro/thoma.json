@@ -9,22 +9,22 @@
     {
       "rank": 1,
       "name": "Kitain Cross Spear (R5)",
-      "note": "Best in Slot für Burgeon (EM + Energie)"
+      "note": "Best in Slot for Burgeon (EM + energy)"
     },
     {
       "rank": 2,
       "name": "Favonius Lance",
-      "note": "Best in Slot für Shield-Support"
+      "note": "Best in Slot for Shield-Support"
     },
     {
       "rank": 3,
       "name": "Dragon's Bane (R5)",
-      "note": "Maximaler EM-Wert für Burgeon bei hohem ER-Roll"
+      "note": "Maximaler EM-Wert for Burgeon at high ER-Roll"
     },
     {
       "rank": 4,
       "name": "Rightful Reward / Black Tassel",
-      "note": "Für reine HP-Schild-Builds"
+      "note": "Für reine HP-shield-Builds"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Flower of Paradise Lost",
-        "note": "Best in Slot für Burgeon"
+        "note": "Best in Slot for Burgeon"
       },
       {
         "rank": 2,
@@ -42,7 +42,7 @@
       {
         "rank": 3,
         "pieces": "4x Noblesse Oblige / 2pc Emblem + 2pc Tenacity",
-        "note": "Für Schild-Support"
+        "note": "Für shield-Support"
       }
     ],
     "mainStats": {
@@ -76,7 +76,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "180% – 220% (160%+ mit C4)"
+      "target": "180% – 220% (160%+ with C4)"
     }
   ],
   "teams": [
@@ -88,7 +88,7 @@
         "Thoma",
         "Baizhu"
       ],
-      "note": "Starker AoE-Dendro-Teamschaden mit integriertem Schild."
+      "note": "Starker AoE-Dendro-Teamschaden with integriertem shield."
     },
     {
       "name": "Wanderer Hypercarry",
@@ -98,7 +98,7 @@
         "Bennett",
         "Thoma"
       ],
-      "note": "Aktiviert Pyro-Resonanz und schützt Wanderer in der Luft."
+      "note": "Aktiviert Pyro-Resonanz and schützt Wanderer in der Luft."
     }
   ]
 }

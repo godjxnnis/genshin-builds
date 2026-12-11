@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "The Black Sword (R5)",
-      "note": "Beste 4★ Option (Battle Pass)"
+      "note": "Best 4★ option (Battle Pass)"
     },
     {
       "rank": 4,
       "name": "Finale of the Deep (R5) / Calamity of Eshu (R5)",
-      "note": "Beste F2P-Optionen (Calamity mit Schild)"
+      "note": "Best F2P options (Calamity with a shield)"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Finale of the Deep Galleries",
-        "note": "Best in Slot für Normal-Attack- & Burst-Schaden"
+        "note": "Best in Slot for Normal Attack and Burst DMG"
       },
       {
         "rank": 2,
         "pieces": "4x Marechaussee Hunter",
-        "note": "Nahezu gleichwertig in Teams mit Furina"
+        "note": "Nearly equal in Furina teams"
       }
     ],
     "mainStats": {
@@ -65,7 +65,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "75% – 85% (55–64% mit MH)"
+      "target": "75% – 85% (55% – 64% with Marechaussee Hunter)"
     },
     {
       "stat": "CRIT DMG",
@@ -73,7 +73,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "0% (nutzt Serpent's Subtlety statt Energie)"
+      "target": "0% (uses Serpent's Subtlety instead of Energy)"
     }
   ],
   "teams": [
@@ -85,7 +85,7 @@
         "Furina",
         "Shenhe"
       ],
-      "note": "Reines Cryo/Hydro-Team für maximale Passiv-Stacks."
+      "note": "Cryo/Hydro core focused on maximizing passive stacks."
     },
     {
       "name": "Skirk Shielded F2P",
@@ -95,7 +95,7 @@
         "Layla",
         "Yelan"
       ],
-      "note": "Aktiviert Calamity of Eshu und bietet volle Unterbrechungsresistenz."
+      "note": "Supports shield-synergistic weapons and interruption resistance."
     }
   ]
 }

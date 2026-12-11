@@ -9,12 +9,12 @@
     {
       "rank": 1,
       "name": "Favonius Warbow",
-      "note": "Unangefochtener Best in Slot (vor und nach C6)"
+      "note": "Undisputed Best in Slot (before and after C6)"
     },
     {
       "rank": 2,
       "name": "Elegy for the End",
-      "note": "Beste 5★ Option (ab C6 bei ausreichend ER)"
+      "note": "Best 5★ option (at C6+ with enough ER)"
     }
   ],
   "artifacts": {
@@ -27,7 +27,7 @@
       {
         "rank": 2,
         "pieces": "4x Noblesse Oblige / 2pc Emblem + 2pc Exile",
-        "note": "Vor C6 für maximalen Energy Recharge"
+        "note": "Before C6 for maximum Energy Recharge"
       }
     ],
     "mainStats": {
@@ -44,7 +44,7 @@
     },
     "substats": [
       "Energy Recharge",
-      "CRIT Rate (für Favonius)",
+      "CRIT Rate (for Favonius)",
       "ATK%"
     ]
   },
@@ -55,7 +55,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "55% – 70% (für zuverlässige Favonius-Procs)"
+      "target": "55% – 70% (for reliable Favonius procs)"
     }
   ],
   "teams": [
@@ -67,7 +67,7 @@
         "Furina",
         "Xianyun"
       ],
-      "note": "Unverzichtbarer Support für Xiao, Wanderer, Varka und Heizou."
+      "note": "Essential support for Xiao, Wanderer, Varka, and Heizou."
     }
   ]
 }

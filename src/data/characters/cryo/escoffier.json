@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Deathmatch (R5)",
-      "note": "Beste 4★ Option (Battle Pass)"
+      "note": "Best 4★ option (Battle Pass)"
     },
     {
       "rank": 4,
       "name": "Favonius Lance / Tamayuratei no Ohanashi",
-      "note": "Beste F2P-Optionen"
+      "note": "Best F2P options"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Golden Troupe",
-        "note": "Best in Slot für maximalen Off-Field-Skill-Schaden"
+        "note": "Best in Slot for max off-field Skill DMG"
       },
       {
         "rank": 2,
@@ -63,7 +63,7 @@
   "endgameStats": [
     {
       "stat": "ATK",
-      "target": "2.000 – 2.400+ (skaliert Heilung und Schaden)"
+      "target": "2,000 – 2,400+ (scales both healing and DMG)"
     },
     {
       "stat": "CRIT Rate",
@@ -87,7 +87,7 @@
         "Furina",
         "Yelan"
       ],
-      "note": "Senkt Cryo- & Hydro-RES um bis zu 55% in reinen Freeze-Teams."
+      "note": "Reduces Cryo and Hydro RES by up to 55% in Freeze teams."
     },
     {
       "name": "Ayaka Revival Freeze",
@@ -97,7 +97,7 @@
         "Furina",
         "Shenhe"
       ],
-      "note": "Heilt Furinas HP-Drain und liefert hohen Sub-DPS-Schaden."
+      "note": "Heals Furina's HP drain while contributing strong off-field DMG."
     }
   ]
 }

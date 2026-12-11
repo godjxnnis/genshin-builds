@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Wolf-Fang (R5)",
-      "note": "Beste 4★ Option (Battle Pass)"
+      "note": "Best 4★ option (Battle Pass)"
     },
     {
       "rank": 4,
       "name": "Favonius Sword / Fleuve Cendre Ferryman",
-      "note": "Beste F2P-Optionen für Energie"
+      "note": "Best F2P options for energy"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Emblem of Severed Fate",
-        "note": "Best in Slot für Off-Field Burst-Schaden"
+        "note": "Best in Slot for Off-Field Burst-DMG"
       },
       {
         "rank": 2,
@@ -87,7 +87,7 @@
         "Xilonen",
         "Bennett"
       ],
-      "note": "Konstante Off-Field-Pyro-Applikation ohne Nahbereichs-Zwang."
+      "note": "Konstante Off-Field-Pyro-Applikation without Nahbereichs-Zwang."
     },
     {
       "name": "Forward Vaporize",
@@ -97,7 +97,7 @@
         "Xilonen",
         "Nahida"
       ],
-      "note": "Ermöglicht verlässliche Pyro-Auren für Hydro-Nukes."
+      "note": "Ermöglicht verlässliche Pyro-Auren for Hydro-Nukes."
     }
   ]
 }

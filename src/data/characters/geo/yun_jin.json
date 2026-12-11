@@ -9,7 +9,7 @@
     {
       "rank": 1,
       "name": "Favonius Lance",
-      "note": "Unangefochtener Best in Slot"
+      "note": "Undisputed Best in Slot"
     },
     {
       "rank": 2,
@@ -22,7 +22,7 @@
       {
         "rank": 1,
         "pieces": "4x Husk of Opulent Dreams",
-        "note": "Unangefochtener Best in Slot (+54% DEF)"
+        "note": "Undisputed Best in Slot (+54% DEF)"
       },
       {
         "rank": 2,
@@ -46,7 +46,7 @@
     "substats": [
       "Energy Recharge",
       "DEF%",
-      "CRIT Rate (für Favonius)",
+      "CRIT Rate (for Favonius)",
       "Flat DEF"
     ]
   },

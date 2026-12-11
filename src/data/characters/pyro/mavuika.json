@@ -19,12 +19,12 @@
     {
       "rank": 3,
       "name": "Serpent Spine (R5)",
-      "note": "Beste 4★ Option (Battle Pass)"
+      "note": "Best 4★ option (Battle Pass)"
     },
     {
       "rank": 4,
       "name": "Tidal Shadow (R5) / Mailed Flower (R5)",
-      "note": "Beste F2P-Optionen"
+      "note": "Best F2P options"
     }
   ],
   "artifacts": {
@@ -32,12 +32,12 @@
       {
         "rank": 1,
         "pieces": "4x Obsidian Codex",
-        "note": "Best in Slot als On-Field Main DPS"
+        "note": "Best in Slot as On-Field Main DPS"
       },
       {
         "rank": 2,
         "pieces": "4x Scroll of the Hero of Cinder City",
-        "note": "Best in Slot als Off-Field Support/Sub-DPS"
+        "note": "Best in Slot as Off-Field Support/Sub-DPS"
       }
     ],
     "mainStats": {
@@ -66,7 +66,7 @@
     },
     {
       "stat": "CRIT Rate",
-      "target": "55% – 60% (mit Obsidian Codex 4pc)"
+      "target": "55% – 60% (with 4pc Obsidian Codex)"
     },
     {
       "stat": "CRIT DMG",
@@ -78,7 +78,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "0% (nutzt Fighting Spirit statt Energie)"
+      "target": "0% (uses Fighting Spirit instead of Energy)"
     }
   ],
   "teams": [
@@ -90,7 +90,7 @@
         "Xilonen",
         "Bennett"
       ],
-      "note": "Stärkstes Meta-Team für maximale Burst- und Charged-Attack-Zahlen."
+      "note": "Stärkstes Meta-Team for maximale Burst- and Charged-Attack-Zahlen."
     },
     {
       "name": "Double Hydro Vaporize",
@@ -100,7 +100,7 @@
         "Yelan",
         "Xilonen"
       ],
-      "note": "Konstante Hydro-Aura für verlässliche Verdampfen-Reaktionen."
+      "note": "Konstante Hydro-Aura for verlässliche Verdampfen-Reaktionen."
     }
   ]
 }

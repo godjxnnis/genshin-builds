@@ -9,17 +9,17 @@
     {
       "rank": 1,
       "name": "Thrilling Tales of Dragon Slayers (R5)",
-      "note": "Best in Slot für ATK-Hypercarries (+48% ATK)"
+      "note": "Best in Slot for ATK hypercarries (+48% ATK)"
     },
     {
       "rank": 2,
       "name": "Sacrificial Fragments (R5)",
-      "note": "Für EM/Swirl-Builds und doppelten Skill"
+      "note": "For EM / Swirl builds and extra Skill charge"
     },
     {
       "rank": 3,
       "name": "Skyward Atlas / Flowing Purity (R5)",
-      "note": "Für maximale ATK-Schild-Skalierung"
+      "note": "Für maximale ATK-shield-Skalierung"
     }
   ],
   "artifacts": {
@@ -27,7 +27,7 @@
       {
         "rank": 1,
         "pieces": "4x Viridescent Venerer",
-        "note": "Unangefochtener Best in Slot"
+        "note": "Undisputed Best in Slot"
       }
     ],
     "mainStats": {
@@ -51,7 +51,7 @@
   "endgameStats": [
     {
       "stat": "ATK",
-      "target": "2.200 – 2.600+ (ihr Schild skaliert mit ATK und absorbiert Elemente)"
+      "target": "2,200 – 2,600+ (her shield scales with ATK and absorbs elements)"
     },
     {
       "stat": "Energy Recharge",
@@ -67,7 +67,7 @@
         "Bennett",
         "Lan Yan"
       ],
-      "note": "Ersetzt Zhongli und Kazuha gleichzeitig mit VV-Shred und starkem Schild."
+      "note": "Consolidates VV shred and strong shielding in one slot alongside Kazuha/Zhongli alternatives."
     }
   ]
 }

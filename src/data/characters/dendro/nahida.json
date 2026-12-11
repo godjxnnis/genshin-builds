@@ -14,7 +14,7 @@
     {
       "rank": 2,
       "name": "Kagura's Verity",
-      "note": "Sehr stark für persönlichen Spread-Schaden"
+      "note": "Sehr stark for persönlichen Spread-DMG"
     },
     {
       "rank": 3,
@@ -24,7 +24,7 @@
     {
       "rank": 4,
       "name": "Magic Guide (R5) / Prototype Amber",
-      "note": "Beste F2P-Optionen (Prototype Amber für Heilung)"
+      "note": "Best F2P options (Prototype Amber for healing)"
     }
   ],
   "artifacts": {
@@ -32,7 +32,7 @@
       {
         "rank": 1,
         "pieces": "4x Deepwood Memories",
-        "note": "Unangefochtener Best in Slot (-30% Dendro RES)"
+        "note": "Undisputed Best in Slot (-30% Dendro RES)"
       },
       {
         "rank": 2,
@@ -63,11 +63,11 @@
   "endgameStats": [
     {
       "stat": "Elemental Mastery",
-      "target": "800 – 1.000 (bis 1.000 für volles A4-Passiv)"
+      "target": "800 – 1.000 (bis 1.000 for full A4 passive)"
     },
     {
       "stat": "CRIT Rate",
-      "target": "50% – 65% (bekommt bis zu +24% CRIT Rate aus A4)"
+      "target": "50% – 65% (gains up to +24% CRIT Rate from A4)"
     },
     {
       "stat": "CRIT DMG",
