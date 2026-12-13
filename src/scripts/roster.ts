@@ -183,8 +183,11 @@ export function initDetailRoster(): void {
 export function initMechanicsRoster(): void {
   const searchInput = document.getElementById('mechanics-search') as HTMLInputElement | null;
   const categorySelect = document.getElementById('mechanics-category') as HTMLSelectElement | null;
+  const elementSelect = document.getElementById('mechanics-element') as HTMLSelectElement | null;
+  const teamTypeSelect = document.getElementById('mechanics-team-type') as HTMLSelectElement | null;
   const resetButton = document.getElementById('mechanics-reset');
   const cards = Array.from(document.querySelectorAll<HTMLElement>('#mechanics-list .mechanic-card'));
+  const countEl = document.getElementById('mechanics-count');
   const emptyEl = document.getElementById('mechanics-empty');
 
   function filterMechanics(): void {
@@ -192,29 +195,61 @@ export function initMechanicsRoster(): void {
 
     const query = searchInput ? searchInput.value.trim().toLowerCase() : '';
     const category = categorySelect ? categorySelect.value : 'all';
-    let visible = 0;
+    const element = elementSelect ? elementSelect.value : 'all';
+    const teamType = teamTypeSelect ? teamTypeSelect.value : 'all';
+    let visibleCards = 0;
+    let visibleTeams = 0;
 
     for (const card of cards) {
       const cardCat = card.dataset.category ?? '';
+      const cardElements = (card.dataset.elements ?? '').split(',').filter(Boolean);
       const cardText = card.dataset.search ?? '';
-      const okCat = category === 'all' || cardCat === category;
-      const okSearch = !query || cardText.includes(query);
-      const show = okCat && okSearch;
+      const teamBoxes = Array.from(card.querySelectorAll<HTMLElement>('.team-box'));
 
-      card.hidden = !show;
-      if (show) visible += 1;
+      const okCat = category === 'all' || cardCat === category;
+      const okElement = element === 'all' || cardElements.includes(element);
+      const cardMatchesQuery = !query || cardText.includes(query);
+
+      let cardVisibleTeams = 0;
+      for (const box of teamBoxes) {
+        const tier = box.dataset.tier ?? '';
+        const teamText = box.dataset.teamSearch ?? '';
+        const okTier = teamType === 'all' || tier === teamType;
+        const okQuery = !query || cardMatchesQuery || teamText.includes(query);
+        const showBox = okTier && okQuery;
+
+        box.hidden = !showBox;
+        if (showBox) cardVisibleTeams += 1;
+      }
+
+      const showCard = okCat && okElement && cardVisibleTeams > 0;
+      card.hidden = !showCard;
+      if (showCard) {
+        visibleCards += 1;
+        visibleTeams += cardVisibleTeams;
+      }
+    }
+
+    if (countEl) {
+      const reactionLabel = visibleCards === 1 ? 'Reaction' : 'Reactions';
+      const teamLabel = visibleTeams === 1 ? 'Example Team' : 'Example Teams';
+      countEl.textContent = `${visibleCards} ${reactionLabel} · ${visibleTeams} ${teamLabel}`;
     }
 
     if (emptyEl) {
-      emptyEl.hidden = visible > 0;
+      emptyEl.hidden = visibleCards > 0;
     }
   }
 
   searchInput?.addEventListener('input', filterMechanics);
   categorySelect?.addEventListener('change', filterMechanics);
+  elementSelect?.addEventListener('change', filterMechanics);
+  teamTypeSelect?.addEventListener('change', filterMechanics);
   resetButton?.addEventListener('click', () => {
     if (searchInput) searchInput.value = '';
     if (categorySelect) categorySelect.value = 'all';
+    if (elementSelect) elementSelect.value = 'all';
+    if (teamTypeSelect) teamTypeSelect.value = 'all';
     filterMechanics();
   });
 

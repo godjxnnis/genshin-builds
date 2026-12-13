@@ -1,0 +1,727 @@
+[
+  {
+    "id": "stellar-swirl",
+    "category": "stellar",
+    "categoryLabel": "Stellar Glimmer",
+    "title": "Stellar Swirl (Cryo + Anemo)",
+    "subtitle": "Upgraded Cryo Swirl spawning a tiering Stellar Vortex",
+    "elements": ["Cryo", "Anemo"],
+    "summary": "Requires a Stellar Jubilee enabler (such as Odette, Vesna, or Sandrone). Converts Cryo Swirl into Stellar Swirl: deals AoE Anemo DMG and spawns a Stellar Vortex that deals delayed AoE Cryo DMG and upgrades on repeated triggers.",
+    "howItWorks": "Maintain a steady Cryo aura on targets so your on-field Anemo driver or swirling sub-DPS continuously procs and tiers up the Stellar Vortex. Elemental Mastery, 4pc Viridescent Venerer RES shred, and Anemo/Cryo buffs scale total Vortex output.",
+    "keyCharacters": "Enablers & carries: Vesna, Odette, Sandrone, Yumemizuki Mizuki, Cryo Traveler — reworked Hexerei & legacy options: Venti, Sucrose, Mona, Kaedehara Kazuha, Faruzan, Diona, Qiqi.",
+    "teams": [
+      {
+        "name": "Vesna & Odette Stellar Swirl",
+        "tier": "meta",
+        "members": ["Vesna", "Odette", "Yumemizuki Mizuki", "Faruzan"],
+        "note": "Core Stellar Swirl carry setup pairing Vesna with Odette's off-field Cryo enabling, Mizuki's Swirl amplification, and Faruzan's Anemo buffs."
+      },
+      {
+        "name": "Vesna Kazuha & Escoffier",
+        "tier": "meta",
+        "members": ["Vesna", "Odette", "Kaedehara Kazuha", "Escoffier"],
+        "note": "High-ceiling Cryo/Anemo core using Kazuha's grouping and DMG% alongside Escoffier's Cryo RES shred and healing."
+      },
+      {
+        "name": "Mizuki Furina Swirl Driver",
+        "tier": "meta",
+        "members": ["Yumemizuki Mizuki", "Odette", "Furina", "Charlotte"],
+        "note": "Swirl-driver variant combining Odette's Stellar Jubilee enabling with Furina's teamwide Fanfare buff and Charlotte's Cryo healing."
+      },
+      {
+        "name": "Hexerei Wind & Omen (Reworked)",
+        "tier": "reworked",
+        "members": ["Odette", "Venti", "Sucrose", "Mona"],
+        "note": "Activates Hexerei: Secret Rite via reworked Venti, Sucrose, and Mona—stacking Windsunder Arrows, EM sharing, and extended Omen around Odette's Stellar Vortex."
+      },
+      {
+        "name": "Mizuki & Legacy Mondstadt Support",
+        "tier": "reworked",
+        "members": ["Yumemizuki Mizuki", "Odette", "Sucrose", "Qiqi"],
+        "note": "Accessible returning-player setup pairing Mizuki and reworked Sucrose for double Anemo EM sharing with Qiqi covering healing and extra Cryo aura."
+      }
+    ]
+  },
+  {
+    "id": "stellar-conduct",
+    "category": "stellar",
+    "categoryLabel": "Stellar Glimmer",
+    "title": "Stellar-Conduct (Cryo + Electro)",
+    "subtitle": "Upgraded Superconduct creating Starlight Prisms & stacking buffs",
+    "elements": ["Cryo", "Electro"],
+    "summary": "Requires a Stellar Jubilee passive (Odette, Sandrone, Mitya, or Vesna). Replaces Superconduct with Stellar-Conduct, spawning a Starlight Prism that shreds 40% Physical RES and grants stacking Cryo & Electro DMG bonuses while fueling Mitya's Gradient Beacons or Sandrone's Polestar Field.",
+    "howItWorks": "Keep consistent Cryo and Electro application active inside the Starlight Prism field to cap Cryo/Electro DMG% stacks. Supports dedicated Stellar-Conduct carries (Sandrone, Mitya), Cryo/Electro quickswaps (Lohen), or Physical/Electro hybrids (Razor, Eula).",
+    "keyCharacters": "Enablers & carries: Sandrone, Odette, Mitya, Valeriy, Alyosha, Lohen — reworked Hexerei & legacy options: Fischl, Razor, Yae Miko, Eula, Qiqi, Diona, Beidou.",
+    "teams": [
+      {
+        "name": "Sandrone Polestar Carry Core",
+        "tier": "meta",
+        "members": ["Sandrone", "Odette", "Yae Miko", "Alyosha"],
+        "note": "Premier Sandrone Stellar-Conduct team with Odette enabling Starlight Prisms, Yae Miko providing off-field Electro, and Alyosha supplying particles and sustain."
+      },
+      {
+        "name": "Mitya Gradient Beacon Carry",
+        "tier": "meta",
+        "members": ["Mitya", "Odette", "Valeriy", "Yae Miko"],
+        "note": "Mitya on-field Electro variant consuming Gradient Beacons from rapid Stellar-Conduct procs backed by Valeriy's shield and reaction buffs."
+      },
+      {
+        "name": "Lohen Dual-Carry Stellar-Conduct",
+        "tier": "meta",
+        "members": ["Lohen", "Odette", "Mitya", "Valeriy"],
+        "note": "Pairs Lohen's Cryo DPS with Mitya's off-field beacons, Odette's Stellar Jubilee enabling, and Valeriy's teamwide Stellar-Conduct amplification."
+      },
+      {
+        "name": "Hexerei Razor & Fischl Conduct (Reworked)",
+        "tier": "reworked",
+        "members": ["Razor", "Odette", "Fischl", "Qiqi"],
+        "note": "Reworked Hexerei duo Razor + Fischl trigger Secret Rite alongside Odette's Starlight Prism Physical/Electro shred and Qiqi's healing."
+      },
+      {
+        "name": "Eula Legacy Stellar-Conduct",
+        "tier": "reworked",
+        "members": ["Eula", "Odette", "Fischl", "Diona"],
+        "note": "Upgrades classic Eula Physical hypercarry with Odette's Starlight Prism shred, reworked Fischl's off-field Electro, and Diona's Cryo battery/shield."
+      }
+    ]
+  },
+  {
+    "id": "lunar-charged",
+    "category": "lunar",
+    "categoryLabel": "Lunar Reactions",
+    "title": "Lunar-Charged (Hydro + Electro)",
+    "subtitle": "Moonsign Thunderclouds capable of CRIT hits & stat pooling",
+    "elements": ["Hydro", "Electro"],
+    "summary": "Requires a Moonsign Benediction character (Flins, Ineffa, Columbina, or Jahoda). Replaces Electro-Charged with a surging AoE Thundercloud that can CRIT and pools stats across contributing party members.",
+    "howItWorks": "Maintain overlapping Hydro and Electro application with at least one Moonsign enabler (ideally two for Ascendant Gleam). Unlike classic Electro-Charged, CRIT stats, ATK/EM, and 4pc Viridescent Venerer RES shred directly boost Lunar-Charged hits.",
+    "keyCharacters": "Enablers & carries: Flins, Ineffa, Columbina, Jahoda — reworked Hexerei & legacy options: Fischl, Sucrose, Mona, Neuvillette, Ororon, Beidou, Xingqiu.",
+    "teams": [
+      {
+        "name": "Flins Full Nod-Krai Lunar-Charged",
+        "tier": "meta",
+        "members": ["Flins", "Ineffa", "Columbina", "Jahoda"],
+        "note": "Peak Moonsign lineup uniting Flins' on-field damage, Ineffa's shield and off-field procs, Columbina's Hydro enabling, and Jahoda's healing + VV shred."
+      },
+      {
+        "name": "Flins Sucrose VV Variant",
+        "tier": "meta",
+        "members": ["Flins", "Ineffa", "Columbina", "Sucrose"],
+        "note": "High-ceiling variation swapping Jahoda for reworked Sucrose's grouping, VV RES shred, and teamwide EM sharing."
+      },
+      {
+        "name": "Neuvillette Lunar-Taser",
+        "tier": "meta",
+        "members": ["Neuvillette", "Furina", "Ineffa", "Kaedehara Kazuha"],
+        "note": "Slots Ineffa into Neuvillette's Double-Hydro shell for shield comfort and critting Lunar-Charged Thunderclouds."
+      },
+      {
+        "name": "Hexerei Flins Taser (Reworked)",
+        "tier": "reworked",
+        "members": ["Flins", "Columbina", "Fischl", "Sucrose"],
+        "note": "Combines Moonsign Lunar-Charged with Hexerei: Secret Rite (reworked Fischl + Sucrose) for strong single-target Electro, VV shred, and EM buffs."
+      },
+      {
+        "name": "Triple-Hexerei Ineffa Core (Reworked)",
+        "tier": "reworked",
+        "members": ["Ineffa", "Mona", "Fischl", "Sucrose"],
+        "note": "Budget-friendly returning-player comp pairing Ineffa with three reworked Hexerei staples for extended Omen, Oz uptime, and Swirl EM sharing."
+      }
+    ]
+  },
+  {
+    "id": "lunar-bloom",
+    "category": "lunar",
+    "categoryLabel": "Lunar Reactions",
+    "title": "Lunar-Bloom (Hydro + Dendro)",
+    "subtitle": "Verdant Dew generation for CRIT-capable Lunar-Bloom strikes",
+    "elements": ["Hydro", "Dendro"],
+    "summary": "Requires a Moonsign character (Nefer, Lauma, or Columbina). Upgrades Bloom to generate Verdant Dew stacks that carries like Nefer consume for direct AoE Lunar-Bloom damage—while Lauma allows Bloom & Lunar-Bloom reactions to CRIT.",
+    "howItWorks": "Keep Hydro and Dendro overlapping smoothly so Verdant Dew builds every rotation without dropping Dendro aura. Lauma shreds Hydro/Dendro RES and enables reaction CRITs, while Hydro enablers sustain steady core generation.",
+    "keyCharacters": "Enablers & carries: Nefer, Lauma, Columbina, Jahoda — reworked Hexerei & legacy options: Mona, Sucrose, Nahida, Nilou, Sangonomiya Kokomi, Baizhu, Xingqiu.",
+    "teams": [
+      {
+        "name": "Nefer Lunar-Bloom Hypercarry",
+        "tier": "meta",
+        "members": ["Nefer", "Lauma", "Columbina", "Nahida"],
+        "note": "Premier Lunar-Bloom team maximizing Verdant Dew uptime, EM sharing, Dendro/Hydro RES shred, and reaction CRIT scaling."
+      },
+      {
+        "name": "Nefer & Jahoda Comfort Moonsign",
+        "tier": "meta",
+        "members": ["Nefer", "Lauma", "Columbina", "Jahoda"],
+        "note": "Trades Nahida's personal sub-DPS for Jahoda's teamwide healing, Moonsign resonance, and C6 CRIT buffs."
+      },
+      {
+        "name": "Lauma Nilou Superbloom",
+        "tier": "meta",
+        "members": ["Nilou", "Lauma", "Nahida", "Sangonomiya Kokomi"],
+        "note": "Massive upgrade to classic Nilou Bountiful Cores, letting Bloom explosions CRIT while keeping Kokomi's on-field healing comfortable."
+      },
+      {
+        "name": "Hexerei Mona & Sucrose Bloom (Reworked)",
+        "tier": "reworked",
+        "members": ["Nefer", "Lauma", "Mona", "Sucrose"],
+        "note": "Reworked Mona + Sucrose trigger Hexerei: Secret Rite while supplying Hydro application, extended Omen DMG%, and massive EM buffs."
+      },
+      {
+        "name": "Columbina Legacy Bloom Core (Reworked)",
+        "tier": "reworked",
+        "members": ["Columbina", "Nahida", "Mona", "Sucrose"],
+        "note": "Older-account friendly Columbina driver setup utilizing Nahida's Dendro aura alongside reworked Mona and Sucrose."
+      }
+    ]
+  },
+  {
+    "id": "lunar-crystallize",
+    "category": "lunar",
+    "categoryLabel": "Lunar Reactions",
+    "title": "Lunar-Crystallize (Geo + Hydro)",
+    "subtitle": "Moondrift Resonance stacks firing CRIT-capable Geo/Hydro turrets",
+    "elements": ["Geo", "Hydro"],
+    "summary": "Requires a Moonsign enabler (Zibai, Illuga, Linnea, or Columbina). Replaces Hydro Crystallize shards with Moondrifts—building stacks that unleash coordinated Geo/Hydro turret strikes capable of CRITing.",
+    "howItWorks": "Alternate Geo and Hydro hits rapidly to rack up Moondrift Resonance. Zibai converts stacks into enhanced Skill bursts, while Illuga, Linnea, and Columbina amplify DEF/EM-scaled Lunar-Crystallize multipliers and keep Geo Resonance active.",
+    "keyCharacters": "Enablers & carries: Zibai, Illuga, Linnea, Columbina — reworked Hexerei & legacy options: Albedo, Mona, Zhongli, Xilonen, Furina, Xingqiu.",
+    "teams": [
+      {
+        "name": "Zibai Full Lunar-Crystallize Core",
+        "tier": "meta",
+        "members": ["Zibai", "Linnea", "Columbina", "Illuga"],
+        "note": "Peak Moonsign Geo/Hydro team uniting Zibai's carry ceiling with Linnea's healing/sub-DPS, Columbina's Hydro enabling, and Illuga's Lunar buffs."
+      },
+      {
+        "name": "Zibai Zhongli Shield Variant",
+        "tier": "meta",
+        "members": ["Zibai", "Illuga", "Columbina", "Zhongli"],
+        "note": "Ultra-comfy setup swapping Linnea for Zhongli's unbreakable shield and universal 20% Elemental/Geo RES shred."
+      },
+      {
+        "name": "Zibai Furina & Xilonen",
+        "tier": "meta",
+        "members": ["Zibai", "Linnea", "Furina", "Xilonen"],
+        "note": "Alternative premium core utilizing Furina's DMG% and Xilonen's 36% RES shred when Columbina is reserved for another team."
+      },
+      {
+        "name": "Hexerei Albedo & Mona Moondrift (Reworked)",
+        "tier": "reworked",
+        "members": ["Zibai", "Columbina", "Albedo", "Mona"],
+        "note": "Pairs Zibai + Columbina with reworked Hexerei duo Albedo + Mona for off-field Geo damage, +125 EM, and extended Omen amplification."
+      },
+      {
+        "name": "Albedo & Xingqiu Legacy Geo (Reworked)",
+        "tier": "reworked",
+        "members": ["Zibai", "Illuga", "Albedo", "Xingqiu"],
+        "note": "Accessible Lunar-Crystallize lineup relying on reworked Albedo for Geo Resonance and Xingqiu's fast Hydro blades + interruption resistance."
+      }
+    ]
+  },
+  {
+    "id": "hexerei",
+    "category": "hexerei",
+    "categoryLabel": "Hexerei",
+    "title": "Hexerei: Secret Rite (2+ Hexerei Characters)",
+    "subtitle": "Faction resonance unlocking reworked Mondstadt & Witch's Eve kits",
+    "elements": ["Pyro", "Hydro", "Anemo", "Electro", "Cryo", "Geo"],
+    "summary": "Fielding at least 2 Hexerei characters (with Witch's Homework completed) activates Hexerei: Secret Rite—enhancing talents, rotations, and team buffs across both modern Hexerei stars and seven reworked Mondstadt classics.",
+    "howItWorks": "Only 2 Hexerei teammates are required, making it easy to splash pairs like Fischl + Sucrose, Venti + Sucrose, or Klee + Albedo into Vaporize, Melt, Overload, Swirl, Lunar, or Stellar teams alongside modern supports.",
+    "keyCharacters": "Modern Hexerei: Varka, Durin, Nicole, Prune, Lohen — Reworked Mondstadt Hexerei: Fischl, Sucrose, Mona, Albedo, Venti, Klee, Razor.",
+    "teams": [
+      {
+        "name": "Varka Premium Hexerei Core",
+        "tier": "meta",
+        "members": ["Varka", "Prune", "Durin", "Nicole"],
+        "note": "Flagship all-Hexerei Anemo/Pyro lineup stacking Varka's carry ceiling with Prune's DMG% buffs, Nicole's shields/ATK, and Durin's off-field Pyro."
+      },
+      {
+        "name": "Lohen & Durin Hexerei Melt",
+        "tier": "meta",
+        "members": ["Lohen", "Durin", "Nicole", "Xilonen"],
+        "note": "Dual-DPS Hexerei Melt team pairing Lohen and Durin with Nicole's flat ATK cap and Xilonen's 36% RES shred."
+      },
+      {
+        "name": "Durin & Mona Hexerei Vaporize",
+        "tier": "meta",
+        "members": ["Durin", "Mona", "Furina", "Xilonen"],
+        "note": "Uses reworked Mona's extended Omen debuff alongside Furina and Xilonen to amplify Durin's Vaporize damage."
+      },
+      {
+        "name": "Klee & Albedo Secret Rite (Reworked)",
+        "tier": "reworked",
+        "members": ["Klee", "Albedo", "Mona", "Bennett"],
+        "note": "Triple reworked Mondstadt core smoothing Klee's attack flow while Albedo and Mona deliver off-field Geo damage, +125 EM, and Omen buffs."
+      },
+      {
+        "name": "Classic Mondstadt Quad-Hexerei (Reworked)",
+        "tier": "reworked",
+        "members": ["Venti", "Sucrose", "Fischl", "Mona"],
+        "note": "Full reworked Mondstadt roster combining Venti's Windsunder Arrows, Sucrose's EM share, Fischl's A4 triggers, and Mona's extended Omen."
+      }
+    ]
+  },
+  {
+    "id": "vaporize",
+    "category": "amplifying",
+    "categoryLabel": "Amplifying",
+    "title": "Vaporize (Pyro + Hydro)",
+    "subtitle": "2.0x Forward (Hydro on Pyro) & 1.5x Reverse (Pyro on Hydro)",
+    "elements": ["Pyro", "Hydro"],
+    "summary": "An amplifying reaction multiplying the triggering hit's damage by 2.0x (Hydro onto Pyro) or 1.5x (Pyro onto Hydro), scaling dynamically with CRIT, DMG%, and Elemental Mastery.",
+    "howItWorks": "Reverse Vaporize Pyro carries rely on fast off-field Hydro (Yelan, Xingqiu, Furina) to vape consistently, whereas Forward Vaporize Hydro nukers (Mualani) trigger huge 2.0x hits against steady Pyro/Burning auras (Durin, Nahida, Xiangling).",
+    "keyCharacters": "Mualani, Arlecchino, Hu Tao, Mavuika, Durin, Furina, Yelan, Xianyun — reworked & legacy options: Klee, Mona, Sucrose, Xiangling, Xingqiu, Bennett.",
+    "teams": [
+      {
+        "name": "Mualani Burn-Vape Nuke",
+        "tier": "meta",
+        "members": ["Mualani", "Durin", "Xilonen", "Nahida"],
+        "note": "Top Forward Vaporize team maintaining Burning/Pyro aura via Durin + Nahida so every Mualani Sharky Bite hits 2.0x Vape."
+      },
+      {
+        "name": "Arlecchino Double-Support Vape",
+        "tier": "meta",
+        "members": ["Arlecchino", "Yelan", "Bennett", "Xilonen"],
+        "note": "High-consistency Reverse Vaporize carry team combining Arlecchino's frontloaded Pyro with Yelan's Hydro and Xilonen's shred."
+      },
+      {
+        "name": "Hu Tao Furina Plunge",
+        "tier": "meta",
+        "members": ["Hu Tao", "Furina", "Yelan", "Xianyun"],
+        "note": "Modern Double-Hydro Plunge Vaporize core turning Furina's Fanfare and Xianyun's plunge buffs into massive vaped plunges."
+      },
+      {
+        "name": "Hexerei Klee & Mona Vape (Reworked)",
+        "tier": "reworked",
+        "members": ["Klee", "Mona", "Sucrose", "Bennett"],
+        "note": "Triple reworked Mondstadt Hexerei core pairing Klee's smoothed attack strings with Mona's extended Omen and Sucrose's EM/VV buffs."
+      },
+      {
+        "name": "Classic National Sucrose",
+        "tier": "reworked",
+        "members": ["Xiangling", "Xingqiu", "Sucrose", "Bennett"],
+        "note": "Timeless 4★ Vaporize powerhouse boosted by reworked Sucrose's EM share and Viridescent Venerer shred."
+      }
+    ]
+  },
+  {
+    "id": "melt",
+    "category": "amplifying",
+    "categoryLabel": "Amplifying",
+    "title": "Melt (Pyro + Cryo)",
+    "subtitle": "2.0x Forward (Pyro on Cryo) & 1.5x Reverse (Cryo on Pyro)",
+    "elements": ["Pyro", "Cryo"],
+    "summary": "An amplifying reaction delivering 2.0x damage when Pyro triggers on Cryo (Forward Melt) and 1.5x when Cryo triggers on Pyro (Reverse Melt), scaling with CRIT, DMG%, and Elemental Mastery.",
+    "howItWorks": "Forward Melt carries (Mavuika, Arlecchino) pair with strong off-field Cryo (Citlali, Escoffier, Rosaria), while Reverse Melt Cryo carries (Lohen, Wriothesley, Ganyu) consume durable Pyro auras from Durin, Xiangling, or Bennett.",
+    "keyCharacters": "Mavuika, Citlali, Lohen, Durin, Nicole, Wriothesley, Xilonen, Bennett — reworked & legacy options: Klee, Sucrose, Ganyu, Rosaria, Kaeya.",
+    "teams": [
+      {
+        "name": "Mavuika Citlali Forward Melt",
+        "tier": "meta",
+        "members": ["Mavuika", "Citlali", "Xilonen", "Bennett"],
+        "note": "Premier 2.0x Forward Melt nuke team with Citlali's Cryo + Shield and Xilonen's Nightsoul/RES shred feeding Mavuika's burst."
+      },
+      {
+        "name": "Lohen Durin Hexerei Melt",
+        "tier": "meta",
+        "members": ["Lohen", "Durin", "Nicole", "Xilonen"],
+        "note": "Top Reverse Melt composition uniting Lohen's Cryo carries with Durin's off-field Pyro, Nicole's ATK buffs, and Xilonen."
+      },
+      {
+        "name": "Wriothesley Durin Reverse Melt",
+        "tier": "meta",
+        "members": ["Wriothesley", "Durin", "Xilonen", "Bennett"],
+        "note": "Smooth ranged-friendly Reverse Melt setup thanks to Durin's consistent off-field Pyro application."
+      },
+      {
+        "name": "Ganyu Durin & Sucrose Melt (Reworked)",
+        "tier": "reworked",
+        "members": ["Ganyu", "Durin", "Sucrose", "Bennett"],
+        "note": "Upgrades classic Charged-Attack Melt Ganyu with Durin's reliable off-field Pyro and reworked Sucrose (Hexerei Secret Rite + EM share)."
+      },
+      {
+        "name": "Hexerei Klee Quickswap Melt (Reworked)",
+        "tier": "reworked",
+        "members": ["Klee", "Rosaria", "Kaeya", "Sucrose"],
+        "note": "Reworked Klee + Sucrose provide steady Pyro aura and EM/VV buffs so Rosaria and Kaeya consistently Reverse Melt their bursts."
+      }
+    ]
+  },
+  {
+    "id": "overload",
+    "category": "transformative",
+    "categoryLabel": "Transformative",
+    "title": "Overload (Pyro + Electro)",
+    "subtitle": "Explosive Pyro AoE & Chevreuse 40% RES-shred hypercarries",
+    "elements": ["Pyro", "Electro"],
+    "summary": "Triggers an explosive Pyro AoE blast with heavy poise/stagger damage. While raw Overload scales only with Level and EM, Chevreuse transforms strict Pyro+Electro teams into top-tier CRIT/ATK hypercarry comps.",
+    "howItWorks": "Restricting the party strictly to Pyro and Electro unlocks Chevreuse's 40% Pyro & Electro RES shred and up to 40% ATK buff—removing the need for an Anemo VV support while enabling carries like Varesa, Arlecchino, Clorinde, and reworked Razor.",
+    "keyCharacters": "Chevreuse, Varesa, Arlecchino, Mavuika, Clorinde, Durin, Iansan — reworked & legacy options: Razor, Fischl, Klee, Beidou, Bennett, Xiangling.",
+    "teams": [
+      {
+        "name": "Varesa Chevreuse Plunge Overload",
+        "tier": "meta",
+        "members": ["Varesa", "Chevreuse", "Mavuika", "Iansan"],
+        "note": "Explosive Electro Plunge comp pairing Varesa with Mavuika's off-field Pyro, Chevreuse's 40% RES shred, and Iansan's ATK/movement buffs."
+      },
+      {
+        "name": "Arlecchino Chevreuse Overload",
+        "tier": "meta",
+        "members": ["Arlecchino", "Chevreuse", "Fischl", "Bennett"],
+        "note": "High single-target and cleave DPS core where reworked Fischl maintains permanent Overload triggers for Chevreuse's shred."
+      },
+      {
+        "name": "Clorinde Durin Chevreuse",
+        "tier": "meta",
+        "members": ["Clorinde", "Chevreuse", "Durin", "Fischl"],
+        "note": "Rapid Electro driver setup activating Hexerei: Secret Rite (Durin + Fischl) alongside Chevreuse's Overload buffs."
+      },
+      {
+        "name": "Hexerei Razor Hyper-Overload (Reworked)",
+        "tier": "reworked",
+        "members": ["Razor", "Durin", "Fischl", "Bennett"],
+        "note": "Reworked Razor + Fischl + Durin triple-Hexerei Overload team maximizing Razor's updated multipliers inside Bennett's Pyro field."
+      },
+      {
+        "name": "Klee & Fischl Chevreuse Core (Reworked)",
+        "tier": "reworked",
+        "members": ["Klee", "Fischl", "Chevreuse", "Beidou"],
+        "note": "Uses reworked Hexerei duo Klee + Fischl to drive Chevreuse Overload with Beidou's AoE lightning arcs and interruption resistance."
+      }
+    ]
+  },
+  {
+    "id": "electro-charged",
+    "category": "transformative",
+    "categoryLabel": "Transformative",
+    "title": "Electro-Charged (Electro + Hydro)",
+    "subtitle": "Coexisting dual-aura Taser engine for Swirl & Nightsoul drivers",
+    "elements": ["Electro", "Hydro"],
+    "summary": "Applies Electro and Hydro simultaneously on targets, dealing Electro DoT ticks that arc to nearby Wet enemies—making it the premier dual-aura base for Anemo Taser drivers and Ororon's Nightsoul procs.",
+    "howItWorks": "Because Electro and Hydro coexist, Anemo Catalyst drivers (Sucrose, Mizuki) swirl both elements at once and shred both resistances with 4pc Viridescent Venerer. Ororon adds free off-field Electro DMG and Scroll buffs whenever Electro-Charged ticks.",
+    "keyCharacters": "Neuvillette, Furina, Ororon, Yumemizuki Mizuki, Clorinde, Yelan — reworked & legacy options: Sucrose, Fischl, Mona, Venti, Beidou, Xingqiu.",
+    "teams": [
+      {
+        "name": "Neuvillette Ororon Taser",
+        "tier": "meta",
+        "members": ["Neuvillette", "Furina", "Ororon", "Kaedehara Kazuha"],
+        "note": "Dominant modern Taser setup feeding Ororon's Nightsoul/Scroll buffs and Kazuha's double-VV shred into Neuvillette + Furina."
+      },
+      {
+        "name": "Mizuki Furina Taser Driver",
+        "tier": "meta",
+        "members": ["Yumemizuki Mizuki", "Furina", "Fischl", "Ororon"],
+        "note": "Dedicated Swirl-Taser comp boosting teamwide Swirl and Electro-Charged output while Mizuki heals on-field."
+      },
+      {
+        "name": "Clorinde Double-Hydro Taser",
+        "tier": "meta",
+        "members": ["Clorinde", "Furina", "Yelan", "Ororon"],
+        "note": "Fast single-target/hybrid Taser carry comp combining Furina + Yelan DMG% scaling with rapid Electro-Charged procs."
+      },
+      {
+        "name": "Hexerei Sucrose & Mona Taser (Reworked)",
+        "tier": "reworked",
+        "members": ["Sucrose", "Mona", "Fischl", "Beidou"],
+        "note": "Reworked Hexerei trio (Sucrose + Mona + Fischl) extending Mona's Omen while Sucrose drives Beidou and Fischl's off-field Electro arcs."
+      },
+      {
+        "name": "Venti Storm Taser (Reworked)",
+        "tier": "reworked",
+        "members": ["Venti", "Fischl", "Xingqiu", "Beidou"],
+        "note": "Classic AoE crowd-control Taser revitalized by reworked Venti's Swirl buffs and Windsunder Arrows alongside Xingqiu and Beidou."
+      }
+    ]
+  },
+  {
+    "id": "freeze",
+    "category": "transformative",
+    "categoryLabel": "Transformative",
+    "title": "Freeze & Shatter (Cryo + Hydro)",
+    "subtitle": "Crowd-control & 4pc Blizzard Strayer CRIT engines (plus Escoffier shred)",
+    "elements": ["Cryo", "Hydro"],
+    "summary": "Immobilizes non-boss enemies via Cryo + Hydro to enable 4pc Blizzard Strayer (+40% CRIT Rate) and Cryo Resonance (+15% CRIT Rate). Claymore/Plunge hits on Frozen targets trigger Shatter for bonus Physical DMG.",
+    "howItWorks": "Modern Freeze stays top-tier even against unfreezable bosses thanks to Escoffier's massive Cryo/Hydro RES shred (up to 55% in strict Cryo/Hydro teams), Skirk & Vesna's raw scaling, and Furina's Fanfare buffs.",
+    "keyCharacters": "Skirk, Vesna, Escoffier, Furina, Citlali, Shenhe, Kamisato Ayaka — reworked & legacy options: Venti, Mona, Sucrose, Ganyu, Kaeya, Rosaria, Diona.",
+    "teams": [
+      {
+        "name": "Skirk Escoffier Freeze",
+        "tier": "meta",
+        "members": ["Skirk", "Escoffier", "Furina", "Shenhe"],
+        "note": "Peak strict Cryo/Hydro Freeze lineup maximizing Escoffier's 55% RES shred, Furina's Fanfare, and Shenhe's Icy Quills for Skirk."
+      },
+      {
+        "name": "Vesna Citlali & Escoffier",
+        "tier": "meta",
+        "members": ["Vesna", "Escoffier", "Furina", "Citlali"],
+        "note": "High-comfort Snezhnaya Freeze core adding Citlali's shield, Scroll buffs, and off-field Cryo around Vesna."
+      },
+      {
+        "name": "Ayaka Escoffier Revitalized",
+        "tier": "meta",
+        "members": ["Kamisato Ayaka", "Escoffier", "Furina", "Shenhe"],
+        "note": "Classic Ayaka Burst Freeze modernized by Escoffier's teamwide healing and huge Cryo/Hydro shred."
+      },
+      {
+        "name": "Hexerei Morgana Freeze (Reworked)",
+        "tier": "reworked",
+        "members": ["Ganyu", "Mona", "Venti", "Diona"],
+        "note": "Iconic Morgana Freeze upgraded with reworked Hexerei duo Venti + Mona for extended Omen duration and Windsunder AoE damage."
+      },
+      {
+        "name": "Legacy Quickswap Freeze (Reworked)",
+        "tier": "reworked",
+        "members": ["Kaeya", "Rosaria", "Mona", "Sucrose"],
+        "note": "Accessible quickswap Freeze comp pairing reworked Mona + Sucrose Hexerei utility with Kaeya and Rosaria's fast Cryo bursts."
+      }
+    ]
+  },
+  {
+    "id": "superconduct",
+    "category": "transformative",
+    "categoryLabel": "Transformative",
+    "title": "Superconduct (Cryo + Electro)",
+    "subtitle": "-40% Physical RES shred for Physical & Shatter carries",
+    "elements": ["Cryo", "Electro"],
+    "summary": "Deals minor AoE Cryo DMG and lowers enemy Physical RES by 40% for 12 seconds—forming the mandatory debuff foundation for classic Physical carries before converting to Stellar-Conduct in Snezhnaya teams.",
+    "howItWorks": "Only one Cryo + Electro trigger every 12 seconds is needed for full uptime. Pairing off-field Electro (Raiden Shogun, Fischl) with Physical supports (Mika, Rosaria) and Furina gives Eula or Freminet massive DMG% and CRIT comfort.",
+    "keyCharacters": "Eula, Freminet, Mika, Raiden Shogun, Furina, Rosaria — reworked & legacy options: Razor, Fischl, Albedo, Qiqi, Diona, Beidou.",
+    "teams": [
+      {
+        "name": "Eula Furina & Mika Hypercarry",
+        "tier": "meta",
+        "members": ["Eula", "Raiden Shogun", "Furina", "Mika"],
+        "note": "Modern Eula core solving Energy with Raiden while Mika's teamwide healing stacks Furina's Fanfare and buffs ATK Speed/Physical DMG."
+      },
+      {
+        "name": "Freminet Shatter-Conduct",
+        "tier": "meta",
+        "members": ["Freminet", "Furina", "Fischl", "Mika"],
+        "note": "Freminet Physical/Cryo hybrid capitalizing on Mika's Physical buffs, reworked Fischl's Superconduct uptime, and Furina's DMG%."
+      },
+      {
+        "name": "Hexerei Razor Physical/Electro (Reworked)",
+        "tier": "reworked",
+        "members": ["Razor", "Fischl", "Rosaria", "Qiqi"],
+        "note": "Reworked Hexerei duo Razor + Fischl pairing Razor's updated kit with Rosaria's C6 Physical shred/CRIT buff and Qiqi's Cryo healing."
+      },
+      {
+        "name": "Eula & Albedo Legacy Core (Reworked)",
+        "tier": "reworked",
+        "members": ["Eula", "Fischl", "Albedo", "Diona"],
+        "note": "Classic comfortable Eula Double-Cryo/Geo lineup boosted by reworked Fischl and Albedo's off-field Geo damage and Crystallize shields."
+      }
+    ]
+  },
+  {
+    "id": "swirl",
+    "category": "transformative",
+    "categoryLabel": "Transformative",
+    "title": "Swirl (Anemo + Pyro / Hydro / Electro / Cryo)",
+    "subtitle": "Elemental aura spreading, EM-scaled AoE & 40% VV RES shred",
+    "elements": ["Anemo", "Pyro", "Hydro", "Electro", "Cryo"],
+    "summary": "Spreads an infused element in an AoE for transformative EM-scaled damage and triggers 4pc Viridescent Venerer (-40% Elemental RES shred for 10s)—or fuels specialized Anemo carries like Chasca and Varka.",
+    "howItWorks": "Use Kazuha, Sucrose, or Venti to shred resistances and group foes, or build around dedicated Anemo/Swirl drivers (Chasca, Varka, Yumemizuki Mizuki) that convert multi-element swirls and reactions into direct carry DPS.",
+    "keyCharacters": "Chasca, Varka, Prune, Yumemizuki Mizuki, Kaedehara Kazuha, Furina — reworked & legacy options: Venti, Sucrose, Fischl, Jean, Bennett, Xiangling.",
+    "teams": [
+      {
+        "name": "Chasca Multi-Elemental Carry",
+        "tier": "meta",
+        "members": ["Chasca", "Furina", "Citlali", "Bennett"],
+        "note": "Top multi-elemental Anemo carry firing infused bullets that trigger Vaporize, Melt, and Swirl simultaneously."
+      },
+      {
+        "name": "Varka Prune Hydro Swirl",
+        "tier": "meta",
+        "members": ["Varka", "Prune", "Furina", "Bennett"],
+        "note": "High-ceiling Anemo/Hydro hypercarry pairing Varka with Prune's Hexerei DMG% buffs and Furina's Fanfare."
+      },
+      {
+        "name": "Mizuki Overvape Swirl",
+        "tier": "meta",
+        "members": ["Yumemizuki Mizuki", "Furina", "Xiangling", "Bennett"],
+        "note": "On-field Swirl driver comp boosting teamwide Swirl DMG while swirling overlapping Hydro and Pyro auras."
+      },
+      {
+        "name": "Hexerei Venti & Sucrose Wind (Reworked)",
+        "tier": "reworked",
+        "members": ["Venti", "Sucrose", "Fischl", "Bennett"],
+        "note": "Reworked Hexerei wind core (Venti + Sucrose + Fischl) stacking Venti's Swirl DMG bonuses, Windsunder Arrows, and Overload procs."
+      },
+      {
+        "name": "Sunfire Jean Overvape (Reworked)",
+        "tier": "reworked",
+        "members": ["Jean", "Bennett", "Furina", "Fischl"],
+        "note": "Classic Sunfire Jean + Bennett self-Pyro Swirl engine modernized with Furina and reworked Fischl for rapid Overvape/Swirl damage."
+      }
+    ]
+  },
+  {
+    "id": "crystallize",
+    "category": "transformative",
+    "categoryLabel": "Transformative",
+    "title": "Crystallize (Geo + Pyro / Hydro / Electro / Cryo)",
+    "subtitle": "Elemental shields & Navia Shrapnel Nuke / Archaic Petra fuel",
+    "elements": ["Geo", "Pyro", "Hydro", "Electro", "Cryo"],
+    "summary": "Generates elemental shield shards when Geo reacts with Pyro, Hydro, Electro, or Cryo without wiping the underlying aura—powering Navia's Shrapnel Gunbrella shots and Geo Resonance teams.",
+    "howItWorks": "Off-field Pyro/Hydro/Electro applicators generate steady shards so Navia fires max-stack Elemental Skills every rotation, while Xilonen or Albedo/Chiori provide Geo Resonance (+15% DMG, -20% Geo RES) and extra sub-DPS.",
+    "keyCharacters": "Navia, Xilonen, Chiori, Mavuika, Furina, Bennett — reworked & legacy options: Albedo, Mona, Fischl, Noelle, Xingqiu, Xiangling.",
+    "teams": [
+      {
+        "name": "Navia Xilonen & Furina",
+        "tier": "meta",
+        "members": ["Navia", "Xilonen", "Furina", "Bennett"],
+        "note": "Premier Navia Crystallize nuke core combining Xilonen's 36% RES shred + healing with Furina's Fanfare and Bennett's ATK."
+      },
+      {
+        "name": "Navia Chiori Double-Pyro",
+        "tier": "meta",
+        "members": ["Navia", "Chiori", "Xiangling", "Bennett"],
+        "note": "Classic Double-Geo/Double-Pyro quickswap generating nonstop Pyro shards for full Gunbrella stacks."
+      },
+      {
+        "name": "Navia Mavuika Natlan Core",
+        "tier": "meta",
+        "members": ["Navia", "Xilonen", "Mavuika", "Bennett"],
+        "note": "High-burst Crystallize lineup adding Mavuika's off-field Pyro and burst nuke to Navia's rotations."
+      },
+      {
+        "name": "Hexerei Albedo & Mona Navia (Reworked)",
+        "tier": "reworked",
+        "members": ["Navia", "Albedo", "Mona", "Bennett"],
+        "note": "Reworked Hexerei duo Albedo + Mona feed steady Crystallize shards, +125 EM, and extended Omen amplification into Navia's shots."
+      },
+      {
+        "name": "Noelle Taser-Crystallize (Reworked)",
+        "tier": "reworked",
+        "members": ["Noelle", "Albedo", "Fischl", "Xingqiu"],
+        "note": "Comfortable Geo driver setup using Noelle's infusions alongside reworked Fischl and Albedo for constant Electro/Hydro Crystallize shards."
+      }
+    ]
+  },
+  {
+    "id": "burning",
+    "category": "dendro",
+    "categoryLabel": "Dendro & Catalyze",
+    "title": "Burning (Dendro + Pyro)",
+    "subtitle": "Sustained Pyro aura engine for Kinich, Emilie & Burnmelt",
+    "elements": ["Dendro", "Pyro"],
+    "summary": "Maintains a continuous Pyro DoT aura that fuels specialized Burning DPS units (Kinich, Emilie) with massive DMG%/CRIT passives and serves as a stable Pyro base for Reverse Melt.",
+    "howItWorks": "Emilie's Lumidouce Case ramps up sharply against Burning enemies, while Kinich farms Nightsoul points from Burning ticks for rapid Loop Shots. Include healing or shielding to offset melee Burning self-damage.",
+    "keyCharacters": "Kinich, Emilie, Mavuika, Durin, Wriothesley, Bennett — reworked & legacy options: Klee, Venti, Albedo, Xiangling, Collei.",
+    "teams": [
+      {
+        "name": "Kinich Emilie & Mavuika",
+        "tier": "meta",
+        "members": ["Kinich", "Emilie", "Mavuika", "Bennett"],
+        "note": "Peak Burning hypercarry lineup pairing Kinich and Emilie with Mavuika's Scroll/Sub-DPS and Bennett's ATK + healing."
+      },
+      {
+        "name": "Kinich & Durin Burning",
+        "tier": "meta",
+        "members": ["Kinich", "Durin", "Emilie", "Bennett"],
+        "note": "Alternative top Burning core utilizing Durin's effortless off-field Pyro to keep 100% Burning uptime across waves."
+      },
+      {
+        "name": "Wriothesley Emilie Burnmelt",
+        "tier": "meta",
+        "members": ["Wriothesley", "Emilie", "Durin", "Bennett"],
+        "note": "Burnmelt hybrid using Emilie + Durin's permanent Burning aura for uninterrupted Wriothesley Reverse Melt hits."
+      },
+      {
+        "name": "Hexerei Klee & Venti Burn (Reworked)",
+        "tier": "reworked",
+        "members": ["Klee", "Emilie", "Venti", "Bennett"],
+        "note": "Reworked Hexerei duo Klee + Venti group targets inside Venti's storm while Klee and Emilie incinerate clustered enemies."
+      },
+      {
+        "name": "Legacy Burning & Geo (Reworked)",
+        "tier": "reworked",
+        "members": ["Xiangling", "Collei", "Albedo", "Bennett"],
+        "note": "Older-roster Burning core pairing Collei + Xiangling/Bennett with reworked Albedo's off-field Geo damage and EM share."
+      }
+    ]
+  },
+  {
+    "id": "quicken",
+    "category": "dendro",
+    "categoryLabel": "Dendro & Catalyze",
+    "title": "Quicken / Aggravate / Spread (Dendro + Electro)",
+    "subtitle": "Persistent Quicken aura adding CRIT-scaling flat DMG to Electro & Dendro",
+    "elements": ["Dendro", "Electro"],
+    "summary": "Dendro + Electro applies Quicken. Subsequent Electro hits trigger Aggravate and Dendro hits trigger Spread—adding flat damage that scales with Level, EM, DMG%, and CRIT without consuming the Quicken aura.",
+    "howItWorks": "Multi-hit Electro carries (Clorinde, Keqing) and Dendro carries (Alhaitham, Tighnari) trigger bonus damage on every non-ICD hit. Fischl's A4 passive shines in Aggravate because every team reaction fires an extra Electro strike.",
+    "keyCharacters": "Clorinde, Alhaitham, Tighnari, Nahida, Baizhu, Yae Miko — reworked & legacy options: Fischl, Sucrose, Venti, Keqing, Yaoyao, Traveler (Dendro).",
+    "teams": [
+      {
+        "name": "Clorinde Nahida Aggravate",
+        "tier": "meta",
+        "members": ["Clorinde", "Fischl", "Nahida", "Kaedehara Kazuha"],
+        "note": "Premier Aggravate team maximizing reworked Fischl's A4 procs, Nahida's EM share, and Kazuha's Electro DMG% + VV shred."
+      },
+      {
+        "name": "Alhaitham Yae Spread",
+        "tier": "meta",
+        "members": ["Alhaitham", "Yae Miko", "Nahida", "Zhongli"],
+        "note": "Top Spread core uniting Alhaitham's Dendro Mirrors with Yae Miko's off-field Electro and Zhongli's Deepwood/Universal shred."
+      },
+      {
+        "name": "Tighnari Quickswap Spread",
+        "tier": "meta",
+        "members": ["Tighnari", "Yae Miko", "Nahida", "Baizhu"],
+        "note": "Smooth quickswap Spread composition with effortless Energy flow and reliable healing/shielding."
+      },
+      {
+        "name": "Hexerei Keqing Aggravate (Reworked)",
+        "tier": "reworked",
+        "members": ["Keqing", "Fischl", "Sucrose", "Yaoyao"],
+        "note": "Reworked Hexerei duo Fischl + Sucrose driving Keqing's fast Aggravate combos with VV shred, EM buffs, and Yaoyao's healing."
+      },
+      {
+        "name": "Venti & Fischl Quickswap (Reworked)",
+        "tier": "reworked",
+        "members": ["Yae Miko", "Fischl", "Venti", "Traveler (Dendro)"],
+        "note": "Reworked Hexerei pair Fischl + Venti combining Venti's Electro-infused storm and Windsunder buffs with Dendro Traveler's Quicken aura."
+      }
+    ]
+  },
+  {
+    "id": "bloom",
+    "category": "dendro",
+    "categoryLabel": "Dendro & Catalyze",
+    "title": "Bloom / Hyperbloom / Burgeon (Dendro + Hydro)",
+    "subtitle": "Dendro Core engines: Nilou Bountiful, Hyperbloom & Burgeon",
+    "elements": ["Dendro", "Hydro", "Electro", "Pyro"],
+    "summary": "Dendro + Hydro creates Dendro Cores. Nilou upgrades them into instant Bountiful Cores, Electro triggers homing Hyperbloom missiles, and Pyro detonates AoE Burgeon blasts—all scaling strongly with trigger Level (90) and EM.",
+    "howItWorks": "Only the Hyperbloom/Burgeon trigger (Kuki Shinobu, Raiden Shogun, Thoma) needs full EM + Level 90, making these comps very resin-efficient. Adding Lauma lets classic Bloom and Hyperbloom cores CRIT.",
+    "keyCharacters": "Alhaitham, Nahida, Lauma, Nilou, Kuki Shinobu, Xingqiu, Sangonomiya Kokomi, Baizhu — reworked & legacy options: Sucrose, Mona, Fischl, Klee, Collei, Barbara, Traveler (Dendro).",
+    "teams": [
+      {
+        "name": "Alhaitham Quickbloom",
+        "tier": "meta",
+        "members": ["Alhaitham", "Nahida", "Xingqiu", "Kuki Shinobu"],
+        "note": "Gold-standard Quickbloom core blending Alhaitham's Spread damage with rapid Xingqiu + Shinobu Hyperblooms and healing."
+      },
+      {
+        "name": "Lauma Hyperbloom CRIT",
+        "tier": "meta",
+        "members": ["Nahida", "Lauma", "Xingqiu", "Kuki Shinobu"],
+        "note": "Double-Dendro Hyperbloom supercharged by Lauma's Dendro/Hydro RES shred and Bloom CRIT amplification."
+      },
+      {
+        "name": "Nilou Comfort Bountiful Bloom",
+        "tier": "meta",
+        "members": ["Nilou", "Nahida", "Sangonomiya Kokomi", "Baizhu"],
+        "note": "AoE Bountiful Core powerhouse pairing Nilou and Nahida with dual Dendro/Hydro healing against self-Bloom damage."
+      },
+      {
+        "name": "Hexerei Sucrose Salad Hyperbloom (Reworked)",
+        "tier": "reworked",
+        "members": ["Sucrose", "Xingqiu", "Fischl", "Traveler (Dendro)"],
+        "note": "Reworked Hexerei duo Sucrose + Fischl where Sucrose swirls Fischl's Electro onto Dendro Cores while sharing massive EM."
+      },
+      {
+        "name": "Hexerei Klee & Mona Burgeon (Reworked)",
+        "tier": "reworked",
+        "members": ["Klee", "Mona", "Collei", "Barbara"],
+        "note": "Reworked Hexerei Klee + Mona driving AoE Burgeon blasts backed by Collei's Dendro application and Barbara's healing."
+      }
+    ]
+  }
+]

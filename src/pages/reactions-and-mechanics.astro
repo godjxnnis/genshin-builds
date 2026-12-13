@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import reactionsData from '../data/reactions.json';
 import { resolveMemberSlug } from '../lib/characters';
 import {
   getBaseUrl,
@@ -7,15 +8,26 @@ import {
   getElementIconUrl,
 } from '../lib/icons';
 
+type MechanicCategory =
+  | 'stellar'
+  | 'lunar'
+  | 'hexerei'
+  | 'amplifying'
+  | 'transformative'
+  | 'dendro';
+
+type TeamTier = 'meta' | 'reworked';
+
 interface MechanicTeam {
   name: string;
+  tier: TeamTier;
   members: string[];
   note: string;
 }
 
 interface MechanicCard {
   id: string;
-  category: 'stellar' | 'hexerei' | 'classic';
+  category: MechanicCategory;
   categoryLabel: string;
   title: string;
   subtitle: string;
@@ -26,129 +38,34 @@ interface MechanicCard {
   teams: MechanicTeam[];
 }
 
-const mechanics: MechanicCard[] = [
-  {
-    id: 'stellar-swirl',
-    category: 'stellar',
-    categoryLabel: 'Stellar Glimmer',
-    title: 'Stellar Swirl (Cryo + Anemo)',
-    subtitle: 'Upgraded Cryo Swirl creating a Stellar Vortex',
-    elements: ['Cryo', 'Anemo'],
-    summary:
-      'Turns Cryo Swirl into Stellar Swirl under qualifying conditions: deals Anemo damage and spawns a Stellar Vortex that deals delayed AoE Cryo damage and can tier up on repeated triggers.',
-    howItWorks:
-      'Requires a qualifying enabler/passive in the party to trigger the upgraded reaction, while older Anemo and Cryo units help maintain Cryo aura, share EM, or shred resistances.',
-    keyCharacters:
-      'Enablers/drivers such as Yumemizuki Mizuki, Vesna, Odette, Anastasya, or Cryo Traveler — strong older roster picks include Sucrose, Faruzan, Qiqi, Diona, and Kaedehara Kazuha.',
-    teams: [
-      {
-        name: 'Mizuki with Legacy Supports',
-        members: ['Yumemizuki Mizuki', 'Faruzan', 'Sucrose', 'Diona'],
-        note: 'Great option if you lack newer 5★ supports, keeping Anemo Swirl and Cryo setup smooth.',
-      },
-      {
-        name: 'Legacy Anemo & Sustain Core',
-        members: ['Dendro Traveler', 'Sucrose', 'Qiqi', 'Diona'],
-        note: 'Practical setup using older characters to cover reaction support and healing.',
-      },
-    ],
-  },
-  {
-    id: 'stellar-conduct',
-    category: 'stellar',
-    categoryLabel: 'Stellar Glimmer',
-    title: 'Stellar Conduct (Cryo + Electro)',
-    subtitle: 'Cryo + Electro reaction geared toward single-target & field effects',
-    elements: ['Cryo', 'Electro'],
-    summary:
-      'Part of the Stellar Glimmer reaction family combining Cryo and Electro. Especially useful against single targets and offers bonus stats or resistance shred depending on your setup.',
-    howItWorks:
-      'Pairs consistent Cryo and Electro application. Even without newer Snezhnaya cores, older off-field Electro sub-DPS and Cryo supports can still build dependable teams.',
-    keyCharacters:
-      'Often paired with Sandrone, Odette, Anastasya, or Cryo Traveler — older roster options include Yae Miko, Fischl, Beidou, Diona, and Qiqi.',
-    teams: [
-      {
-        name: 'Electro Sub-DPS Core with Legacy Sustain',
-        members: ['Yae Miko', 'Fischl', 'Beidou', 'Diona'],
-        note: 'Strong off-field Electro coverage paired with Cryo healing/shielding from older characters.',
-      },
-    ],
-  },
-  {
-    id: 'hexerei',
-    category: 'hexerei',
-    categoryLabel: 'Hexerei',
-    title: 'Hexerei: Secret Rite (2+ Hexerei Characters)',
-    subtitle: 'Faction buffs for Hexenzirkel & Mondstadt roster characters',
-    elements: ['Pyro', 'Electro', 'Hydro', 'Anemo', 'Geo'],
-    summary:
-      'Once at least 2 Hexerei characters are in the party (after completing their unlock/quest), Hexerei: Secret Rite activates and enhances their kits and synergies.',
-    howItWorks:
-      'Very welcoming for returning players because many established characters belong to the group and gain noticeable team value.',
-    keyCharacters:
-      'Returning staples like Fischl, Sucrose, Mona, Albedo, Klee, Venti, and Razor — can also pair with newer Hexerei characters like Durin or Varka.',
-    teams: [
-      {
-        name: 'Classic Hexerei Duo with Fischl & Sucrose',
-        members: ['Fischl', 'Sucrose', 'Bennett', 'Xingqiu'],
-        note: 'Combines two familiar roster characters with Hexerei synergy alongside proven off-field supports.',
-      },
-      {
-        name: 'Mona + Fischl / Albedo Setup',
-        members: ['Mona', 'Fischl', 'Albedo', 'Zhongli'],
-        note: 'Comfortable option for older accounts since all four characters are long-standing staples.',
-      },
-    ],
-  },
-  {
-    id: 'classic-cores',
-    category: 'classic',
-    categoryLabel: 'Classic Synergies',
-    title: 'Proven Legacy Cores (Vaporize / Aggravate / Bloom)',
-    subtitle: 'Reliable teams built around established characters',
-    elements: ['Pyro', 'Hydro', 'Dendro', 'Electro'],
-    summary:
-      'While catching up on newer archetypes, classic reactions like Vaporize, Aggravate, and Bloom remain strong and consistent with older rosters.',
-    howItWorks:
-      'Focuses on clean element application order, Energy Recharge targets, and off-field sub-DPS synergy.',
-    keyCharacters:
-      'Hu Tao, Furina, Yelan, Zhongli, Bennett, Nahida, Fischl, Kaedehara Kazuha, Nilou, Collei, Barbara.',
-    teams: [
-      {
-        name: 'Hu Tao Double-Hydro / Furina Core',
-        members: ['Hu Tao', 'Furina', 'Yelan', 'Zhongli'],
-        note: 'High single-target damage backed by strong Hydro support and shield comfort.',
-      },
-      {
-        name: 'Aggravate / Spread with Fischl & Nahida',
-        members: ['Nahida', 'Fischl', 'Kaedehara Kazuha', 'Zhongli'],
-        note: 'Fischl and Nahida scale exceptionally well in Electro and Dendro reaction teams.',
-      },
-    ],
-  },
-];
-
+const mechanics = reactionsData as MechanicCard[];
+const totalTeamsCount = mechanics.reduce((sum, item) => sum + item.teams.length, 0);
 const baseUrl = getBaseUrl();
+
+const tierLabels: Record<TeamTier, string> = {
+  meta: 'Meta',
+  reworked: 'Reworked / Legacy',
+};
 ---
 
 <BaseLayout
   title="Reactions & Mechanics – Genshin Builds"
-  description="Overview of Stellar Glimmer, Hexerei, and classic reaction team synergies."
+  description="Complete guide to Stellar Glimmer, Lunar Reactions, Hexerei, and all classic elemental reactions with Meta and reworked-character teams."
 >
   <h1>Reactions &amp; Mechanics</h1>
   <p class="page-lead">
-    Overview of newer systems like <strong>Stellar Glimmer</strong> (<em>Stellar Swirl</em> &amp;
-    <em>Stellar Conduct</em>) and <strong>Hexerei</strong> — including team ideas that work with
-    older returning-player rosters.
+    Overview of <strong>Stellar Glimmer</strong>, <strong>Lunar Reactions</strong>,
+    <strong>Hexerei: Secret Rite</strong>, and all classic elemental reactions — each with
+    <strong>Meta</strong> compositions and teams built around <strong>reworked / legacy</strong> characters.
   </p>
 
   <div class="filters">
     <div class="filter-group">
-      <label for="mechanics-search">Search mechanic or character</label>
+      <label for="mechanics-search">Search reaction or character</label>
       <input
         id="mechanics-search"
         type="search"
-        placeholder="e.g. Stellar Swirl, Hexerei, Fischl, Sucrose..."
+        placeholder="e.g. Lunar-Charged, Stellar Swirl, Fischl, Sucrose..."
         autocomplete="off"
       />
     </div>
@@ -158,23 +75,54 @@ const baseUrl = getBaseUrl();
       <select id="mechanics-category">
         <option value="all">All Categories</option>
         <option value="stellar">Stellar Glimmer</option>
+        <option value="lunar">Lunar Reactions</option>
         <option value="hexerei">Hexerei</option>
-        <option value="classic">Classic Synergies</option>
+        <option value="amplifying">Amplifying (Vape &amp; Melt)</option>
+        <option value="transformative">Transformative</option>
+        <option value="dendro">Dendro &amp; Catalyze</option>
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label for="mechanics-element">Element</label>
+      <select id="mechanics-element">
+        <option value="all">All Elements</option>
+        <option value="Pyro">Pyro</option>
+        <option value="Hydro">Hydro</option>
+        <option value="Cryo">Cryo</option>
+        <option value="Electro">Electro</option>
+        <option value="Dendro">Dendro</option>
+        <option value="Anemo">Anemo</option>
+        <option value="Geo">Geo</option>
+      </select>
+    </div>
+
+    <div class="filter-group">
+      <label for="mechanics-team-type">Team Type</label>
+      <select id="mechanics-team-type">
+        <option value="all">All Team Types</option>
+        <option value="meta">Meta Teams</option>
+        <option value="reworked">Reworked / Legacy</option>
       </select>
     </div>
 
     <button id="mechanics-reset" type="button">Reset Filters</button>
   </div>
 
+  <p id="mechanics-count" class="result-count">
+    {mechanics.length} Reactions · {totalTeamsCount} Example Teams
+  </p>
+
   <div id="mechanics-list" class="mechanics-grid">
     {mechanics.map((item) => {
-      const searchableText = [
+      const cardSearchable = [
         item.title,
         item.subtitle,
         item.categoryLabel,
         item.summary,
+        item.howItWorks,
         item.keyCharacters,
-        ...item.teams.flatMap((t) => [t.name, t.note, ...t.members]),
+        ...item.elements,
       ]
         .join(' ')
         .toLowerCase();
@@ -183,7 +131,8 @@ const baseUrl = getBaseUrl();
         <article
           class="mechanic-card"
           data-category={item.category}
-          data-search={searchableText}
+          data-elements={item.elements.join(',')}
+          data-search={cardSearchable}
         >
           <div class="mechanic-card-top">
             <span class="badge badge-accent">{item.categoryLabel}</span>
@@ -217,69 +166,84 @@ const baseUrl = getBaseUrl();
           <p class="mechanic-copy"><strong>Key Characters &amp; Alternatives:</strong> {item.keyCharacters}</p>
 
           <div class="mechanic-teams">
-            {item.teams.map((team) => (
-              <div class="team-box">
-                <strong class="team-title">{team.name}</strong>
-                <div class="team-members">
-                  {team.members.map((member) => {
-                    const targetSlug = resolveMemberSlug(member);
-                    const memberIconUrl = getCharacterIconUrl(member);
-                    const content = (
-                      <>
-                        {targetSlug && (
-                          <span class="member-owned-dot" data-member-slug={targetSlug} title="In My Roster" hidden>
-                            ✓
-                          </span>
-                        )}
-                        {memberIconUrl ? (
-                          <>
-                            <img
-                              class="team-member-icon"
-                              src={memberIconUrl}
-                              alt={member}
-                              width="106"
-                              height="106"
-                              loading="lazy"
-                              onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='flex';"
-                            />
-                            <span class="team-member-fallback" style="display:none;" aria-hidden="true">
+            {item.teams.map((team) => {
+              const teamSearchable = [team.name, team.note, tierLabels[team.tier], ...team.members]
+                .join(' ')
+                .toLowerCase();
+
+              return (
+                <div
+                  class="team-box"
+                  data-tier={team.tier}
+                  data-team-search={teamSearchable}
+                >
+                  <div class="team-box-header">
+                    <strong class="team-title">{team.name}</strong>
+                    <span class={`badge badge-tier-${team.tier}`}>
+                      {tierLabels[team.tier]}
+                    </span>
+                  </div>
+                  <div class="team-members">
+                    {team.members.map((member) => {
+                      const targetSlug = resolveMemberSlug(member);
+                      const memberIconUrl = getCharacterIconUrl(member);
+                      const content = (
+                        <>
+                          {targetSlug && (
+                            <span class="member-owned-dot" data-member-slug={targetSlug} title="In My Roster" hidden>
+                              ✓
+                            </span>
+                          )}
+                          {memberIconUrl ? (
+                            <>
+                              <img
+                                class="team-member-icon"
+                                src={memberIconUrl}
+                                alt={member}
+                                width="106"
+                                height="106"
+                                loading="lazy"
+                                onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='flex';"
+                              />
+                              <span class="team-member-fallback" style="display:none;" aria-hidden="true">
+                                {member.slice(0, 2).toUpperCase()}
+                              </span>
+                            </>
+                          ) : (
+                            <span class="team-member-fallback" style="display:flex;" aria-hidden="true">
                               {member.slice(0, 2).toUpperCase()}
                             </span>
-                          </>
-                        ) : (
-                          <span class="team-member-fallback" style="display:flex;" aria-hidden="true">
-                            {member.slice(0, 2).toUpperCase()}
-                          </span>
-                        )}
-                        <span class="team-member-name">{member}</span>
-                      </>
-                    );
+                          )}
+                          <span class="team-member-name">{member}</span>
+                        </>
+                      );
 
-                    return targetSlug ? (
-                      <a
-                        class="team-member-card team-member-link"
-                        href={`${baseUrl}characters/${targetSlug}/`}
-                        title={`Open ${member} build`}
-                      >
-                        {content}
-                      </a>
-                    ) : (
-                      <div class="team-member-card" title={member}>
-                        {content}
-                      </div>
-                    );
-                  })}
+                      return targetSlug ? (
+                        <a
+                          class="team-member-card team-member-link"
+                          href={`${baseUrl}characters/${targetSlug}/`}
+                          title={`Open ${member} build`}
+                        >
+                          {content}
+                        </a>
+                      ) : (
+                        <div class="team-member-card" title={member}>
+                          {content}
+                        </div>
+                      );
+                    })}
+                  </div>
+                  <p class="rank-note">{team.note}</p>
                 </div>
-                <p class="rank-note">{team.note}</p>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </article>
       );
     })}
   </div>
 
-  <p id="mechanics-empty" class="empty-state" hidden>No matching mechanics or teams found.</p>
+  <p id="mechanics-empty" class="empty-state" hidden>No matching reactions or teams found.</p>
 
   <script>
     import { initMechanicsRoster } from '../scripts/roster';

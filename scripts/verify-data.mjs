@@ -150,6 +150,36 @@ for (const p of indexPaths) {
   if (!diskPaths.has(p)) errors.push(`_index.json has stale path "${p}"`);
 }
 
+const REACTIONS_PATH = path.resolve('src/data/reactions.json');
+if (fs.existsSync(REACTIONS_PATH)) {
+  const reactions = JSON.parse(fs.readFileSync(REACTIONS_PATH, 'utf8'));
+  const validTiers = new Set(['meta', 'reworked']);
+  for (const reaction of reactions) {
+    if (!reaction.id || !reaction.title || !Array.isArray(reaction.teams) || reaction.teams.length === 0) {
+      errors.push(`reactions.json: invalid reaction entry "${reaction.id || 'unknown'}"`);
+      continue;
+    }
+    for (const el of reaction.elements ?? []) {
+      if (!resolveFromMap(elementMap, el)) {
+        errors.push(`reactions.json (${reaction.id}): missing element icon for "${el}"`);
+      }
+    }
+    for (const team of reaction.teams) {
+      if (!validTiers.has(team.tier)) {
+        errors.push(`reactions.json (${reaction.id} / ${team.name}): invalid tier "${team.tier}"`);
+      }
+      if (!Array.isArray(team.members) || team.members.length !== 4) {
+        errors.push(`reactions.json (${reaction.id} / ${team.name}): expected 4 team members`);
+      }
+      for (const member of team.members ?? []) {
+        if (!resolveFromMap(charMap, member, CHARACTER_ALIASES)) {
+          errors.push(`reactions.json (${reaction.id} / ${team.name}): missing character icon for "${member}"`);
+        }
+      }
+    }
+  }
+}
+
 if (warnings.length) {
   console.warn('Warnings:\n' + warnings.map((w) => `  - ${w}`).join('\n'));
 }
