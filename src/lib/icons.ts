@@ -1,24 +1,39 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+export function getBaseUrl(): string {
+  const base = import.meta.env.BASE_URL;
+  return base.endsWith('/') ? base : `${base}/`;
+}
+
+export function withBase(assetPath: string): string {
+  return `${getBaseUrl()}${assetPath.replace(/^\/+/, '')}`;
+}
+
 export function normalizeName(value: string): string {
   return value
     .toLowerCase()
     .normalize('NFD')
     .replace(/[\u0300-\u036f]/g, '')
-    // Optionale ID am Ende wie "_15044" oder "-15044" entfernen
+    // Strip optional trailing numeric ID such as "_15044" or "-15044"
     .replace(/[_-]\d{4,6}$/, '')
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
 }
 
-function withBase(path: string): string {
-  const base = import.meta.env.BASE_URL.endsWith('/')
-    ? import.meta.env.BASE_URL
-    : `${import.meta.env.BASE_URL}/`;
-  return `${base}${path.replace(/^\/+/, '')}`;
+export function stripParentheticals(value: string): string {
+  return value.replace(/\s*\([^)]*\)/g, '').trim();
+}
+
+export interface ResolvedIcon {
+  label: string;
+  url: string;
 }
 
 type IconMap = Record<string, string>;
 
-const CHARACTER_ALIASES: Record<string, string[]> = {
+export const CHARACTER_ALIASES: Record<string, string[]> = {
   kazuha: ['kaedehara-kazuha'],
   'kaedehara-kazuha': ['kazuha'],
   ayaka: ['kamisato-ayaka'],
@@ -37,11 +52,39 @@ const CHARACTER_ALIASES: Record<string, string[]> = {
   'pyro-traveler': ['traveler-pyro', 'aether-pyro', 'lumine-pyro', 'traveler'],
 };
 
-function buildIconMap(globResult: Record<string, unknown>, folderName: string): IconMap {
-  const map: IconMap = {};
+const GENERIC_ARTIFACT_KEYS = new Set([
+  'atk',
+  'em',
+  'er',
+  'hp',
+  'def',
+  'atk-em',
+  '2pc-atk-em',
+]);
 
-  for (const fullPath of Object.keys(globResult)) {
-    const fileName = fullPath.split('/').pop() ?? '';
+function resolvePublicImagesDir(folderName: string): string | undefined {
+  const fromCwd = path.resolve(process.cwd(), 'public', 'images', folderName);
+  if (fs.existsSync(fromCwd)) return fromCwd;
+
+  const fromModule = path.resolve(
+    fileURLToPath(new URL('../../public/images', import.meta.url)),
+    folderName
+  );
+  if (fs.existsSync(fromModule)) return fromModule;
+
+  return undefined;
+}
+
+/**
+ * Scan public/images/<folderName> at build time using node:fs so Vite does not
+ * duplicate static public assets into dist/_astro/.
+ */
+function buildIconMap(folderName: string): IconMap {
+  const map: IconMap = {};
+  const dir = resolvePublicImagesDir(folderName);
+  if (!dir) return map;
+
+  for (const fileName of fs.readdirSync(dir)) {
     if (!fileName.toLowerCase().endsWith('.webp')) continue;
 
     const baseNameWithoutExt = fileName.replace(/\.webp$/i, '');
@@ -56,38 +99,34 @@ function buildIconMap(globResult: Record<string, unknown>, folderName: string): 
   return map;
 }
 
-const characterFiles = import.meta.glob('../../public/images/characters/*.webp', { eager: true });
-const weaponFiles = import.meta.glob('../../public/images/weapons/*.webp', { eager: true });
-const artifactFiles = import.meta.glob('../../public/images/artifacts/*.webp', { eager: true });
-const elementFiles = import.meta.glob('../../public/images/elements/*.webp', { eager: true });
-const weaponTypeFiles = import.meta.glob('../../public/images/weapon-types/*.webp', { eager: true });
-
-const characterMap = buildIconMap(characterFiles, 'characters');
-const weaponMap = buildIconMap(weaponFiles, 'weapons');
-const artifactMap = buildIconMap(artifactFiles, 'artifacts');
-const elementMap = buildIconMap(elementFiles, 'elements');
-const weaponTypeMap = buildIconMap(weaponTypeFiles, 'weapon-types');
+const characterMap = buildIconMap('characters');
+const weaponMap = buildIconMap('weapons');
+const artifactMap = buildIconMap('artifacts');
+const elementMap = buildIconMap('elements');
+const weaponTypeMap = buildIconMap('weapon-types');
 
 function resolveIcon(
   map: IconMap,
-  folderName: string,
   rawName: string,
   aliases?: Record<string, string[]>
-): string {
-  const key = normalizeName(rawName);
-  if (key && map[key]) {
-    return map[key];
-  }
+): string | undefined {
+  const candidates = [rawName, stripParentheticals(rawName)];
 
-  const candidateKeys = aliases?.[key] ?? [];
-  for (const aliasKey of candidateKeys) {
-    const normalizedAlias = normalizeName(aliasKey);
-    if (normalizedAlias && map[normalizedAlias]) {
-      return map[normalizedAlias];
+  for (const candidate of candidates) {
+    const key = normalizeName(candidate);
+    if (!key) continue;
+
+    if (map[key]) {
+      return map[key];
     }
-  }
 
-  if (key) {
+    for (const aliasKey of aliases?.[key] ?? []) {
+      const normalizedAlias = normalizeName(aliasKey);
+      if (normalizedAlias && map[normalizedAlias]) {
+        return map[normalizedAlias];
+      }
+    }
+
     const partialMatchKey = Object.keys(map).find(
       (mapKey) => mapKey.endsWith(`-${key}`) || mapKey.startsWith(`${key}-`)
     );
@@ -96,26 +135,69 @@ function resolveIcon(
     }
   }
 
-  return withBase(`images/${folderName}/${key}.webp`);
+  return undefined;
 }
 
-export function getCharacterIconUrl(slugOrName: string): string {
-  return resolveIcon(characterMap, 'characters', slugOrName, CHARACTER_ALIASES);
+export function getCharacterIconUrl(slugOrName: string): string | undefined {
+  return resolveIcon(characterMap, slugOrName, CHARACTER_ALIASES);
 }
 
-export function getWeaponIconUrl(weaponName: string): string {
-  return resolveIcon(weaponMap, 'weapons', weaponName);
+export function getWeaponIconUrl(weaponName: string): string | undefined {
+  return getWeaponIconUrls(weaponName)[0]?.url;
 }
 
-export function getArtifactIconUrl(setName: string): string {
-  const cleaned = setName.replace(/^\d+\s*x\s*/i, '').split('+')[0].trim();
-  return resolveIcon(artifactMap, 'artifacts', cleaned);
+export function getWeaponIconUrls(weaponName: string): ResolvedIcon[] {
+  const parts = stripParentheticals(weaponName)
+    .split('/')
+    .map((part) => part.trim())
+    .filter(Boolean);
+
+  const seenUrls = new Set<string>();
+  const resolved: ResolvedIcon[] = [];
+
+  for (const part of parts) {
+    const url = resolveIcon(weaponMap, part);
+    if (url && !seenUrls.has(url)) {
+      seenUrls.add(url);
+      resolved.push({ label: part, url });
+    }
+  }
+
+  return resolved;
 }
 
-export function getElementIconUrl(elementName: string): string {
-  return resolveIcon(elementMap, 'elements', elementName);
+export function getArtifactIconUrl(setName: string): string | undefined {
+  return getArtifactIconUrls(setName)[0]?.url;
 }
 
-export function getWeaponTypeIconUrl(weaponTypeName: string): string {
-  return resolveIcon(weaponTypeMap, 'weapon-types', weaponTypeName);
+export function getArtifactIconUrls(setName: string): ResolvedIcon[] {
+  const parts = stripParentheticals(setName)
+    .split('/')
+    .flatMap((segment) => segment.split('+'))
+    .map((part) => part.replace(/^\s*\d+\s*(?:x|pc)\s*/i, '').trim())
+    .filter(Boolean);
+
+  const seenUrls = new Set<string>();
+  const resolved: ResolvedIcon[] = [];
+
+  for (const part of parts) {
+    const key = normalizeName(part);
+    if (!key || GENERIC_ARTIFACT_KEYS.has(key)) continue;
+
+    const url = resolveIcon(artifactMap, part);
+    if (url && !seenUrls.has(url)) {
+      seenUrls.add(url);
+      resolved.push({ label: part, url });
+    }
+  }
+
+  return resolved;
+}
+
+export function getElementIconUrl(elementName: string): string | undefined {
+  return resolveIcon(elementMap, elementName);
+}
+
+export function getWeaponTypeIconUrl(weaponTypeName: string): string | undefined {
+  return resolveIcon(weaponTypeMap, weaponTypeName);
 }

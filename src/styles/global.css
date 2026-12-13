@@ -106,6 +106,14 @@ img {
   border-color: var(--border-subtle);
 }
 
+.nav-link:focus-visible,
+.back-link:focus-visible,
+.roster-card-link:focus-visible,
+.team-member-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
 .nav-link.is-active {
   color: var(--text-primary);
   background: linear-gradient(135deg, rgba(56, 189, 248, 0.18), rgba(192, 132, 252, 0.14));
@@ -147,7 +155,7 @@ h3 {
   color: var(--text-secondary);
 }
 
-/* Filterleiste & Suche */
+/* Filter bar & search */
 .filters {
   display: flex;
   flex-wrap: wrap;
@@ -202,7 +210,7 @@ h3 {
 
 #reset-filters,
 #mechanics-reset,
-button {
+.owned-toggle-btn {
   background: linear-gradient(180deg, #212c42 0%, #172031 100%);
   color: var(--text-primary);
   border: 1px solid var(--border-strong);
@@ -217,10 +225,17 @@ button {
 
 #reset-filters:hover,
 #mechanics-reset:hover,
-button:hover {
+.owned-toggle-btn:hover {
   transform: translateY(-1px);
   border-color: var(--accent);
   box-shadow: 0 0 14px rgba(56, 189, 248, 0.2);
+}
+
+#reset-filters:focus-visible,
+#mechanics-reset:focus-visible,
+.owned-toggle-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .result-count {
@@ -229,7 +244,17 @@ button:hover {
   color: var(--text-secondary);
 }
 
-/* Startseite: Flashy Charakter-Roster-Grid */
+.empty-state {
+  margin: 1.5rem 0 0;
+  padding: 1.25rem 1.1rem;
+  text-align: center;
+  color: var(--text-secondary);
+  background: var(--bg-surface);
+  border: 1px dashed var(--border-strong);
+  border-radius: 10px;
+}
+
+/* Home: Character roster grid */
 .roster-grid {
   list-style: none;
   margin: 0;
@@ -373,10 +398,19 @@ button:hover {
 
 .roster-card:hover .roster-top-roster-btn,
 .roster-card:focus-within .roster-top-roster-btn,
-.roster-top-roster-btn:focus-visible {
+.roster-top-roster-btn:focus-visible,
+.roster-top-roster-btn.is-owned {
   opacity: 1;
   transform: translateY(0);
   pointer-events: auto;
+}
+
+@media (hover: none) {
+  .roster-top-roster-btn {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
 }
 
 .roster-top-roster-btn:hover {
@@ -523,7 +557,7 @@ button:hover {
 .badge-el-cryo { border-color: rgba(125, 211, 252, 0.5); background: rgba(125, 211, 252, 0.16); color: #e0f2fe; }
 .badge-el-geo { border-color: rgba(250, 204, 21, 0.5); background: rgba(250, 204, 21, 0.16); color: #fef08a; }
 
-/* Reactions & Mechanics Seite */
+/* Reactions & Mechanics page */
 .mechanics-grid {
   display: flex;
   flex-direction: column;
@@ -588,7 +622,7 @@ button:hover {
   margin-top: 1rem;
 }
 
-/* Detailseite: Topbar, Combat & Sektionen */
+/* Detail page: Topbar, combat & sections */
 .detail-topbar {
   display: flex;
   align-items: center;
@@ -709,7 +743,7 @@ button:hover {
   color: var(--text-primary);
 }
 
-/* Ranking-Tabellen (Waffen & Artefakte) */
+/* Ranking tables (Weapons & Artifacts) */
 .guide-table-wrap {
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
@@ -763,7 +797,7 @@ button:hover {
 
 .col-item {
   width: 290px;
-  white-space: nowrap;
+  white-space: normal;
 }
 
 .col-notes {
@@ -772,9 +806,16 @@ button:hover {
 }
 
 .guide-item-cell {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: 0.7rem;
+}
+
+.guide-item-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
 }
 
 .guide-item-icon {
@@ -985,5 +1026,14 @@ button:hover {
   .col-item {
     white-space: normal;
     min-width: 190px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
   }
 }

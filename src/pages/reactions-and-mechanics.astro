@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { resolveMemberSlug } from '../lib/characters';
 import {
-  normalizeName,
+  getBaseUrl,
   getCharacterIconUrl,
   getElementIconUrl,
 } from '../lib/icons';
@@ -23,68 +24,6 @@ interface MechanicCard {
   howItWorks: string;
   keyCharacters: string;
   teams: MechanicTeam[];
-}
-
-interface CharacterJsonData {
-  id?: string;
-  name?: string;
-}
-
-const characterModules = import.meta.glob('../data/characters/**/*.json', { eager: true });
-
-const slugLookup: Record<string, string> = {};
-for (const [path, mod] of Object.entries(characterModules)) {
-  const fileName = path.split('/').pop() ?? '';
-  if (fileName.startsWith('_')) continue;
-
-  const fileSlug = path.split('/').pop()?.replace('.json', '') ?? 'character';
-  const data = ((mod as { default?: CharacterJsonData }).default ?? mod) as CharacterJsonData;
-  const slug = typeof data.id === 'string' && data.id.trim() ? data.id.trim() : fileSlug;
-  const name = typeof data.name === 'string' && data.name.trim() ? data.name.trim() : fileSlug;
-
-  for (const rawKey of [slug, name, fileSlug]) {
-    const key = normalizeName(rawKey);
-    if (key && !slugLookup[key]) {
-      slugLookup[key] = slug;
-    }
-  }
-}
-
-const MEMBER_ALIASES: Record<string, string[]> = {
-  kazuha: ['kaedehara-kazuha'],
-  'kaedehara-kazuha': ['kazuha'],
-  ayaka: ['kamisato-ayaka'],
-  'kamisato-ayaka': ['ayaka'],
-  ayato: ['kamisato-ayato'],
-  'kamisato-ayato': ['ayato'],
-  raiden: ['raiden-shogun'],
-  'raiden-shogun': ['raiden'],
-  kokomi: ['sangonomiya-kokomi'],
-  'sangonomiya-kokomi': ['kokomi'],
-  'dendro-traveler': ['traveler-dendro', 'traveler'],
-  'anemo-traveler': ['traveler-anemo', 'traveler'],
-  'geo-traveler': ['traveler-geo', 'traveler'],
-  'electro-traveler': ['traveler-electro', 'traveler'],
-  'hydro-traveler': ['traveler-hydro', 'traveler'],
-  'pyro-traveler': ['traveler-pyro', 'traveler'],
-};
-
-function resolveMemberSlug(memberName: string): string | undefined {
-  const key = normalizeName(memberName);
-  if (!key) return undefined;
-  if (slugLookup[key]) return slugLookup[key];
-
-  for (const alias of MEMBER_ALIASES[key] ?? []) {
-    const aliasKey = normalizeName(alias);
-    if (aliasKey && slugLookup[aliasKey]) {
-      return slugLookup[aliasKey];
-    }
-  }
-
-  const partialKey = Object.keys(slugLookup).find(
-    (k) => k.endsWith(`-${key}`) || k.startsWith(`${key}-`)
-  );
-  return partialKey ? slugLookup[partialKey] : undefined;
 }
 
 const mechanics: MechanicCard[] = [
@@ -189,12 +128,13 @@ const mechanics: MechanicCard[] = [
   },
 ];
 
-const baseUrl = import.meta.env.BASE_URL.endsWith('/')
-  ? import.meta.env.BASE_URL
-  : `${import.meta.env.BASE_URL}/`;
+const baseUrl = getBaseUrl();
 ---
 
-<BaseLayout title="Reactions & Mechanics – Genshin Builds">
+<BaseLayout
+  title="Reactions & Mechanics – Genshin Builds"
+  description="Overview of Stellar Glimmer, Hexerei, and classic reaction team synergies."
+>
   <h1>Reactions &amp; Mechanics</h1>
   <p class="page-lead">
     Overview of newer systems like <strong>Stellar Glimmer</strong> (<em>Stellar Swirl</em> &amp;
@@ -248,20 +188,25 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
           <div class="mechanic-card-top">
             <span class="badge badge-accent">{item.categoryLabel}</span>
             <div class="character-card-badges">
-              {item.elements.map((el) => (
-                <span class={`badge badge-with-icon badge-el-${el.toLowerCase()}`}>
-                  <img
-                    class="mini-icon"
-                    src={getElementIconUrl(el)}
-                    alt=""
-                    width="16"
-                    height="16"
-                    loading="lazy"
-                    onerror="this.style.display='none'"
-                  />
-                  {el}
-                </span>
-              ))}
+              {item.elements.map((el) => {
+                const elIconUrl = getElementIconUrl(el);
+                return (
+                  <span class={`badge badge-with-icon badge-el-${el.toLowerCase()}`}>
+                    {elIconUrl && (
+                      <img
+                        class="mini-icon"
+                        src={elIconUrl}
+                        alt=""
+                        width="16"
+                        height="16"
+                        loading="lazy"
+                        onerror="this.style.display='none'"
+                      />
+                    )}
+                    {el}
+                  </span>
+                );
+              })}
             </div>
           </div>
 
@@ -278,6 +223,7 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
                 <div class="team-members">
                   {team.members.map((member) => {
                     const targetSlug = resolveMemberSlug(member);
+                    const memberIconUrl = getCharacterIconUrl(member);
                     const content = (
                       <>
                         {targetSlug && (
@@ -285,18 +231,26 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
                             ✓
                           </span>
                         )}
-                        <img
-                          class="team-member-icon"
-                          src={getCharacterIconUrl(member)}
-                          alt={member}
-                          width="106"
-                          height="106"
-                          loading="lazy"
-                          onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='flex';"
-                        />
-                        <span class="team-member-fallback" style="display:none;" aria-hidden="true">
-                          {member.slice(0, 2).toUpperCase()}
-                        </span>
+                        {memberIconUrl ? (
+                          <>
+                            <img
+                              class="team-member-icon"
+                              src={memberIconUrl}
+                              alt={member}
+                              width="106"
+                              height="106"
+                              loading="lazy"
+                              onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='flex';"
+                            />
+                            <span class="team-member-fallback" style="display:none;" aria-hidden="true">
+                              {member.slice(0, 2).toUpperCase()}
+                            </span>
+                          </>
+                        ) : (
+                          <span class="team-member-fallback" style="display:flex;" aria-hidden="true">
+                            {member.slice(0, 2).toUpperCase()}
+                          </span>
+                        )}
                         <span class="team-member-name">{member}</span>
                       </>
                     );
@@ -325,67 +279,10 @@ const baseUrl = import.meta.env.BASE_URL.endsWith('/')
     })}
   </div>
 
-  <p id="mechanics-empty" hidden>No matching mechanics or teams found.</p>
+  <p id="mechanics-empty" class="empty-state" hidden>No matching mechanics or teams found.</p>
 
-  <script is:inline>
-    const ROSTER_STORAGE_KEY = 'genshin_owned_characters_v1';
-
-    function loadOwnedSet() {
-      try {
-        const raw = localStorage.getItem(ROSTER_STORAGE_KEY);
-        const parsed = raw ? JSON.parse(raw) : [];
-        return new Set(Array.isArray(parsed) ? parsed : []);
-      } catch {
-        return new Set();
-      }
-    }
-
-    function syncMechanicsOwnedDots() {
-      const ownedSet = loadOwnedSet();
-      const dots = document.querySelectorAll('.member-owned-dot[data-member-slug]');
-      for (const dot of dots) {
-        const mSlug = dot.getAttribute('data-member-slug') || '';
-        dot.hidden = !ownedSet.has(mSlug);
-      }
-    }
-
-    const mSearch = document.getElementById('mechanics-search');
-    const mCategory = document.getElementById('mechanics-category');
-    const mReset = document.getElementById('mechanics-reset');
-    const mCards = Array.from(document.querySelectorAll('#mechanics-list .mechanic-card'));
-    const mEmpty = document.getElementById('mechanics-empty');
-
-    function filterMechanics() {
-      syncMechanicsOwnedDots();
-      const q = mSearch ? mSearch.value.trim().toLowerCase() : '';
-      const cat = mCategory ? mCategory.value : 'all';
-      let visible = 0;
-
-      for (const card of mCards) {
-        const cardCat = card.dataset.category || '';
-        const cardText = card.dataset.search || '';
-        const okCat = cat === 'all' || cardCat === cat;
-        const okSearch = !q || cardText.includes(q);
-        const show = okCat && okSearch;
-
-        card.hidden = !show;
-        if (show) visible += 1;
-      }
-
-      if (mEmpty) {
-        mEmpty.hidden = visible > 0;
-      }
-    }
-
-    mSearch?.addEventListener('input', filterMechanics);
-    mCategory?.addEventListener('change', filterMechanics);
-    mReset?.addEventListener('click', () => {
-      if (mSearch) mSearch.value = '';
-      if (mCategory) mCategory.value = 'all';
-      filterMechanics();
-    });
-
-    window.addEventListener('storage', filterMechanics);
-    filterMechanics();
+  <script>
+    import { initMechanicsRoster } from '../scripts/roster';
+    initMechanicsRoster();
   </script>
 </BaseLayout>

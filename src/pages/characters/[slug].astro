@@ -1,146 +1,34 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import {
-  normalizeName,
+  ALL_CHARACTERS,
+  resolveMemberSlug,
+  type ArtifactSetItem,
+  type CharacterData,
+  type EndgameStatItem,
+  type TeamItem,
+  type WeaponItem,
+} from '../../lib/characters';
+import {
+  getArtifactIconUrls,
+  getBaseUrl,
   getCharacterIconUrl,
-  getWeaponIconUrl,
-  getArtifactIconUrl,
   getElementIconUrl,
+  getWeaponIconUrls,
   getWeaponTypeIconUrl,
 } from '../../lib/icons';
 
-interface WeaponItem {
-  rank?: number;
-  name?: string;
-  note?: string;
-}
-
-interface ArtifactSetItem {
-  rank?: number;
-  pieces?: string;
-  note?: string;
-}
-
-interface EndgameStatItem {
-  stat?: string;
-  target?: string;
-}
-
-interface TeamItem {
-  name?: string;
-  members?: string[];
-  note?: string;
-}
-
-interface CharacterData {
-  id?: string;
-  name?: string;
-  rarity?: number;
-  element?: string;
-  weaponType?: string;
-  role?: string;
-  energyRecharge?: string;
-  rotation?: string;
-  combatNotes?: string[];
-  talentPriority?: string;
-  constellations?: string;
-  weapons?: WeaponItem[];
-  artifacts?: {
-    sets?: ArtifactSetItem[];
-    mainStats?: {
-      sands?: string[];
-      goblet?: string[];
-      circlet?: string[];
-    };
-    substats?: string[];
-  };
-  endgameStats?: EndgameStatItem[];
-  teams?: TeamItem[];
-}
-
 export function getStaticPaths() {
-  const characterModules = import.meta.glob('../../data/characters/**/*.json', { eager: true });
-
-  const entries = Object.entries(characterModules)
-    .filter(([path]) => {
-      const fileName = path.split('/').pop() ?? '';
-      return !fileName.startsWith('_');
-    })
-    .map(([path, mod]) => {
-      const fileSlug = path.split('/').pop()?.replace('.json', '') ?? 'character';
-      const data = ((mod as { default?: CharacterData }).default ?? mod) as CharacterData;
-      const slug = typeof data.id === 'string' && data.id.trim() ? data.id.trim() : fileSlug;
-      const name = typeof data.name === 'string' && data.name.trim() ? data.name.trim() : fileSlug;
-      const character: CharacterData = {
-        ...data,
-        name,
-      };
-
-      return { slug, name, fileSlug, character };
-    });
-
-  const slugLookup: Record<string, string> = {};
-  for (const item of entries) {
-    const keys = [
-      normalizeName(item.slug),
-      normalizeName(item.name),
-      normalizeName(item.fileSlug),
-    ];
-    for (const key of keys) {
-      if (key && !slugLookup[key]) {
-        slugLookup[key] = item.slug;
-      }
-    }
-  }
-
-  return entries.map(({ slug, character }) => ({
+  return ALL_CHARACTERS.map(({ slug, character }) => ({
     params: { slug },
-    props: { character, slug, slugLookup },
+    props: { character, slug },
   }));
 }
 
-const { character, slug, slugLookup } = Astro.props as {
+const { character, slug } = Astro.props as {
   character: CharacterData;
   slug: string;
-  slugLookup: Record<string, string>;
 };
-
-const TEAM_MEMBER_ALIASES: Record<string, string[]> = {
-  kazuha: ['kaedehara-kazuha'],
-  'kaedehara-kazuha': ['kazuha'],
-  ayaka: ['kamisato-ayaka'],
-  'kamisato-ayaka': ['ayaka'],
-  ayato: ['kamisato-ayato'],
-  'kamisato-ayato': ['ayato'],
-  raiden: ['raiden-shogun'],
-  'raiden-shogun': ['raiden'],
-  kokomi: ['sangonomiya-kokomi'],
-  'sangonomiya-kokomi': ['kokomi'],
-  'dendro-traveler': ['traveler-dendro', 'traveler'],
-  'anemo-traveler': ['traveler-anemo', 'traveler'],
-  'geo-traveler': ['traveler-geo', 'traveler'],
-  'electro-traveler': ['traveler-electro', 'traveler'],
-  'hydro-traveler': ['traveler-hydro', 'traveler'],
-  'pyro-traveler': ['traveler-pyro', 'traveler'],
-};
-
-function resolveMemberSlug(memberName: string): string | undefined {
-  const key = normalizeName(memberName);
-  if (!key) return undefined;
-  if (slugLookup[key]) return slugLookup[key];
-
-  for (const alias of TEAM_MEMBER_ALIASES[key] ?? []) {
-    const aliasKey = normalizeName(alias);
-    if (aliasKey && slugLookup[aliasKey]) {
-      return slugLookup[aliasKey];
-    }
-  }
-
-  const partialKey = Object.keys(slugLookup).find(
-    (k) => k.endsWith(`-${key}`) || k.startsWith(`${key}-`)
-  );
-  return partialKey ? slugLookup[partialKey] : undefined;
-}
 
 function isEnergyRechargeStat(statLabel: string): boolean {
   const normalized = statLabel.trim().toLowerCase();
@@ -158,9 +46,7 @@ const displayName = character.name ?? 'Character';
 const heroIconUrl = getCharacterIconUrl(displayName || slug);
 const elementIconUrl = character.element ? getElementIconUrl(character.element) : undefined;
 const weaponTypeIconUrl = character.weaponType ? getWeaponTypeIconUrl(character.weaponType) : undefined;
-const baseUrl = import.meta.env.BASE_URL.endsWith('/')
-  ? import.meta.env.BASE_URL
-  : `${import.meta.env.BASE_URL}/`;
+const baseUrl = getBaseUrl();
 
 const sortedWeapons = (character.weapons ?? [])
   .filter((w): w is WeaponItem & { name: string } => typeof w?.name === 'string' && w.name.length > 0)
@@ -219,7 +105,10 @@ const constellationsInfo =
   character.constellations || 'Functional at C0; early constellations mainly add comfort, energy smoothing, or team buffs.';
 ---
 
-<BaseLayout title={`${displayName} – Genshin Builds`}>
+<BaseLayout
+  title={`${displayName} – Genshin Builds`}
+  description={`${displayName} build guide: best weapons, artifact sets, main stats, substats, ER targets, and teams.`}
+>
   <div class="detail-topbar">
     <a class="back-link" href={baseUrl}>← Back to Roster</a>
     <button
@@ -235,14 +124,16 @@ const constellationsInfo =
 
   <section class="hero-card">
     <div class="hero-title-row">
-      <img
-        class="hero-avatar"
-        src={heroIconUrl}
-        alt={displayName}
-        width="78"
-        height="78"
-        onerror="this.style.display='none'"
-      />
+      {heroIconUrl && (
+        <img
+          class="hero-avatar"
+          src={heroIconUrl}
+          alt={displayName}
+          width="78"
+          height="78"
+          onerror="this.style.display='none'"
+        />
+      )}
       <div>
         <h1>{displayName}</h1>
         <div class="character-card-badges">
@@ -335,26 +226,35 @@ const constellationsInfo =
               </tr>
             </thead>
             <tbody>
-              {sortedWeapons.map((w, idx) => (
-                <tr>
-                  <td class="col-rank">{w.rank ?? idx + 1}</td>
-                  <td class="col-item">
-                    <div class="guide-item-cell">
-                      <img
-                        class="guide-item-icon"
-                        src={getWeaponIconUrl(w.name)}
-                        alt={w.name}
-                        width="42"
-                        height="42"
-                        loading="lazy"
-                        onerror="this.style.display='none'"
-                      />
-                      <span class="guide-item-name">{w.name}</span>
-                    </div>
-                  </td>
-                  <td class="col-notes">{w.note ?? '—'}</td>
-                </tr>
-              ))}
+              {sortedWeapons.map((w, idx) => {
+                const weaponIcons = getWeaponIconUrls(w.name);
+                return (
+                  <tr>
+                    <td class="col-rank">{w.rank ?? idx + 1}</td>
+                    <td class="col-item">
+                      <div class="guide-item-cell">
+                        {weaponIcons.length > 0 && (
+                          <div class="guide-item-icons">
+                            {weaponIcons.map((icon) => (
+                              <img
+                                class="guide-item-icon"
+                                src={icon.url}
+                                alt={icon.label}
+                                width="42"
+                                height="42"
+                                loading="lazy"
+                                onerror="this.style.display='none'"
+                              />
+                            ))}
+                          </div>
+                        )}
+                        <span class="guide-item-name">{w.name}</span>
+                      </div>
+                    </td>
+                    <td class="col-notes">{w.note ?? '—'}</td>
+                  </tr>
+                );
+              })}
             </tbody>
           </table>
         </div>
@@ -377,26 +277,35 @@ const constellationsInfo =
               </tr>
             </thead>
             <tbody>
-              {sortedArtifactSets.map((set, idx) => (
-                <tr>
-                  <td class="col-rank">{set.rank ?? idx + 1}</td>
-                  <td class="col-item">
-                    <div class="guide-item-cell">
-                      <img
-                        class="guide-item-icon"
-                        src={getArtifactIconUrl(set.pieces)}
-                        alt={set.pieces}
-                        width="42"
-                        height="42"
-                        loading="lazy"
-                        onerror="this.style.display='none'"
-                      />
-                      <span class="guide-item-name">{set.pieces}</span>
-                    </div>
-                  </td>
-                  <td class="col-notes">{set.note ?? '—'}</td>
-                </tr>
-              ))}
+              {sortedArtifactSets.map((set, idx) => {
+                const artifactIcons = getArtifactIconUrls(set.pieces);
+                return (
+                  <tr>
+                    <td class="col-rank">{set.rank ?? idx + 1}</td>
+                    <td class="col-item">
+                      <div class="guide-item-cell">
+                        {artifactIcons.length > 0 && (
+                          <div class="guide-item-icons">
+                            {artifactIcons.map((icon) => (
+                              <img
+                                class="guide-item-icon"
+                                src={icon.url}
+                                alt={icon.label}
+                                width="42"
+                                height="42"
+                                loading="lazy"
+                                onerror="this.style.display='none'"
+                              />
+                            ))}
+                          </div>
+                        )}
+                        <span class="guide-item-name">{set.pieces}</span>
+                      </div>
+                    </td>
+                    <td class="col-notes">{set.note ?? '—'}</td>
+                  </tr>
+                );
+              })}
             </tbody>
           </table>
         </div>
@@ -491,6 +400,7 @@ const constellationsInfo =
                 {(team.members ?? []).map((member) => {
                   const targetSlug = resolveMemberSlug(member);
                   const isCurrent = targetSlug === slug;
+                  const memberIconUrl = getCharacterIconUrl(member);
                   const cardContent = (
                     <>
                       {targetSlug && (
@@ -498,18 +408,26 @@ const constellationsInfo =
                           ✓
                         </span>
                       )}
-                      <img
-                        class="team-member-icon"
-                        src={getCharacterIconUrl(member)}
-                        alt={member}
-                        width="106"
-                        height="106"
-                        loading="lazy"
-                        onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='flex';"
-                      />
-                      <span class="team-member-fallback" style="display:none;" aria-hidden="true">
-                        {member.slice(0, 2).toUpperCase()}
-                      </span>
+                      {memberIconUrl ? (
+                        <>
+                          <img
+                            class="team-member-icon"
+                            src={memberIconUrl}
+                            alt={member}
+                            width="106"
+                            height="106"
+                            loading="lazy"
+                            onerror="this.style.display='none'; if (this.nextElementSibling) this.nextElementSibling.style.display='flex';"
+                          />
+                          <span class="team-member-fallback" style="display:none;" aria-hidden="true">
+                            {member.slice(0, 2).toUpperCase()}
+                          </span>
+                        </>
+                      ) : (
+                        <span class="team-member-fallback" style="display:flex;" aria-hidden="true">
+                          {member.slice(0, 2).toUpperCase()}
+                        </span>
+                      )}
                       <span class="team-member-name">{member}</span>
                     </>
                   );
@@ -540,61 +458,8 @@ const constellationsInfo =
     )}
   </div>
 
-  <script is:inline>
-    const ROSTER_STORAGE_KEY = 'genshin_owned_characters_v1';
-
-    function loadOwnedSet() {
-      try {
-        const raw = localStorage.getItem(ROSTER_STORAGE_KEY);
-        const parsed = raw ? JSON.parse(raw) : [];
-        return new Set(Array.isArray(parsed) ? parsed : []);
-      } catch {
-        return new Set();
-      }
-    }
-
-    function saveOwnedSet(set) {
-      try {
-        localStorage.setItem(ROSTER_STORAGE_KEY, JSON.stringify(Array.from(set)));
-      } catch {}
-    }
-
-    const toggleBtn = document.getElementById('toggle-owned-btn');
-    const toggleText = document.getElementById('toggle-owned-text');
-    const currentSlug = toggleBtn ? toggleBtn.dataset.slug || '' : '';
-
-    function refreshRosterUi() {
-      const ownedSet = loadOwnedSet();
-      const isOwned = currentSlug ? ownedSet.has(currentSlug) : false;
-
-      if (toggleBtn) {
-        toggleBtn.setAttribute('aria-pressed', String(isOwned));
-        toggleBtn.classList.toggle('is-owned', isOwned);
-      }
-      if (toggleText) {
-        toggleText.textContent = isOwned ? '✓ In My Roster' : '+ Add to My Roster';
-      }
-
-      const memberDots = document.querySelectorAll('.member-owned-dot[data-member-slug]');
-      for (const dot of memberDots) {
-        const mSlug = dot.getAttribute('data-member-slug') || '';
-        dot.hidden = !ownedSet.has(mSlug);
-      }
-    }
-
-    toggleBtn?.addEventListener('click', () => {
-      if (!currentSlug) return;
-      const ownedSet = loadOwnedSet();
-      if (ownedSet.has(currentSlug)) {
-        ownedSet.delete(currentSlug);
-      } else {
-        ownedSet.add(currentSlug);
-      }
-      saveOwnedSet(ownedSet);
-      refreshRosterUi();
-    });
-
-    window.addEventListener('storage', refreshRosterUi);
-    refreshRosterUi();
+  <script>
+    import { initDetailRoster } from '../../scripts/roster';
+    initDetailRoster();
   </script>
 </BaseLayout>
