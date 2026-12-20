@@ -2,82 +2,62 @@
   "id": "vesna",
   "name": "Vesna",
   "rarity": 5,
-  "element": "Cryo",
-  "weaponType": "Polearm",
-  "role": "On-Field Main DPS",
+  "element": "Anemo",
+  "weaponType": "Sword",
+  "role": "On-Field Main DPS (Stellar Swirl)",
   "weapons": [
     {
       "rank": 1,
-      "name": "Staff of Homa / Crimson Moon's Semblance",
-      "note": "Best 5★ CRIT polearms"
-    },
-    {
-      "rank": 2,
-      "name": "Primordial Jade Winged-Spear",
-      "note": "Very strong 5★ alternative"
-    },
-    {
-      "rank": 3,
-      "name": "Deathmatch (R5)",
-      "note": "Best 4★ Battle Pass option"
-    },
-    {
-      "rank": 4,
-      "name": "Blackcliff Pole / Tamayuratei no Ohanashi",
-      "note": "Best F2P options"
-    },
-    {
-      "rank": 5,
       "name": "Beyond the Chrysalis",
       "note": "Prydwen ranking #1 (R1)"
     },
     {
-      "rank": 6,
+      "rank": 2,
       "name": "Whitelake Frostfeather",
       "note": "Prydwen ranking #2 (R1)"
     },
     {
-      "rank": 7,
+      "rank": 3,
       "name": "New Bough",
       "note": "Prydwen ranking #3 (R1)"
     },
     {
-      "rank": 8,
+      "rank": 4,
       "name": "Primordial Jade Cutter",
       "note": "Prydwen ranking #4 (R1)"
     },
     {
-      "rank": 9,
+      "rank": 5,
       "name": "Absolution",
       "note": "Prydwen ranking #5 (R1)"
     },
     {
-      "rank": 10,
+      "rank": 6,
       "name": "Light of Foliar Incision",
       "note": "Prydwen ranking #6 (R1)"
     },
     {
-      "rank": 11,
+      "rank": 7,
       "name": "Azurelight",
       "note": "Prydwen ranking #7 (R1)"
     },
     {
-      "rank": 12,
+      "rank": 8,
       "name": "Heretic's Molten Blade",
       "note": "Prydwen ranking #8 (R1)"
     },
     {
-      "rank": 13,
+      "rank": 9,
       "name": "Haran Geppaku Futsu",
       "note": "Prydwen ranking #9 (R1)"
     },
     {
-      "rank": 14,
+      "rank": 10,
       "name": "Emberwell",
       "note": "Prydwen ranking #10 (R5)"
     },
     {
-      "rank": 15,
+      "rank": 11,
       "name": "Silver Light",
       "note": "Prydwen ranking #11 (R5)"
     }
@@ -86,21 +66,11 @@
     "sets": [
       {
         "rank": 1,
-        "pieces": "4x Blizzard Strayer",
-        "note": "Best in Slot in Freeze teams"
-      },
-      {
-        "rank": 2,
-        "pieces": "4x Marechaussee Hunter",
-        "note": "Best in Slot in Furina teams"
-      },
-      {
-        "rank": 3,
         "pieces": "4x Scarlet Proof",
         "note": "Prydwen ranking #1"
       },
       {
-        "rank": 4,
+        "rank": 2,
         "pieces": "4x Gilded Dreams",
         "note": "Prydwen ranking #2"
       }
@@ -110,27 +80,29 @@
         "ATK%"
       ],
       "goblet": [
-        "Cryo DMG%"
+        "ATK%"
       ],
       "circlet": [
-        "CRIT DMG",
-        "CRIT Rate"
+        "CRIT Rate",
+        "CRIT DMG"
       ]
     },
     "substats": [
-      "CRIT DMG / CRIT Rate",
+      "CRIT Rate",
+      "CRIT DMG",
       "ATK%",
-      "Energy Recharge"
+      "EM",
+      "ER"
     ]
   },
   "endgameStats": [
     {
       "stat": "ATK",
-      "target": "2.000 – 2.400+"
+      "target": "2,000 – 2,400+"
     },
     {
       "stat": "CRIT Rate",
-      "target": "40%–45% (BS) / 60% (MH)"
+      "target": "60%+ (aim for roughly a 1:2 ratio with CRIT DMG)"
     },
     {
       "stat": "CRIT DMG",
@@ -138,7 +110,7 @@
     },
     {
       "stat": "Energy Recharge",
-      "target": "120% – 140%"
+      "target": "100% – 130% (team-dependent; with low battery support, cast Burst every other rotation instead of stacking ER)"
     }
   ],
   "teams": [

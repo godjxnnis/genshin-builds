@@ -1,7 +1,7 @@
 {
   "id": "vodyanitsa",
   "name": "Vodyanitsa",
-  "rarity": 4,
+  "rarity": 5,
   "element": "Hydro",
   "weaponType": "Catalyst",
   "role": "Hydro Applicator / Support",
@@ -68,7 +68,7 @@
   "endgameStats": [
     {
       "stat": "HP",
-      "target": "28.000 – 35.000+"
+      "target": "28,000 – 35,000+"
     },
     {
       "stat": "Energy Recharge",
