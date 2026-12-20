@@ -88,5 +88,30 @@
       ],
       "note": "Strong Freeze lineup with high RES shred and off-field damage."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Kamisato Art: Kabuki",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Kamisato Art: Hyouka",
+      "icon": "Skill_S_Ayaka_01.png"
+    },
+    "burst": {
+      "name": "Kamisato Art: Soumetsu",
+      "icon": "Skill_E_Ayaka.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

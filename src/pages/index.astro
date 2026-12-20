@@ -16,7 +16,7 @@ const weaponTypes = Array.from(
 const baseUrl = getBaseUrl();
 ---
 
-<BaseLayout title="Genshin Builds">
+<BaseLayout title="Genshin Helper">
   <h1>Character Builds</h1>
 
   <div class="filters">
@@ -73,7 +73,7 @@ const baseUrl = getBaseUrl();
         data-element={char.element ?? ''}
         data-weapon={char.weaponType ?? ''}
       >
-        <article class={`roster-card ${char.rarity ? `rarity-${char.rarity}` : ''}`}>
+        <article class={`roster-card ${char.rarity ? `rarity-${char.rarity}` : ''}`} data-el={char.element?.toLowerCase()}>
           <div class="roster-top-badges">
             {char.element && char.elementIconUrl && (
               <span class="roster-mini-badge" title={char.element}>

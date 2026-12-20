@@ -83,5 +83,30 @@
       ],
       "note": "Ideal at C0 with Geo constructs (Zhongli/Itto); universal with any Geo character from C1."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Weaving Blade",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Fluttering Hasode",
+      "icon": "Skill_S_Chiori_01.png"
+    },
+    "burst": {
+      "name": "Hiyoku: Twin Blades",
+      "icon": "Skill_E_Chiori_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

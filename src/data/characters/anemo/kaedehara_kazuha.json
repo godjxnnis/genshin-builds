@@ -79,5 +79,30 @@
       ],
       "note": "One of the most valuable supports for Pyro, Hydro, Cryo, and Electro teams."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Garyuu Bladework",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Chihayaburu",
+      "icon": "Skill_S_Kazuha_01.png"
+    },
+    "burst": {
+      "name": "Kazuha Slash",
+      "icon": "Skill_E_Kazuha_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

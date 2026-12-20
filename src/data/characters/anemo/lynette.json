@@ -79,5 +79,30 @@
       ],
       "note": "Accessible Anemo support with a taunting Burst and ATK buff."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Rapid Ritesword",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Enigmatic Feint",
+      "icon": "Skill_S_Linette_01.png"
+    },
+    "burst": {
+      "name": "Magic Trick: Astonishing Shift",
+      "icon": "Skill_E_Linette_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

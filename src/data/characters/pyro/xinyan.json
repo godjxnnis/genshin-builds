@@ -86,5 +86,30 @@
       ],
       "note": "Utilizes Superconduct and C2 Burst CRIT."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Dance on Fire",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Sweeping Fervor",
+      "icon": "Skill_S_Xinyan_01.png"
+    },
+    "burst": {
+      "name": "Riff Revolution",
+      "icon": "Skill_E_Xinyan_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

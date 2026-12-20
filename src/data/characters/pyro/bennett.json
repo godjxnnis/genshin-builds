@@ -134,5 +134,24 @@
       ],
       "note": "Team from Prydwen's Bennett guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Strike of Fortune",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Passion Overload",
+      "icon": "Skill_S_Bennett_01.png"
+    },
+    "burst": {
+      "name": "Fantastic Voyage",
+      "icon": "Skill_E_Bennett_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ]
   ]
 }

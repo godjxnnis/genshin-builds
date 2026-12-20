@@ -133,5 +133,27 @@
       ],
       "note": "Team from Prydwen's Nefer guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Striking Serpent",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Senet Strategy: Dance of a Thousand Nights",
+      "icon": "Skill_S_Nefer_01.png"
+    },
+    "burst": {
+      "name": "Sacred Vow: True Eye's Phantasm",
+      "icon": "Skill_E_Nefer_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

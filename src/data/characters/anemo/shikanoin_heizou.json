@@ -78,5 +78,30 @@
       ],
       "note": "Maximizes the damage of his fully charged Heartstopper Strike."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Fudou Style Martial Arts",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Heartstopper Strike",
+      "icon": "Skill_S_Heizo_01.png"
+    },
+    "burst": {
+      "name": "Windmuster Kick",
+      "icon": "Skill_E_Heizo_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

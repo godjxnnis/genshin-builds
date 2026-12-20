@@ -130,5 +130,25 @@
       ],
       "note": "Team from Prydwen's Diona guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Kätzlein Style",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Icy Paws",
+      "icon": "Skill_S_Diona_01.png"
+    },
+    "burst": {
+      "name": "Signature Mix",
+      "icon": "Skill_E_Diona_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill",
+      "burst"
+    ]
   ]
 }

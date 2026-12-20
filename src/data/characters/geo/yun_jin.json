@@ -75,5 +75,30 @@
       ],
       "note": "Massively buffs Normal Attacks (+12% ATK SPD at C6)."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Cloud-Grazing Strike",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Opening Flourish",
+      "icon": "Skill_S_Yunjin_01.png"
+    },
+    "burst": {
+      "name": "Cliffbreaker's Banner",
+      "icon": "Skill_E_Yunjin_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

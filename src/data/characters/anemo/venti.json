@@ -185,5 +185,30 @@
       ],
       "note": "Team from Prydwen's Venti guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Divine Marksmanship",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Skyward Sonnet",
+      "icon": "Skill_S_Venti_01.png"
+    },
+    "burst": {
+      "name": "Wind's Grand Ode",
+      "icon": "Skill_E_Venti_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

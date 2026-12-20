@@ -83,5 +83,30 @@
       ],
       "note": "Maximizes Gorou's 3-Geo buffs and energy generation."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Fight Club Legend",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Masatsu Zetsugi: Akaushi Burst!",
+      "icon": "Skill_S_Itto_01.png"
+    },
+    "burst": {
+      "name": "Royal Descent: Behold, Itto the Evil!",
+      "icon": "Skill_E_Itto_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

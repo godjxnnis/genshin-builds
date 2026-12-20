@@ -75,5 +75,30 @@
       ],
       "note": "Combines party healing with up to +25% ATK SPD."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Spear of Favonius - Arrow's Passage",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Starfrost Swirl",
+      "icon": "Skill_S_Mika_01.png"
+    },
+    "burst": {
+      "name": "Skyfeather Song",
+      "icon": "Skill_E_Mika_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

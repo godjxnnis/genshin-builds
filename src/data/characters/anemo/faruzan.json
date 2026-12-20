@@ -129,5 +129,24 @@
       ],
       "note": "Team from Prydwen's Faruzan guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Parthian Shot",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Wind Realm of Nasamjnin",
+      "icon": "Skill_S_Faruzan_01.png"
+    },
+    "burst": {
+      "name": "The Wind's Secret Ways",
+      "icon": "Skill_E_Faruzan_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ]
   ]
 }

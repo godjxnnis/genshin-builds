@@ -124,5 +124,27 @@
       ],
       "note": "Team from Prydwen's Alyosha guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Skirmishing Spear",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Thunderbolt Strike",
+      "icon": "Skill_S_Alyosha_01.png"
+    },
+    "burst": {
+      "name": "Hunter's Advance",
+      "icon": "Skill_E_Alyosha_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

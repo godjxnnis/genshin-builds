@@ -249,5 +249,28 @@
       ],
       "note": "Team from Prydwen's Mitya guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Chain Reaction",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Principle: Variable Detection",
+      "icon": "Skill_S_Mitya_01.png"
+    },
+    "burst": {
+      "name": "Analysis: Gradient Theory",
+      "icon": "Skill_E_Mitya_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal",
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

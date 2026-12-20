@@ -76,5 +76,30 @@
       ],
       "note": "Fast frontloaded Dendro application for maximum Bloom cores."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Supplicant's Bowmanship",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Floral Brush",
+      "icon": "Skill_S_Collei_01.png"
+    },
+    "burst": {
+      "name": "Trump-Card Kitty",
+      "icon": "Skill_E_Collei_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

@@ -63,5 +63,27 @@
       ],
       "note": "Specifically batteries energy-hungry carries."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Foreign Thundershock",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Lightning Blade",
+      "icon": "Skill_S_PlayerElectric_01.png"
+    },
+    "burst": {
+      "name": "Bellowing Thunder",
+      "icon": "Skill_E_PlayerElectric_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

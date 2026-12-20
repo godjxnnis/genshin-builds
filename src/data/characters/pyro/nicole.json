@@ -133,5 +133,27 @@
       ],
       "note": "Team from Prydwen's Nicole guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Allegoria",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Revelation: Uncreated Light",
+      "icon": "Skill_S_Nicole_01.png"
+    },
+    "burst": {
+      "name": "Revelation: Ladder of Divine Ascent",
+      "icon": "Skill_E_Nicole_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

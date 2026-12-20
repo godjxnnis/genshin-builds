@@ -154,5 +154,27 @@
       ],
       "note": "Team from Prydwen's Furina guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Soloist's Solicitation",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Salon Solitaire",
+      "icon": "Skill_S_Furina_01.png"
+    },
+    "burst": {
+      "name": "Let the People Rejoice",
+      "icon": "Skill_E_Furina_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

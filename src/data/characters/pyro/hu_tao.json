@@ -103,5 +103,27 @@
       ],
       "note": "Very safe thanks to shielding and strong Hydro application."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Secret Spear of Wangsheng",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Guide to Afterlife",
+      "icon": "Skill_S_Hutao_01.png"
+    },
+    "burst": {
+      "name": "Spirit Soother",
+      "icon": "Skill_E_Hutao_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

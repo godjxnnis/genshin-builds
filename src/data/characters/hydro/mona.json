@@ -121,5 +121,24 @@
       ],
       "note": "Team from Prydwen's Mona guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Ripple of Fate",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Mirror Reflection of Doom",
+      "icon": "Skill_S_Mona_01.png"
+    },
+    "burst": {
+      "name": "Stellaris Phantasm",
+      "icon": "Skill_E_Mona_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ]
   ]
 }

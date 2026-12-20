@@ -144,5 +144,25 @@
       ],
       "note": "Team from Prydwen's Nahida guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Akara",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "All Schemes to Know",
+      "icon": "Skill_S_Nahida_01.png"
+    },
+    "burst": {
+      "name": "Illusory Heart",
+      "icon": "Skill_E_Nahida_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill",
+      "burst"
+    ]
   ]
 }

@@ -64,5 +64,24 @@
       ],
       "note": "Generates Sourcewater Droplets that Neuvillette can absorb for rapid Charged Attacks."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Foreign Stream",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Aquacrest Saber",
+      "icon": "Skill_S_PlayerWater_01.png"
+    },
+    "burst": {
+      "name": "Rising Waters",
+      "icon": "Skill_E_PlayerWater_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ]
   ]
 }

@@ -175,5 +175,30 @@
       ],
       "note": "Team from Prydwen's Lauma guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Peregrination of Linnunrata",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Runo: Dawnless Rest of Karsikko",
+      "icon": "Skill_S_Lauma_01.png"
+    },
+    "burst": {
+      "name": "Runo: All Hearts Become the Beating Moon",
+      "icon": "Skill_E_Lauma_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

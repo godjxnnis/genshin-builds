@@ -75,5 +75,30 @@
       ],
       "note": "Strong shield plus +12% Elemental DMG at C6."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Boxcutter",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Meow-teor Kick",
+      "icon": "Skill_S_Momoka_01.png"
+    },
+    "burst": {
+      "name": "Secret Art: Surprise Dispatch",
+      "icon": "Skill_E_Momoka_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

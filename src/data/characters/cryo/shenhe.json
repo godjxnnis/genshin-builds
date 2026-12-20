@@ -105,5 +105,27 @@
       ],
       "note": "Team from Prydwen's Shenhe guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Dawnstar Piercer",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Spring Spirit Summoning",
+      "icon": "Skill_S_Shenhe_01.png"
+    },
+    "burst": {
+      "name": "Divine Maiden's Deliverance",
+      "icon": "Skill_E_Shenhe_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

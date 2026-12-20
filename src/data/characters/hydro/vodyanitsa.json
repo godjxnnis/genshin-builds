@@ -226,5 +226,24 @@
       ],
       "note": "Team from Prydwen's Vodyanitsa guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Psyshkhwe Arietta",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Rechitativ: Sonorous Dawn",
+      "icon": "Skill_S_Vodyanitsa_01.png"
+    },
+    "burst": {
+      "name": "Koda: Sink With Thee",
+      "icon": "Skill_E_Vodyanitsa_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ]
   ]
 }

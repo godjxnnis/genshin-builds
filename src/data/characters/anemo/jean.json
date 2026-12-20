@@ -141,5 +141,24 @@
       ],
       "note": "Team from Prydwen's Jean guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Favonius Bladework",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Gale Blade",
+      "icon": "Skill_S_Qin_02.png"
+    },
+    "burst": {
+      "name": "Dandelion Breeze",
+      "icon": "Skill_E_Qin_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ]
   ]
 }

@@ -76,5 +76,27 @@
       ],
       "note": "Budget alternative to Kokomi in Bloom teams."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Whisper of Water",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Let the Show Begin♪",
+      "icon": "Skill_S_Barbara_01.png"
+    },
+    "burst": {
+      "name": "Shining Miracle♪",
+      "icon": "Skill_E_Barbara_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

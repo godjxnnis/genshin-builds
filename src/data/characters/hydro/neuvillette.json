@@ -164,5 +164,28 @@
       ],
       "note": "Team from Prydwen's Neuvillette guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "As Water Seeks Equilibrium",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "O Tears, I Shall Repay",
+      "icon": "Skill_S_Neuvillette_01.png"
+    },
+    "burst": {
+      "name": "O Tides, I Have Returned",
+      "icon": "Skill_E_Neuvillette_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst",
+      "skill"
+    ]
   ]
 }

@@ -80,5 +80,27 @@
       ],
       "note": "Covers teamwide healing, Dendro Resonance, and interruption resistance."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "The Classics of Acupuncture",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Universal Diagnosis",
+      "icon": "Skill_S_Baizhuer_01.png"
+    },
+    "burst": {
+      "name": "Holistic Revivification",
+      "icon": "Skill_E_Baizhuer_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

@@ -144,5 +144,27 @@
       ],
       "note": "Team from Prydwen's Ineffa guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Cyclonic Duster",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Cleaning Mode: Carrier Frequency",
+      "icon": "Skill_S_Ineffa_01.png"
+    },
+    "burst": {
+      "name": "Supreme Instruction: Cyclonic Exterminator",
+      "icon": "Skill_E_Ineffa_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

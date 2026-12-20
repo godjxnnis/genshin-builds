@@ -223,5 +223,27 @@
       ],
       "note": "Team from Prydwen's Gaming guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Stellar Rend",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Bestial Ascent",
+      "icon": "Skill_S_Gaming_01.png"
+    },
+    "burst": {
+      "name": "Suanni's Gilded Dance",
+      "icon": "Skill_E_Gaming_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

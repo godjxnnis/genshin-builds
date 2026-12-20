@@ -95,5 +95,30 @@
       ],
       "note": "Kaeya's Burst applies Cryo consistently for Reverse Melt setups."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Ceremonial Bladework",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Frostgnaw",
+      "icon": "Skill_S_Kaeya_01.png"
+    },
+    "burst": {
+      "name": "Glacial Waltz",
+      "icon": "Skill_E_Kaeya_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

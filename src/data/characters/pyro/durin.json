@@ -169,5 +169,27 @@
       ],
       "note": "Team from Prydwen's Durin guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Radiant Wingslash",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Binary Form: Convergence and Division",
+      "icon": "Skill_S_Durin_01.png"
+    },
+    "burst": {
+      "name": "Principle of Purity: As the Light Shifts",
+      "icon": "Skill_E_Durin_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

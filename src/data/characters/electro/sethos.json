@@ -88,5 +88,30 @@
       ],
       "note": "Extremely strong 4★ carry with high Aggravate numbers."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Royal Reed Archery",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Ancient Rite: The Thundering Sands",
+      "icon": "Skill_S_Sethos_01.png"
+    },
+    "burst": {
+      "name": "Secret Rite: Twilight Shadowpiercer",
+      "icon": "Skill_E_Sethos_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

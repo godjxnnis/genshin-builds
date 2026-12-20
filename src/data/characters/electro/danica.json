@@ -278,5 +278,27 @@
       ],
       "note": "Team from Prydwen's Danica guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Canon of Cleanliness",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Scouring Anchor",
+      "icon": "Skill_S_Danica_01.png"
+    },
+    "burst": {
+      "name": "Rite to Cleanse the World",
+      "icon": "Skill_E_Danica_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

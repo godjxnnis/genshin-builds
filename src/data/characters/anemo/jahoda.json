@@ -91,5 +91,30 @@
       ],
       "note": "Provides healing, EM buffing, and strong CRIT buffs at C6 in Moonsign teams."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Strike While the Arrow's Hot",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Savvy Strategy: Splitting the Spoils",
+      "icon": "Skill_S_Jahoda_01.png"
+    },
+    "burst": {
+      "name": "Hidden Aces: Seven Tools of the Hunter",
+      "icon": "Skill_E_Jahoda_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

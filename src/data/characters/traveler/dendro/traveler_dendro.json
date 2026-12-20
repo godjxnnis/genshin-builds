@@ -68,5 +68,30 @@
       ],
       "note": "Strongest Traveler variant for Dendro teams without Nahida."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Foreign Fieldcleaver",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Razorgrass Blade",
+      "icon": "Skill_E_PlayerGrass_01.png"
+    },
+    "burst": {
+      "name": "Surgent Manifestation",
+      "icon": "Skill_S_PlayerGrass_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

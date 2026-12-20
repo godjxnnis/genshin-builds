@@ -220,5 +220,25 @@
       ],
       "note": "Team from Prydwen's Columbina guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Moondew Cascade",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Eternal Tides",
+      "icon": "Skill_S_Columbina_01.png"
+    },
+    "burst": {
+      "name": "Moonlit Melancholy",
+      "icon": "Skill_E_Columbina_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill",
+      "burst"
+    ]
   ]
 }

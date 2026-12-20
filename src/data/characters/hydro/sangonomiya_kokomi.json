@@ -177,5 +177,30 @@
       ],
       "note": "Team from Prydwen's Sangonomiya Kokomi guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "The Shape of Water",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Kurage's Oath",
+      "icon": "Skill_S_Kokomi_01.png"
+    },
+    "burst": {
+      "name": "Nereid's Ascension",
+      "icon": "Skill_E_Kokomi_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

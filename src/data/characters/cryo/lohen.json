@@ -124,5 +124,27 @@
       ],
       "note": "Team from Prydwen's Lohen guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Spear of Favonius — Broken Oath",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Unforeseen Strike",
+      "icon": "Skill_S_Lohen_01.png"
+    },
+    "burst": {
+      "name": "Manifest Judgment",
+      "icon": "Skill_E_Lohen_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

@@ -82,5 +82,30 @@
       ],
       "note": "Classic Melt-focused setup with quick Burst rotations."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Demonbane",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Spirit Blade: Chonghua's Layered Frost",
+      "icon": "Skill_S_Chongyun_01.png"
+    },
+    "burst": {
+      "name": "Spirit Blade: Cloud-Parting Star",
+      "icon": "Skill_E_Chongyun_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

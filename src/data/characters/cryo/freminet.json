@@ -82,5 +82,30 @@
       ],
       "note": "Triggers Shatter to support Freminet's DMG bonuses."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Flowing Eddies",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Pressurized Floe",
+      "icon": "Skill_S_Freminet_01.png"
+    },
+    "burst": {
+      "name": "Shadowhunter's Ambush",
+      "icon": "Skill_E_Freminet_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

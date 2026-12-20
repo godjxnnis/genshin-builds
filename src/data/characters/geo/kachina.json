@@ -66,5 +66,30 @@
       ],
       "note": "Free Natlan character able to fully utilize the 4pc Cinder City set."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Cragbiter",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Go, Go Turbo Twirly!",
+      "icon": "Skill_S_Kachina_01.png"
+    },
+    "burst": {
+      "name": "Time to Get Serious!",
+      "icon": "Skill_E_Kachina_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

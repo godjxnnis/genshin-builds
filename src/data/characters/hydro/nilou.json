@@ -129,5 +129,30 @@
       ],
       "note": "Team from Prydwen's Nilou guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Dance of Samser",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Dance of Haftkarsvar",
+      "icon": "Skill_S_Nilou_01.png"
+    },
+    "burst": {
+      "name": "Dance of Abzendegi: Distant Dreams, Listening Spring",
+      "icon": "Skill_E_Nilou_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

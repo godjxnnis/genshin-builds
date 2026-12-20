@@ -104,5 +104,30 @@
       ],
       "note": "Extreme AoE DMG through Pyronado Vaporize."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Dough-Fu",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Guoba Attack",
+      "icon": "Skill_S_Xiangling_01.png"
+    },
+    "burst": {
+      "name": "Pyronado",
+      "icon": "Skill_E_Xiangling_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

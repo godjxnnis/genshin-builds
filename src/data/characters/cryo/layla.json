@@ -75,5 +75,30 @@
       ],
       "note": "Strong Cryo shield alongside CRIT support."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Sword of the Radiant Path",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Nights of Formal Focus",
+      "icon": "Skill_S_Layla_01.png"
+    },
+    "burst": {
+      "name": "Dream of the Star-Stream Shaker",
+      "icon": "Skill_E_Layla_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

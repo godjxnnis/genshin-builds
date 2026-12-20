@@ -119,5 +119,27 @@
       ],
       "note": "Team from Prydwen's Linnea guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Capture Protocol",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Countermeasure: Lumi's Battle Cry!",
+      "icon": "Skill_S_Linnea_01.png"
+    },
+    "burst": {
+      "name": "Memo: Survival Guide in Extreme Conditions",
+      "icon": "Skill_E_Linnea_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

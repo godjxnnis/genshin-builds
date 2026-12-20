@@ -75,5 +75,30 @@
       ],
       "note": "Grants +10% CRIT Rate inside the Burst field and generates plenty of Geo particles."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Foreign Rockblade",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Starfell Sword",
+      "icon": "Skill_S_PlayerRock_01.png"
+    },
+    "burst": {
+      "name": "Wake of Earth",
+      "icon": "Skill_E_PlayerRock_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

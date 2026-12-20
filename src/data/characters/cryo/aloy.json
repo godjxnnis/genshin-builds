@@ -84,5 +84,30 @@
       ],
       "note": "Anemo grouping helps gather Aloy's Bomblets for faster Coil stacks."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Rapid Fire",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Frozen Wilds",
+      "icon": "Skill_S_Aloy_01.png"
+    },
+    "burst": {
+      "name": "Prophecies of Dawn",
+      "icon": "Skill_E_Aloy_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

@@ -70,5 +70,30 @@
       ],
       "note": "Heals herself via Bloom explosions."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Schematic Setup",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Artistic Ingenuity",
+      "icon": "Skill_S_Kaveh_01.png"
+    },
+    "burst": {
+      "name": "Painted Dome",
+      "icon": "Skill_E_Kaveh_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

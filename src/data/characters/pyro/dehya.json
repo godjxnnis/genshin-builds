@@ -104,5 +104,30 @@
       ],
       "note": "Maintains a stable Burning aura for Ganyu's Charged Shots."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Sandstorm Assault",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Molten Inferno",
+      "icon": "Skill_S_Dehya_01.png"
+    },
+    "burst": {
+      "name": "Leonine Bite",
+      "icon": "Skill_E_Dehya_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

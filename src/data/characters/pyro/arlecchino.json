@@ -148,5 +148,28 @@
       ],
       "note": "Team from Prydwen's Arlecchino guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Invitation to a Beheading",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "All Is Ash",
+      "icon": "Skill_S_Arlecchino_01.png"
+    },
+    "burst": {
+      "name": "Balemoon Rising",
+      "icon": "Skill_E_Arlecchino_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst",
+      "skill"
+    ]
   ]
 }

@@ -97,5 +97,30 @@
       ],
       "note": "Strong alternative with RES shred from Chevreuse."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Card Force Translocation",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Bewildering Lights",
+      "icon": "Skill_S_Liney_01.png"
+    },
+    "burst": {
+      "name": "Wondrous Trick: Miracle Parade",
+      "icon": "Skill_E_Liney_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

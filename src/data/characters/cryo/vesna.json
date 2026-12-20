@@ -194,5 +194,27 @@
       ],
       "note": "Team from Prydwen's Vesna guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Vila Blade Dance",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "The Art of Victory",
+      "icon": "Skill_S_Vesna_01.png"
+    },
+    "burst": {
+      "name": "For the Tsaritsa!",
+      "icon": "Skill_E_Vesna_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

@@ -181,5 +181,27 @@
       ],
       "note": "Team from Prydwen's Yumemizuki Mizuki guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Pure Heart, Pure Dreams",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Aisa Utamakura Pilgrimage",
+      "icon": "Skill_S_Mizuki_01.png"
+    },
+    "burst": {
+      "name": "Anraku Secret Spring Therapy",
+      "icon": "Skill_E_Mizuki_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

@@ -75,5 +75,30 @@
       ],
       "note": "From C6, Dori heals the entire team via Normal Attacks."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Marvelous Sword-Dance (Modified)",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Spirit-Warding Lamp: Troubleshooter Cannon",
+      "icon": "Skill_S_Dori_01.png"
+    },
+    "burst": {
+      "name": "Alcazarzaray's Exactitude",
+      "icon": "Skill_E_Dori_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

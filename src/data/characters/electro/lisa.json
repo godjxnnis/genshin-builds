@@ -76,5 +76,30 @@
       ],
       "note": "Decreases enemy DEF by 15% via her Burst."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Lightning Touch",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Violet Arc",
+      "icon": "Skill_S_Lisa_01.png"
+    },
+    "burst": {
+      "name": "Lightning Rose",
+      "icon": "Skill_E_Lisa_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

@@ -188,5 +188,30 @@
       ],
       "note": "Team from Prydwen's Varka guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Favonius Bladework: Dancing Radiance",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Windbound Execution",
+      "icon": "Skill_S_Varka_01.png"
+    },
+    "burst": {
+      "name": "Northwind Avatar",
+      "icon": "Skill_E_Varka_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

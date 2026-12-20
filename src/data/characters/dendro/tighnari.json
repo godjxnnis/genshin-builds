@@ -88,5 +88,30 @@
       ],
       "note": "Short 12-second rotations with extremely high single-target DMG."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Khanda Barrier-Buster",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Vijnana-Phala Mine",
+      "icon": "Skill_S_Tighnari_01.png"
+    },
+    "burst": {
+      "name": "Fashioner's Tanglevine Shaft",
+      "icon": "Skill_E_Tighnari_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

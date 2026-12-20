@@ -6,6 +6,7 @@ import {
   type ArtifactSetItem,
   type CharacterData,
   type EndgameStatItem,
+  type TalentKey,
   type TeamItem,
   type WeaponItem,
 } from '../../lib/characters';
@@ -99,14 +100,28 @@ const combatTips =
         'Focus on a clean, repeatable rotation and energy loop before chasing high-roll substats.',
       ];
 
-const talentPriorityInfo =
-  character.talentPriority || 'Prioritize Elemental Skill and Elemental Burst (plus Normal Attack for normal-attack carries).';
+const TALENT_LABELS: Record<TalentKey, string> = {
+  normal: 'Normal Attack',
+  skill: 'Elemental Skill',
+  burst: 'Elemental Burst',
+};
+const ORDINALS = ['1st', '2nd', '3rd'];
+const talentGroups = (character.talentOrder ?? []).filter((g) => Array.isArray(g) && g.length > 0);
+const rankedTalents = new Set(talentGroups.flat());
+// Talents the guides leave out are shown last as optional.
+const optionalTalents = talentGroups.length
+  ? (Object.keys(TALENT_LABELS) as TalentKey[]).filter((k) => !rankedTalents.has(k))
+  : [];
+const talentIconUrl = (key: TalentKey) => {
+  const icon = character.talents?.[key]?.icon;
+  return icon ? `${baseUrl}images/talents/${icon}` : undefined;
+};
 const constellationsInfo =
   character.constellations || 'Functional at C0; early constellations mainly add comfort, energy smoothing, or team buffs.';
 ---
 
 <BaseLayout
-  title={`${displayName} – Genshin Builds`}
+  title={`${displayName} – Genshin Helper`}
   description={`${displayName} build guide: best weapons, artifact sets, main stats, substats, ER targets, and teams.`}
 >
   <div class="detail-topbar">
@@ -122,15 +137,16 @@ const constellationsInfo =
     </button>
   </div>
 
+  <div class="char-page" data-el={character.element?.toLowerCase()}>
   <section class="hero-card">
     <div class="hero-title-row">
       {heroIconUrl && (
         <img
-          class="hero-avatar"
+          class={`hero-avatar ${character.rarity ? `rarity-${character.rarity}` : ''}`}
           src={heroIconUrl}
           alt={displayName}
-          width="78"
-          height="78"
+          width="200"
+          height="240"
           onerror="this.style.display='none'"
         />
       )}
@@ -172,8 +188,69 @@ const constellationsInfo =
     </div>
   </section>
 
+  <nav class="jump-nav" aria-label="Jump to section">
+    {talentGroups.length > 0 && <a href="#talents">Talents</a>}
+    <a href="#gameplay">Gameplay</a>
+    {sortedWeapons.length > 0 && <a href="#weapons">Weapons</a>}
+    {sortedArtifactSets.length > 0 && <a href="#artifacts">Artifacts</a>}
+    <a href="#stats">Stats</a>
+    {teams.length > 0 && <a href="#teams">Teams</a>}
+  </nav>
+
   <div class="build-sections">
-    <section class="guide-block">
+    {talentGroups.length > 0 && (
+      <section class="guide-block" id="talents">
+        <div class="guide-block-header">
+          <h2>Talent Priority</h2>
+        </div>
+        <div class="guide-panel-body">
+          <ol class="talent-order">
+            {talentGroups.map((group, gi) => (
+              <>
+                {gi > 0 && <li class="talent-sep" aria-hidden="true">›</li>}
+                {group.map((key, ki) => (
+                  <>
+                    {ki > 0 && <li class="talent-sep" aria-label="equal priority">=</li>}
+                    <li class="talent-chip">
+                      {talentIconUrl(key) && (
+                        <img class="talent-icon" src={talentIconUrl(key)} alt="" width="44" height="44" loading="lazy" />
+                      )}
+                      <span class="talent-text">
+                        <span class="talent-rank">{ORDINALS[gi] ?? `${gi + 1}th`}</span>
+                        <span class="talent-type">{TALENT_LABELS[key]}</span>
+                        {character.talents?.[key]?.name && (
+                          <span class="talent-name">{character.talents[key]!.name}</span>
+                        )}
+                      </span>
+                    </li>
+                  </>
+                ))}
+              </>
+            ))}
+            {optionalTalents.map((key) => (
+              <>
+                <li class="talent-sep" aria-hidden="true">›</li>
+                <li class="talent-chip is-optional">
+                  {talentIconUrl(key) && (
+                    <img class="talent-icon" src={talentIconUrl(key)} alt="" width="44" height="44" loading="lazy" />
+                  )}
+                  <span class="talent-text">
+                    <span class="talent-rank">Optional</span>
+                    <span class="talent-type">{TALENT_LABELS[key]}</span>
+                    {character.talents?.[key]?.name && (
+                      <span class="talent-name">{character.talents[key]!.name}</span>
+                    )}
+                  </span>
+                </li>
+              </>
+            ))}
+          </ol>
+          {character.talentPriority && <p class="talent-note">{character.talentPriority}</p>}
+        </div>
+      </section>
+    )}
+
+    <section class="guide-block" id="gameplay">
       <div class="guide-block-header">
         <span class="guide-eyebrow">Combat &amp; ER</span>
         <h2>Rotation, Energy Recharge &amp; Gameplay</h2>
@@ -188,9 +265,8 @@ const constellationsInfo =
           <p class="combat-text">{rotationInfo}</p>
         </div>
         <div class="combat-box">
-          <span class="combat-label">Talents &amp; Constellations</span>
-          <p class="combat-text"><strong>Talents:</strong> {talentPriorityInfo}</p>
-          <p class="combat-text"><strong>Constellations:</strong> {constellationsInfo}</p>
+          <span class="combat-label">Constellations</span>
+          <p class="combat-text">{constellationsInfo}</p>
         </div>
         {nonErEndgameStats.length > 0 && (
           <div class="combat-box">
@@ -211,7 +287,7 @@ const constellationsInfo =
     </section>
 
     {sortedWeapons.length > 0 && (
-      <section class="guide-block">
+      <section class="guide-block" id="weapons">
         <div class="guide-block-header">
           <span class="guide-eyebrow">Weapons</span>
           <h2>{displayName} Weapon Ranking</h2>
@@ -262,7 +338,7 @@ const constellationsInfo =
     )}
 
     {sortedArtifactSets.length > 0 && (
-      <section class="guide-block">
+      <section class="guide-block" id="artifacts">
         <div class="guide-block-header">
           <span class="guide-eyebrow">Artifact Sets</span>
           <h2>{displayName} Artifact Ranking</h2>
@@ -312,6 +388,7 @@ const constellationsInfo =
       </section>
     )}
 
+    <div class="build-sections" id="stats">
     {mainStats && (mainStats.sands?.length || mainStats.goblet?.length || mainStats.circlet?.length) && (
       <section class="guide-block">
         <div class="guide-block-header">
@@ -386,8 +463,10 @@ const constellationsInfo =
       </section>
     )}
 
+    </div>
+
     {teams.length > 0 && (
-      <section class="guide-block">
+      <section class="guide-block" id="teams">
         <div class="guide-block-header">
           <span class="guide-eyebrow">Teams</span>
           <h2>Recommended Teams</h2>
@@ -458,8 +537,12 @@ const constellationsInfo =
     )}
   </div>
 
+  </div>
+
   <script>
     import { initDetailRoster } from '../../scripts/roster';
+    import { initJumpNav } from '../../scripts/jump-nav';
     initDetailRoster();
+    initJumpNav();
   </script>
 </BaseLayout>

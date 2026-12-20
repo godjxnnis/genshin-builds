@@ -83,5 +83,27 @@
       ],
       "note": "Shielding prevents knockback while airborne."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Yuuban Meigen",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Hanega: Song of the Wind",
+      "icon": "Skill_S_Wanderer_01.png"
+    },
+    "burst": {
+      "name": "Kyougen: Five Ceremonial Plays",
+      "icon": "Skill_E_Wanderer_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

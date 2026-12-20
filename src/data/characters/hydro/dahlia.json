@@ -80,5 +80,30 @@
       ],
       "note": "Supports Cryo/Hydro teams with healing and Hydro Resonance."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Favonius Bladework - Ritual",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Immersive Ordinance",
+      "icon": "Skill_S_Dahlia_01.png"
+    },
+    "burst": {
+      "name": "Radiant Psalter",
+      "icon": "Skill_E_Dahlia_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

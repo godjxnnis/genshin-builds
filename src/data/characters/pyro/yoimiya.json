@@ -98,5 +98,30 @@
       ],
       "note": "Combines Vaporize and Overload against bosses."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Firework Flare-Up",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Niwabi Fire-Dance",
+      "icon": "Skill_S_Yoimiya_01.png"
+    },
+    "burst": {
+      "name": "Ryuukin Saxifrage",
+      "icon": "Skill_E_Yoimiya_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

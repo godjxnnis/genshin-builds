@@ -91,5 +91,24 @@
       ],
       "note": "Team from Prydwen's Illuga guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Oathkeeper's Spear",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Dawnbearing Songbird",
+      "icon": "Skill_S_Illuga_01.png"
+    },
+    "burst": {
+      "name": "Shadowless Reflection",
+      "icon": "Skill_E_Illuga_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ]
   ]
 }

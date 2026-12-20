@@ -89,5 +89,30 @@
       ],
       "note": "The gold standard for single-target Hydro application."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Stealthy Bowshot",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Lingering Lifeline",
+      "icon": "Skill_S_Yelan_01.png"
+    },
+    "burst": {
+      "name": "Depth-Clarion Dice",
+      "icon": "Skill_E_Yelan_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

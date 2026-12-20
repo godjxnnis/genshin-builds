@@ -163,5 +163,30 @@
       ],
       "note": "Team from Prydwen's Sandrone guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Formule Phenomenale: Self-Evident Proposition",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Formule Phenomenale: Differential Analysis",
+      "icon": "Skill_S_MarionetteNew_01.png"
+    },
+    "burst": {
+      "name": "Formule Phenomenale: Q.E.D.",
+      "icon": "Skill_E_MarionetteNew_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

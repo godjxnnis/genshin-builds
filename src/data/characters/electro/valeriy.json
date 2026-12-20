@@ -110,5 +110,30 @@
       ],
       "note": "Team from Prydwen's Valeriy guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Guard Tactics: Sword and Shield",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Active Defense: Bastion Charge",
+      "icon": "Skill_S_Valeriy_01.png"
+    },
+    "burst": {
+      "name": "Focused Fire: Lightning Salvo",
+      "icon": "Skill_E_Valeriy_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

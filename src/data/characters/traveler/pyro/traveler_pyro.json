@@ -77,5 +77,30 @@
       ],
       "note": "Free alternative to Mavuika for off-field Pyro and Cinder City."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Foreign Blaze",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Flowfire Blade",
+      "icon": "Skill_S_PlayerFire_01.png"
+    },
+    "burst": {
+      "name": "Plains Scorcher",
+      "icon": "Skill_E_PlayerFire_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

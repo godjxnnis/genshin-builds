@@ -150,5 +150,24 @@
       ],
       "note": "Team from Prydwen's Chevreuse guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Line Bayonet Thrust EX",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Short-Range Rapid Interdiction Fire",
+      "icon": "Skill_S_Chevreuse_01.png"
+    },
+    "burst": {
+      "name": "Ring of Bursting Grenades",
+      "icon": "Skill_E_Chevreuse_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ]
   ]
 }

@@ -90,5 +90,24 @@
       ],
       "note": "Team from Prydwen's Iansan guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Weighted Spike",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Thunderbolt Rush",
+      "icon": "Skill_S_Iansan_01.png"
+    },
+    "burst": {
+      "name": "The Three Principles of Power",
+      "icon": "Skill_E_Iansan_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ]
   ]
 }

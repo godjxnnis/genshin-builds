@@ -87,5 +87,30 @@
       ],
       "note": "Mika (especially C6) helps heal Furina's drain and buffs Physical CRIT DMG."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Favonius Bladework - Edel",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Icetide Vortex",
+      "icon": "Skill_S_Eula_01.png"
+    },
+    "burst": {
+      "name": "Glacial Illumination",
+      "icon": "Skill_E_Eula_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

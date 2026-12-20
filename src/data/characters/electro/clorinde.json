@@ -177,5 +177,27 @@
       ],
       "note": "Team from Prydwen's Clorinde guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Oath of Hunting Shadows",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Hunter's Vigil",
+      "icon": "Skill_S_Clorinde_01.png"
+    },
+    "burst": {
+      "name": "Last Lightfall",
+      "icon": "Skill_E_Clorinde_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

@@ -93,5 +93,30 @@
       ],
       "note": "Fischl's A4 passive often deals more DMG in Aggravate than the main DPS."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Bolts of Downfall",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Nightrider",
+      "icon": "Skill_S_Fischl_01.png"
+    },
+    "burst": {
+      "name": "Midnight Phantasmagoria",
+      "icon": "Skill_E_Fischl_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

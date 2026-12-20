@@ -98,5 +98,30 @@
       ],
       "note": "Solid standard team for beginners and veterans alike."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Tempered Sword",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Searing Onslaught",
+      "icon": "Skill_S_Diluc_01_01.png"
+    },
+    "burst": {
+      "name": "Dawn",
+      "icon": "Skill_E_Diluc_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

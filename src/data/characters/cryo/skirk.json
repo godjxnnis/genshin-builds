@@ -162,5 +162,27 @@
       ],
       "note": "Team from Prydwen's Skirk guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Havoc: Sunder",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Havoc: Warp",
+      "icon": "Skill_S_SkirkNew_01.png"
+    },
+    "burst": {
+      "name": "Havoc: Ruin",
+      "icon": "Skill_E_SkirkNew_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

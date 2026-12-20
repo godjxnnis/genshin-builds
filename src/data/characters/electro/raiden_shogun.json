@@ -168,5 +168,27 @@
       ],
       "note": "Team from Prydwen's Raiden Shogun guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Origin",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Transcendence: Baleful Omen",
+      "icon": "Skill_S_Shougun_01.png"
+    },
+    "burst": {
+      "name": "Secret Art: Musou Shinsetsu",
+      "icon": "Skill_E_Shougun_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

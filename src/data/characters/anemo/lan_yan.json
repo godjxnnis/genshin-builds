@@ -69,5 +69,30 @@
       ],
       "note": "Consolidates VV shred and strong shielding in one slot alongside Kazuha/Zhongli alternatives."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Black Pheasant Strides on Water",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Swallow-Wisp Pinion Dance",
+      "icon": "Skill_S_Lanyan_01.png"
+    },
+    "burst": {
+      "name": "Lustrous Moonrise",
+      "icon": "Skill_E_Lanyan_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

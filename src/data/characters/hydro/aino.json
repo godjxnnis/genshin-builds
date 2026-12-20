@@ -97,5 +97,30 @@
       ],
       "note": "Team from Prydwen's Aino guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Bish-Bash-Bosh Repair",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Musecatcher",
+      "icon": "Skill_S_Aino_01.png"
+    },
+    "burst": {
+      "name": "Precision Hydronic Cooler",
+      "icon": "Skill_E_Aino_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

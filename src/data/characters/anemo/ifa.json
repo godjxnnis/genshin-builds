@@ -76,5 +76,30 @@
       ],
       "note": "Buffs Swirl and Electro-Charged DMG based on Nightsoul points."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Rite of Dispelling Winds",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Airborne Disease Prevention",
+      "icon": "Skill_S_Ifa_01.png"
+    },
+    "burst": {
+      "name": "Compound Sedation Field",
+      "icon": "Skill_E_Ifa_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

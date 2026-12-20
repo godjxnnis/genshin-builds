@@ -64,5 +64,30 @@
       ],
       "note": "At C6, additionally decreases enemy Elemental RES by 20%."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Foreign Ironwind",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Palm Vortex",
+      "icon": "Skill_S_PlayerWind_01.png"
+    },
+    "burst": {
+      "name": "Gust Surge",
+      "icon": "Skill_E_PlayerWind_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

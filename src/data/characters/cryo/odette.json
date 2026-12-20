@@ -262,5 +262,27 @@
       ],
       "note": "Team from Prydwen's Odette guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Snow Swan Variation",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Adagio: Phantom Night Dancers",
+      "icon": "Skill_S_Odette_01.png"
+    },
+    "burst": {
+      "name": "Presto: Bluebird Finale",
+      "icon": "Skill_E_Odette_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

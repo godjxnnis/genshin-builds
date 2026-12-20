@@ -88,5 +88,30 @@
       ],
       "note": "Highest DMG potential through combined Spread and Hyperbloom reactions."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Abductive Reasoning",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Universality: An Elaboration on Form",
+      "icon": "Skill_S_Alhatham_01.png"
+    },
+    "burst": {
+      "name": "Particular Field: Fetters of Phenomena",
+      "icon": "Skill_E_Alhatham_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

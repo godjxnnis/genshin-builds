@@ -152,5 +152,27 @@
       ],
       "note": "Team from Prydwen's Kinich guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Nightsun Style",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Canopy Hunter: Riding High",
+      "icon": "Skill_S_Kinich_01.png"
+    },
+    "burst": {
+      "name": "Hail to the Almighty Dragonlord",
+      "icon": "Skill_E_Kinich_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

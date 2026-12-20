@@ -92,5 +92,30 @@
       ],
       "note": "One of the most timeless meta teams for AoE content."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Cutting Torrent",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Foul Legacy: Raging Tide",
+      "icon": "Skill_S_Tartaglia_01.png"
+    },
+    "burst": {
+      "name": "Havoc: Obliteration",
+      "icon": "Skill_E_Tartaglia_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

@@ -148,5 +148,27 @@
       ],
       "note": "Team from Prydwen's Beidou guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Oceanborne",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Tidecaller",
+      "icon": "Skill_S_Beidou_01.png"
+    },
+    "burst": {
+      "name": "Stormbreaker",
+      "icon": "Skill_E_Beidou_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

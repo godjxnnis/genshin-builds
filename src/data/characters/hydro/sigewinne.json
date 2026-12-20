@@ -84,5 +84,30 @@
       ],
       "note": "Bufft Off-Field-Elementalskills wie Furinas Salon-Mitglieder."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Targeted Treatment",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Rebound Hydrotherapy",
+      "icon": "Skill_S_Sigewinne_01.png"
+    },
+    "burst": {
+      "name": "Super Saturated Syringing",
+      "icon": "Skill_E_Sigewinne_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

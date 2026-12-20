@@ -82,5 +82,30 @@
       ],
       "note": "Solid off-field Geo Sub-DPS plus +125 EM after Burst."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Favonius Bladework - Weiss",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Abiogenesis: Solar Isotoma",
+      "icon": "Skill_S_Albedo_01.png"
+    },
+    "burst": {
+      "name": "Rite of Progeniture: Tectonic Tide",
+      "icon": "Skill_E_Albedo_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

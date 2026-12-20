@@ -104,5 +104,30 @@
       ],
       "note": "Utilizes Yanfei's C4 shield and Pyro Resonance for Swirl setups."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Seal of Approval",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Signed Edict",
+      "icon": "Skill_S_Feiyan_01.png"
+    },
+    "burst": {
+      "name": "Done Deal",
+      "icon": "Skill_E_Feiyan_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

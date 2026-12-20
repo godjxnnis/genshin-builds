@@ -80,5 +80,30 @@
       ],
       "note": "Comfortable 4★ healer option for Aggravate."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Toss 'N' Turn Spear",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Raphanus Sky Cluster",
+      "icon": "Skill_S_Yaoyao_01.png"
+    },
+    "burst": {
+      "name": "Moonjade Descent",
+      "icon": "Skill_E_Yaoyao_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

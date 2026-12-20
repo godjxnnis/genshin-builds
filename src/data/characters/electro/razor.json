@@ -81,5 +81,30 @@
       ],
       "note": "Simultaneously triggers Overload, Burgeon, Hyperbloom, and Electro-Charged."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Steel Fang",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Claw and Thunder",
+      "icon": "Skill_S_Razor_01.png"
+    },
+    "burst": {
+      "name": "Lightning Fang",
+      "icon": "Skill_E_Razor_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

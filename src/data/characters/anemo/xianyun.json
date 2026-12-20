@@ -81,5 +81,30 @@
       ],
       "note": "Enables Plunge attacks for melee carries while healing Furina's HP drain."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Word of Wind and Flower",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "White Clouds at Dawn",
+      "icon": "Skill_S_Liuyun_01.png"
+    },
+    "burst": {
+      "name": "Stars Gather at Dusk",
+      "icon": "Skill_E_Liuyun_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

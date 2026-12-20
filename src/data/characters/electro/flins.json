@@ -129,5 +129,24 @@
       ],
       "note": "Team from Prydwen's Flins guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Pocztowy Demonspear",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Ancient Rite: Arcane Light",
+      "icon": "Skill_S_Flins_01.png"
+    },
+    "burst": {
+      "name": "Ancient Ritual: Cometh the Night",
+      "icon": "Skill_E_Flins_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ]
   ]
 }

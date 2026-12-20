@@ -88,5 +88,30 @@
       ],
       "note": "Fast quickswap team with a high number of Aggravate triggers."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Yunlai Swordsmanship",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Stellar Restoration",
+      "icon": "Skill_S_Keqing_01.png"
+    },
+    "burst": {
+      "name": "Starward Sword",
+      "icon": "Skill_E_Keqing_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

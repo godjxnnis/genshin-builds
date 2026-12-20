@@ -90,5 +90,27 @@
       ],
       "note": "Team from Prydwen's Traveler (Cryo) guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Foreign Frostglint",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Ice Fog Piercer",
+      "icon": "Skill_E_PlayerIce_01.png"
+    },
+    "burst": {
+      "name": "Frostbound Javelin",
+      "icon": "Skill_S_PlayerIce_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

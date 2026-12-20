@@ -103,5 +103,30 @@
       ],
       "note": "Strong AoE DMG through overlapping reactions."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Kamisato Art: Marobashi",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Kamisato Art: Kyouka",
+      "icon": "Skill_S_Ayato_01.png"
+    },
+    "burst": {
+      "name": "Kamisato Art: Suiyuu",
+      "icon": "Skill_E_Ayato_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

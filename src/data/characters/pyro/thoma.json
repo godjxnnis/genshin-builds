@@ -100,5 +100,30 @@
       ],
       "note": "Activates Pyro Resonance and protects Wanderer mid-air."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Swiftshatter Spear",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Blazing Blessing",
+      "icon": "Skill_S_Tohma_01.png"
+    },
+    "burst": {
+      "name": "Crimson Ooyoroi",
+      "icon": "Skill_E_Tohma_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

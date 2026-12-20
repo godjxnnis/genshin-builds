@@ -93,5 +93,30 @@
       ],
       "note": "Top setup for Xiao with strong single-target and AoE damage."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Whirlwind Thrust",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Lemniscatic Wind Cycling",
+      "icon": "Skill_S_Xiao_01.png"
+    },
+    "burst": {
+      "name": "Bane of All Evil",
+      "icon": "Skill_E_Xiao_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

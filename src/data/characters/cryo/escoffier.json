@@ -184,5 +184,27 @@
       ],
       "note": "Team from Prydwen's Escoffier guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Kitchen Skills",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Low-Temperature Cooking",
+      "icon": "Skill_S_Escoffier_01.png"
+    },
+    "burst": {
+      "name": "Scoring Cuts",
+      "icon": "Skill_E_Escoffier_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

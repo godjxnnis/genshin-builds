@@ -79,5 +79,30 @@
       ],
       "note": "At C6, she grants +60% Electro CRIT DMG."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Tengu Bowmanship",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Tengu Stormcall",
+      "icon": "Skill_S_Sara_01.png"
+    },
+    "burst": {
+      "name": "Subjugation: Koukou Sendou",
+      "icon": "Skill_E_Sara_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

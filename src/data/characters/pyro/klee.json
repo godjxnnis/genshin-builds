@@ -192,5 +192,30 @@
       ],
       "note": "Team from Prydwen's Klee guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Kaboom!",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Jumpy Dumpty",
+      "icon": "Skill_S_Klee_01.png"
+    },
+    "burst": {
+      "name": "Sparks 'n' Splash",
+      "icon": "Skill_E_Klee_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

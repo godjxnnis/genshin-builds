@@ -155,5 +155,27 @@
       ],
       "note": "Team from Prydwen's Qiqi guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Ancient Sword Art",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Adeptus Art: Herald of Frost",
+      "icon": "Skill_S_Qiqi_01.png"
+    },
+    "burst": {
+      "name": "Adeptus Art: Preserver of Fortune",
+      "icon": "Skill_E_Qiqi_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

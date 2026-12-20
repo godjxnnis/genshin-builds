@@ -88,5 +88,30 @@
       ],
       "note": "Noelle heals the entire team during her attacks and effortlessly stacks Furina's Fanfare."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Favonius Bladework - Maid",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Breastplate",
+      "icon": "Skill_S_Noel_01.png"
+    },
+    "burst": {
+      "name": "Sweeping Time",
+      "icon": "Skill_E_Noel_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

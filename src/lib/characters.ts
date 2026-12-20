@@ -30,6 +30,8 @@ export interface TeamItem {
   note?: string;
 }
 
+export type TalentKey = 'normal' | 'skill' | 'burst';
+
 export interface CharacterData {
   id?: string;
   name?: string;
@@ -41,6 +43,9 @@ export interface CharacterData {
   rotation?: string;
   combatNotes?: string[];
   talentPriority?: string;
+  talents?: Partial<Record<TalentKey, { name: string; icon: string }>>;
+  /** Groups of equal priority, highest first, e.g. [["burst"], ["skill", "normal"]]. */
+  talentOrder?: TalentKey[][];
   constellations?: string;
   weapons?: WeaponItem[];
   artifacts?: {

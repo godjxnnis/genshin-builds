@@ -163,5 +163,27 @@
       ],
       "note": "Team from Prydwen's Mualani guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Cooling Treatment",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Surfshark Wavebreaker",
+      "icon": "Skill_S_Mualani_01.png"
+    },
+    "burst": {
+      "name": "Boomsharka-laka",
+      "icon": "Skill_E_Mualani_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

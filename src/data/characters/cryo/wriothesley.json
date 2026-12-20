@@ -178,5 +178,27 @@
       ],
       "note": "Team from Prydwen's Wriothesley guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Forceful Fists of Frost",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Icefang Rush",
+      "icon": "Skill_S_Wriothesley_01.png"
+    },
+    "burst": {
+      "name": "Darkgold Wolfbite",
+      "icon": "Skill_E_Wriothesley_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

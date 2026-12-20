@@ -82,5 +82,30 @@
       ],
       "note": "Grants +12% Geo DMG via the Jade Screen and generates Geo particles."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Sparkling Scatter",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Jade Screen",
+      "icon": "Skill_S_Ningguang_01.png"
+    },
+    "burst": {
+      "name": "Starshatter",
+      "icon": "Skill_E_Ningguang_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

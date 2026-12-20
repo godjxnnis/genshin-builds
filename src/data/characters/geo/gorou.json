@@ -89,5 +89,24 @@
       ],
       "note": "Team from Prydwen's Gorou guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Ripping Fang Fletching",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Inuzaka All-Round Defense",
+      "icon": "Skill_S_Gorou_01.png"
+    },
+    "burst": {
+      "name": "Juuga: Forward Unto Victory",
+      "icon": "Skill_E_Gorou_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ]
   ]
 }

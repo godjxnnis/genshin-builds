@@ -116,5 +116,27 @@
       ],
       "note": "Team from Prydwen's Xilonen guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Ehecatl's Roar",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Yohual's Scratch",
+      "icon": "Skill_S_Xilonen_01.png"
+    },
+    "burst": {
+      "name": "Ocelotlicue Point!",
+      "icon": "Skill_E_Xilonen_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

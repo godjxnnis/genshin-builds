@@ -87,5 +87,30 @@
       ],
       "note": "Xilonen provides Geo Resonance, Cinder City, healing, and Crystallize shards."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Blunt Refusal",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Ceremonial Crystalshot",
+      "icon": "Skill_S_Navia_01.png"
+    },
+    "burst": {
+      "name": "As the Sunlit Sky's Singing Salute",
+      "icon": "Skill_E_Navia_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

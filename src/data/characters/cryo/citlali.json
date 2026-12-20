@@ -139,5 +139,27 @@
       ],
       "note": "Team from Prydwen's Citlali guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Shadow-Stealing Spirit Vessel",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Dawnfrost Darkstar",
+      "icon": "Skill_S_Citlali_01.png"
+    },
+    "burst": {
+      "name": "Edict of Entwined Splendor",
+      "icon": "Skill_E_Citlali_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

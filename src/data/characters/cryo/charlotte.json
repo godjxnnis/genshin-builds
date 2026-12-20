@@ -74,5 +74,30 @@
       ],
       "note": "Burst party-wide healing helps stack Furina's Fanfare quickly."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Cool-Color Capture",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Framing: Freezing Point Composition",
+      "icon": "Skill_S_Charlotte_01.png"
+    },
+    "burst": {
+      "name": "Still Photo: Comprehensive Confirmation",
+      "icon": "Skill_E_Charlotte_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

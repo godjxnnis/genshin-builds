@@ -82,5 +82,30 @@
       ],
       "note": "One of the strongest and most consistent meta teams."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Shinobu's Shadowsword",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Sanctifying Ring",
+      "icon": "Skill_S_Shinobu_01.png"
+    },
+    "burst": {
+      "name": "Gyoei Narukami Kariyama Rite",
+      "icon": "Skill_E_Shinobu_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

@@ -82,5 +82,30 @@
       ],
       "note": "Fast 40-energy Burst for Pyro Swirl and Elegy buff."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Sharpshooter",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Explosive Puppet",
+      "icon": "Skill_S_Ambor_01.png"
+    },
+    "burst": {
+      "name": "Fiery Rain",
+      "icon": "Skill_E_Ambor.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

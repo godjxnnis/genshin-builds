@@ -137,5 +137,27 @@
       ],
       "note": "Team from Prydwen's Varesa guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "By the Horns",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Riding the Night-Rainbow",
+      "icon": "Skill_S_Varesa_01.png"
+    },
+    "burst": {
+      "name": "Guardian Vent!",
+      "icon": "Skill_E_Varesa_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

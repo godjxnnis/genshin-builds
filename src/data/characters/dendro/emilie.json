@@ -157,5 +157,27 @@
       ],
       "note": "Team from Prydwen's Emilie guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Shadow-Hunting Spear (Custom)",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Fragrance Extraction",
+      "icon": "Skill_S_Emilie_01.png"
+    },
+    "burst": {
+      "name": "Aromatic Explication",
+      "icon": "Skill_E_Emilie_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

@@ -85,5 +85,30 @@
       ],
       "note": "At C6, Candace enables AoE Hydro application for Arlecchino."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Gleaming Spear - Guardian Stance",
+      "icon": "Skill_A_03.png"
+    },
+    "skill": {
+      "name": "Sacred Rite: Heron's Sanctum",
+      "icon": "Skill_S_Candace_01.png"
+    },
+    "burst": {
+      "name": "Sacred Rite: Wagtail's Tide",
+      "icon": "Skill_E_Candace_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

@@ -113,6 +113,19 @@ for (const file of files) {
     errors.push(`${rel}: missing weaponType icon for "${data.weaponType}"`);
   }
 
+  const TALENT_KEYS = ['normal', 'skill', 'burst'];
+  for (const key of TALENT_KEYS) {
+    const icon = data.talents?.[key]?.icon;
+    if (icon && !fs.existsSync(path.join(PUBLIC_IMG, 'talents', icon))) {
+      errors.push(`${rel}: missing talent icon "${icon}"`);
+    }
+  }
+  for (const group of data.talentOrder ?? []) {
+    if (!Array.isArray(group) || group.some((k) => !TALENT_KEYS.includes(k))) {
+      errors.push(`${rel}: invalid talentOrder group ${JSON.stringify(group)}`);
+    }
+  }
+
   for (const weapon of data.weapons ?? []) {
     for (const part of stripParentheticals(weapon.name || '').split('/').map((s) => s.trim()).filter(Boolean)) {
       if (!resolveFromMap(weaponMap, part)) {

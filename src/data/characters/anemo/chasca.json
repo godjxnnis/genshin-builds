@@ -177,5 +177,27 @@
       ],
       "note": "Team from Prydwen's Chasca guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Phantom Feather Flurry",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Spirit Reins, Shadow Hunt",
+      "icon": "Skill_S_Chasca_01.png"
+    },
+    "burst": {
+      "name": "Soul Reaper's Fatal Round",
+      "icon": "Skill_E_Chasca_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

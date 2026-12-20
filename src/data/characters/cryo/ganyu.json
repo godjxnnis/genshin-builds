@@ -98,5 +98,30 @@
       ],
       "note": "Unmatched against groupable crowds of enemies."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Liutian Archery",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Trail of the Qilin",
+      "icon": "Skill_S_Ganyu_01.png"
+    },
+    "burst": {
+      "name": "Celestial Shower",
+      "icon": "Skill_E_Ganyu_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "normal"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ]
   ]
 }

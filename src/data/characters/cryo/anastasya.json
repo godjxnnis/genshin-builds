@@ -301,5 +301,25 @@
       ],
       "note": "Team from Prydwen's Anastasya guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "The Dawn Beyond the Everwinter",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Polestar's Divine Judgment",
+      "icon": "Skill_S_Anastasya_01.png"
+    },
+    "burst": {
+      "name": "To the New World",
+      "icon": "Skill_E_Anastasya_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill",
+      "burst"
+    ]
   ]
 }

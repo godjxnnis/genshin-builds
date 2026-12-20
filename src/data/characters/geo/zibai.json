@@ -104,5 +104,27 @@
       ],
       "note": "Team from Prydwen's Zibai guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Golden Blade's Petaled Touch",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Heaven and Earth Made Manifest",
+      "icon": "Skill_S_Zibai_01.png"
+    },
+    "burst": {
+      "name": "Tri-Sphere Eminence",
+      "icon": "Skill_E_Zibai_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ]
   ]
 }

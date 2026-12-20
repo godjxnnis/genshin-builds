@@ -84,5 +84,30 @@
       ],
       "note": "Provides off-field Cinder City buffs and a taunt."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Spiritvessel Snapshot",
+      "icon": "Skill_A_02.png"
+    },
+    "skill": {
+      "name": "Night's Sling",
+      "icon": "Skill_S_Olorun_01.png"
+    },
+    "burst": {
+      "name": "Dark Voices Echo",
+      "icon": "Skill_E_Olorun_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

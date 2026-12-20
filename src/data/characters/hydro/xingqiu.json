@@ -88,5 +88,30 @@
       ],
       "note": "Provides DMG reduction, interruption resistance, and fast Hydro application."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Guhua Style",
+      "icon": "Skill_A_01.png"
+    },
+    "skill": {
+      "name": "Guhua Sword: Fatal Rainscreen",
+      "icon": "Skill_S_Xingqiu_01.png"
+    },
+    "burst": {
+      "name": "Guhua Sword: Raincutter",
+      "icon": "Skill_E_Xingqiu_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

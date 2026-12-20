@@ -172,5 +172,25 @@
       ],
       "note": "Team from Prydwen's Mavuika guide."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Flames Weave Life",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "The Named Moment",
+      "icon": "Skill_S_Mavuika_01.png"
+    },
+    "burst": {
+      "name": "Hour of Burning Skies",
+      "icon": "Skill_E_Mavuika_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst",
+      "skill"
+    ]
   ]
 }

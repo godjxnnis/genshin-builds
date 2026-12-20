@@ -80,5 +80,30 @@
       ],
       "note": "Maximizes Hexerei reaction buffs, DMG% scaling from ATK, and Swirl synergy."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Badaboom! Hexbuster Hammer",
+      "icon": "Skill_A_Catalyst_MD.png"
+    },
+    "skill": {
+      "name": "Ring-A-Ding-Ding! Hexhunter Chime",
+      "icon": "Skill_S_Prune_01.png"
+    },
+    "burst": {
+      "name": "The Bell Tolls! The Hunt Is On!",
+      "icon": "Skill_E_Prune_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "burst"
+    ],
+    [
+      "skill"
+    ],
+    [
+      "normal"
+    ]
   ]
 }

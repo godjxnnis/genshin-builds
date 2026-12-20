@@ -72,5 +72,30 @@
       ],
       "note": "Strong 4★ alternative to Jean for Furina teams."
     }
+  ],
+  "talents": {
+    "normal": {
+      "name": "Shuumatsuban Ninja Blade",
+      "icon": "Skill_A_04.png"
+    },
+    "skill": {
+      "name": "Yoohoo Art: Fuuin Dash",
+      "icon": "Skill_S_Sayu_01.png"
+    },
+    "burst": {
+      "name": "Yoohoo Art: Mujina Flurry",
+      "icon": "Skill_E_Sayu_01.png"
+    }
+  },
+  "talentOrder": [
+    [
+      "skill"
+    ],
+    [
+      "burst"
+    ],
+    [
+      "normal"
+    ]
   ]
 }
