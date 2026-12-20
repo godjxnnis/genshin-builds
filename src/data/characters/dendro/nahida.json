@@ -25,6 +25,16 @@
       "rank": 4,
       "name": "Magic Guide (R5) / Prototype Amber",
       "note": "Best F2P options (Prototype Amber for healing)"
+    },
+    {
+      "rank": 5,
+      "name": "Favonius Codex",
+      "note": "Prydwen ranking #3 (R5)"
+    },
+    {
+      "rank": 6,
+      "name": "Wandering Evenstar",
+      "note": "Prydwen ranking #4 (R5)"
     }
   ],
   "artifacts": {
@@ -38,6 +48,11 @@
         "rank": 2,
         "pieces": "4x Gilded Dreams",
         "note": "Only when another teammate holds Deepwood"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Instructor",
+        "note": "Prydwen ranking #2"
       }
     ],
     "mainStats": {
@@ -80,7 +95,7 @@
   ],
   "teams": [
     {
-      "name": "Universeller Dendro-Kern",
+      "name": "Universal Dendro Core",
       "members": [
         "Alhaitham",
         "Nahida",
@@ -88,6 +103,46 @@
         "Kuki Shinobu"
       ],
       "note": "The backbone of nearly every Dendro team in the game."
+    },
+    {
+      "name": "Nefer Premium (Sucrose -> Nahida Variant)",
+      "members": [
+        "Nefer",
+        "Lauma",
+        "Columbina",
+        "Nahida"
+      ],
+      "note": "Team from Prydwen's Nahida guide."
+    },
+    {
+      "name": "Columbinilou Lunar Bloom",
+      "members": [
+        "Columbina",
+        "Lauma",
+        "Nahida",
+        "Nilou"
+      ],
+      "note": "Team from Prydwen's Nahida guide."
+    },
+    {
+      "name": "Kokomi Lunar Bloom",
+      "members": [
+        "Sangonomiya Kokomi",
+        "Nilou",
+        "Nahida",
+        "Lauma"
+      ],
+      "note": "Team from Prydwen's Nahida guide."
+    },
+    {
+      "name": "Barbara Lunar Bloom",
+      "members": [
+        "Barbara",
+        "Nilou",
+        "Nahida",
+        "Lauma"
+      ],
+      "note": "Team from Prydwen's Nahida guide."
     }
   ]
 }

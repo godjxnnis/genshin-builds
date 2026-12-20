@@ -25,6 +25,16 @@
       "rank": 4,
       "name": "Ultimate Overlord's Mega Magic Sword (R5)",
       "note": "Best F2P event weapon (ATK% + ER)"
+    },
+    {
+      "rank": 5,
+      "name": "Katsuragikiri Nagamasa",
+      "note": "Prydwen ranking #2 (R5)"
+    },
+    {
+      "rank": 6,
+      "name": "Makhaira Aquamarine",
+      "note": "Prydwen ranking #3 (R1)"
     }
   ],
   "artifacts": {
@@ -38,6 +48,16 @@
         "rank": 2,
         "pieces": "2x Thundering Fury + 2x Noblesse",
         "note": "Only at low ER needs"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Prydwen ranking #1"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Heart of the Furnace",
+        "note": "Prydwen ranking #2"
       }
     ],
     "mainStats": {
@@ -87,6 +107,46 @@
         "Xingqiu"
       ],
       "note": "Classic AoE Taser team (extremely strong against 2+ enemies from C2)."
+    },
+    {
+      "name": "Cyno Premium 2 (Alyosha -> Beidou Variant)",
+      "members": [
+        "Cyno",
+        "Yae Miko",
+        "Odette",
+        "Beidou"
+      ],
+      "note": "Team from Prydwen's Beidou guide."
+    },
+    {
+      "name": "Cyno Premium 2 (C6 Alyosha)",
+      "members": [
+        "Cyno",
+        "Yae Miko",
+        "Odette",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Beidou guide."
+    },
+    {
+      "name": "Wriothesley Premium 2 (Nicole -> C6 Beidou Variant)",
+      "members": [
+        "Wriothesley",
+        "Yae Miko",
+        "Odette",
+        "Beidou"
+      ],
+      "note": "Team from Prydwen's Beidou guide."
+    },
+    {
+      "name": "Wriothesley Premium 2 (Nicole)",
+      "members": [
+        "Wriothesley",
+        "Yae Miko",
+        "Odette",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Beidou guide."
     }
   ]
 }

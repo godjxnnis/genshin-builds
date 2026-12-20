@@ -25,6 +25,31 @@
       "rank": 4,
       "name": "Earth Shaker (R5)",
       "note": "Best F2P craftable weapon from Natlan"
+    },
+    {
+      "rank": 5,
+      "name": "A Thousand Blazing Suns",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "A Teaspoon of Transcendence",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Wolf's Gravestone",
+      "note": "Prydwen ranking #8 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "Tidal Shadow",
+      "note": "Prydwen ranking #9 (R5)"
+    },
+    {
+      "rank": 9,
+      "name": "Redhorn Stonethresher",
+      "note": "Prydwen ranking #10 (R1)"
     }
   ],
   "artifacts": {
@@ -86,6 +111,46 @@
         "Bennett"
       ],
       "note": "Maximizes her Loop Shot count through constant Burning."
+    },
+    {
+      "name": "Kinich Premilieum",
+      "members": [
+        "Kinich",
+        "Durin",
+        "Nicole",
+        "Emilie"
+      ],
+      "note": "Team from Prydwen's Kinich guide."
+    },
+    {
+      "name": "Kinich Premium (Iansan)",
+      "members": [
+        "Kinich",
+        "Durin",
+        "Nicole",
+        "Iansan"
+      ],
+      "note": "Team from Prydwen's Kinich guide."
+    },
+    {
+      "name": "Kinich Premium (Hexless Variant)",
+      "members": [
+        "Kinich",
+        "Mavuika",
+        "Bennett",
+        "Iansan"
+      ],
+      "note": "Team from Prydwen's Kinich guide."
+    },
+    {
+      "name": "Kinich Premium (Nicoleless Variant)",
+      "members": [
+        "Kinich",
+        "Durin",
+        "Bennett",
+        "Iansan"
+      ],
+      "note": "Team from Prydwen's Kinich guide."
     }
   ]
 }

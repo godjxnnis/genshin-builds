@@ -25,6 +25,31 @@
       "rank": 4,
       "name": "Dragon's Bane (R5)",
       "note": "Best in Slot for Full-EM Hyperbloom"
+    },
+    {
+      "rank": 5,
+      "name": "Fractured Halo",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Deathmatch",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Staff of the Scarlet Sands",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "Skyward Spine",
+      "note": "Prydwen ranking #7 (R1)"
+    },
+    {
+      "rank": 9,
+      "name": "Favonius Lance",
+      "note": "Prydwen ranking #9 (R5)"
     }
   ],
   "artifacts": {
@@ -38,6 +63,26 @@
         "rank": 2,
         "pieces": "4x Flower of Paradise Lost / 4x Gilded Dreams",
         "note": "For Full-EM off-field Hyperbloom"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Night of the Sky's Unveiling",
+        "note": "Prydwen ranking #2"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x A Day Carved From Rising Winds",
+        "note": "Prydwen ranking #4"
+      },
+      {
+        "rank": 5,
+        "pieces": "4x Deepwood Memories",
+        "note": "Prydwen ranking #6"
+      },
+      {
+        "rank": 6,
+        "pieces": "4x Silken Moon's Serenade",
+        "note": "Prydwen ranking #7"
       }
     ],
     "mainStats": {
@@ -102,6 +147,26 @@
         "Bennett"
       ],
       "note": "Classic, extremely consistent all-round team."
+    },
+    {
+      "name": "Raiden Bineffa",
+      "members": [
+        "Raiden Shogun",
+        "Ineffa",
+        "Columbina",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Raiden Shogun guide."
+    },
+    {
+      "name": "Raiden Durincole",
+      "members": [
+        "Raiden Shogun",
+        "Durin",
+        "Nicole",
+        "Chevreuse"
+      ],
+      "note": "Team from Prydwen's Raiden Shogun guide."
     }
   ]
 }

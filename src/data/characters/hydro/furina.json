@@ -25,6 +25,21 @@
       "rank": 4,
       "name": "Favonius Sword",
       "note": "Excellent at high team ER needs"
+    },
+    {
+      "rank": 5,
+      "name": "Key of Khaj-Nisut",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Freedom-Sworn",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Serenity's Call",
+      "note": "Prydwen ranking #5 (R5)"
     }
   ],
   "artifacts": {
@@ -80,7 +95,7 @@
   ],
   "teams": [
     {
-      "name": "Universeller Meta-Support",
+      "name": "Universal Meta Support",
       "members": [
         "Neuvillette",
         "Furina",
@@ -88,6 +103,56 @@
         "Xilonen"
       ],
       "note": "Requires a teamwide healer (Xilonen, Jean, Xianyun, Baizhu) for Fanfare stacks."
+    },
+    {
+      "name": "Skirk Premium 7.1",
+      "members": [
+        "Skirk",
+        "Vodyanitsa",
+        "Furina",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Furina guide."
+    },
+    {
+      "name": "Neuvillette Freeze 7.1",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Vodyanitsa",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Furina guide."
+    },
+    {
+      "name": "Navia Lunar Crystallize",
+      "members": [
+        "Navia",
+        "Columbina",
+        "Linnea",
+        "Furina"
+      ],
+      "note": "Team from Prydwen's Furina guide."
+    },
+    {
+      "name": "Varesa Furina Xilonen",
+      "members": [
+        "Varesa",
+        "Furina",
+        "Xilonen",
+        "Iansan"
+      ],
+      "note": "Team from Prydwen's Furina guide."
+    },
+    {
+      "name": "Varka Hydro (Sustain Variant)",
+      "members": [
+        "Varka",
+        "Jean",
+        "Mona",
+        "Furina"
+      ],
+      "note": "Team from Prydwen's Furina guide."
     }
   ]
 }

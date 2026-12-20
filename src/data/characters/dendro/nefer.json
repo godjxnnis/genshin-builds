@@ -25,6 +25,16 @@
       "rank": 4,
       "name": "The Widsith (R5)",
       "note": "Best 4★ gacha option"
+    },
+    {
+      "rank": 5,
+      "name": "Dawning Frost",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Sacrificial Jade",
+      "note": "Prydwen ranking #4 (R5)"
     }
   ],
   "artifacts": {
@@ -82,6 +92,46 @@
         "Nahida"
       ],
       "note": "Consumes Verdant Dew for extremely strong Lunar-Bloom hits."
+    },
+    {
+      "name": "Nefer Premium",
+      "members": [
+        "Nefer",
+        "Lauma",
+        "Columbina",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Nefer guide."
+    },
+    {
+      "name": "Nefer Premium (Columbina -> Aino Variant)",
+      "members": [
+        "Nefer",
+        "Lauma",
+        "Aino",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Nefer guide."
+    },
+    {
+      "name": "Nefer Budget (Nahida Variant)",
+      "members": [
+        "Nefer",
+        "Nahida",
+        "Columbina",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Nefer guide."
+    },
+    {
+      "name": "Nefer Premium (Sustain Variant)",
+      "members": [
+        "Nefer",
+        "Lauma",
+        "Columbina",
+        "Kuki Shinobu"
+      ],
+      "note": "Team from Prydwen's Nefer guide."
     }
   ]
 }

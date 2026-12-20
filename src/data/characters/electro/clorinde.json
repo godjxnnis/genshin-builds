@@ -25,6 +25,36 @@
       "rank": 4,
       "name": "Finale of the Deep (R5) / Calamity of Eshu (R5)",
       "note": "Best F2P options (Bond of Life synergy)"
+    },
+    {
+      "rank": 5,
+      "name": "Beyond the Chrysalis",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Azurelight",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Primordial Jade Cutter",
+      "note": "Prydwen ranking #7 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "Harbinger of Dawn",
+      "note": "Prydwen ranking #8 (R5)"
+    },
+    {
+      "rank": 9,
+      "name": "Exaiphanes Blade",
+      "note": "Prydwen ranking #10 (R1)"
+    },
+    {
+      "rank": 10,
+      "name": "Heretic's Molten Blade",
+      "note": "Prydwen ranking #11 (R1)"
     }
   ],
   "artifacts": {
@@ -43,6 +73,21 @@
         "rank": 3,
         "pieces": "4x Gladiator's Finale",
         "note": "Good alternative"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Echoes of an Offering",
+        "note": "Prydwen ranking #2"
+      },
+      {
+        "rank": 5,
+        "pieces": "4x Shimenawa's Reminiscence",
+        "note": "Prydwen ranking #3"
+      },
+      {
+        "rank": 6,
+        "pieces": "4x A Day Carved From Rising Winds",
+        "note": "Prydwen ranking #4"
       }
     ],
     "mainStats": {
@@ -101,6 +146,36 @@
         "Mavuika"
       ],
       "note": "Strong alternative without Dendro."
+    },
+    {
+      "name": "Clorinde Overload (Durincole)",
+      "members": [
+        "Clorinde",
+        "Durin",
+        "Nicole",
+        "Chevreuse"
+      ],
+      "note": "Team from Prydwen's Clorinde guide."
+    },
+    {
+      "name": "Clorinde Overload (Durin + Fischl)",
+      "members": [
+        "Clorinde",
+        "Durin",
+        "Fischl",
+        "Chevreuse"
+      ],
+      "note": "Team from Prydwen's Clorinde guide."
+    },
+    {
+      "name": "Clorinde Stellar-Conduct",
+      "members": [
+        "Clorinde",
+        "Yae Miko",
+        "Odette",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Clorinde guide."
     }
   ]
 }

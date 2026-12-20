@@ -25,6 +25,16 @@
       "rank": 4,
       "name": "Iron Sting / Xiphos' Moonlight",
       "note": "Fallback EM swords"
+    },
+    {
+      "rank": 5,
+      "name": "The Dockhand's Assistant",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Sapwood Blade",
+      "note": "Prydwen ranking #4 (R5)"
     }
   ],
   "artifacts": {
@@ -38,6 +48,16 @@
         "rank": 2,
         "pieces": "2x Tenacity + 2x Wanderer's Troupe",
         "note": "Good alternative"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Silken Moon's Serenade",
+        "note": "Prydwen ranking #1"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Instructor",
+        "note": "Prydwen ranking #2"
       }
     ],
     "mainStats": {
@@ -78,6 +98,36 @@
         "Lauma"
       ],
       "note": "Requires exclusively Hydro and Dendro characters on the team."
+    },
+    {
+      "name": "Nefer Premium (C2 Nilou Variant)",
+      "members": [
+        "Nefer",
+        "Lauma",
+        "Columbina",
+        "Nilou"
+      ],
+      "note": "Team from Prydwen's Nilou guide."
+    },
+    {
+      "name": "Columbinilou Lunar Bloom",
+      "members": [
+        "Columbina",
+        "Lauma",
+        "Nahida",
+        "Nilou"
+      ],
+      "note": "Team from Prydwen's Nilou guide."
+    },
+    {
+      "name": "Barbara Lunar Bloom",
+      "members": [
+        "Barbara",
+        "Nilou",
+        "Nahida",
+        "Lauma"
+      ],
+      "note": "Team from Prydwen's Nilou guide."
     }
   ]
 }

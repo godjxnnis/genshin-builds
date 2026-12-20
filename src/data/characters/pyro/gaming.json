@@ -25,6 +25,36 @@
       "rank": 4,
       "name": "Rainslasher (R5) / Mailed Flower (R5)",
       "note": "Best F2P/gacha 4★ options for Vape/Melt"
+    },
+    {
+      "rank": 5,
+      "name": "Gest of the Mighty Wolf",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Forged by the Golden Melody",
+      "note": "Prydwen ranking #6 (R5)"
+    },
+    {
+      "rank": 7,
+      "name": "Wolf's Gravestone",
+      "note": "Prydwen ranking #8 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "Talking Stick",
+      "note": "Prydwen ranking #9 (R5)"
+    },
+    {
+      "rank": 9,
+      "name": "Blade of Atonement",
+      "note": "Prydwen ranking #10 (R5)"
+    },
+    {
+      "rank": 10,
+      "name": "Tidal Shadow",
+      "note": "Prydwen ranking #11 (R5)"
     }
   ],
   "artifacts": {
@@ -38,6 +68,26 @@
         "rank": 2,
         "pieces": "4x Crimson Witch of Flames",
         "note": "Good alternative when CRIT Rate is already capped"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Long Night's Oath",
+        "note": "Prydwen ranking #2"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Gilded Dreams",
+        "note": "Prydwen ranking #4"
+      },
+      {
+        "rank": 5,
+        "pieces": "4x Night of the Sky's Unveiling",
+        "note": "Prydwen ranking #5"
+      },
+      {
+        "rank": 6,
+        "pieces": "4x Unfinished Reverie",
+        "note": "Prydwen ranking #6"
       }
     ],
     "mainStats": {
@@ -102,6 +152,76 @@
         "Bennett"
       ],
       "note": "Extrem high AoE- and Single-Target-DMG."
+    },
+    {
+      "name": "Gaming Melt (Bennett)",
+      "members": [
+        "Gaming",
+        "Citlali",
+        "Iansan",
+        "Bennett"
+      ],
+      "note": "Team from Prydwen's Gaming guide."
+    },
+    {
+      "name": "Gaming Melt (Nicole)",
+      "members": [
+        "Gaming",
+        "Citlali",
+        "Iansan",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Gaming guide."
+    },
+    {
+      "name": "Gaming Melt (Hexerei Nicole)",
+      "members": [
+        "Gaming",
+        "Citlali",
+        "Sucrose",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Gaming guide."
+    },
+    {
+      "name": "Gaming Melt (Chevreuse)",
+      "members": [
+        "Gaming",
+        "Citlali",
+        "Iansan",
+        "Chevreuse"
+      ],
+      "note": "Team from Prydwen's Gaming guide."
+    },
+    {
+      "name": "Gaming Vaporize",
+      "members": [
+        "Gaming",
+        "Furina",
+        "Xilonen",
+        "Bennett"
+      ],
+      "note": "Team from Prydwen's Gaming guide."
+    },
+    {
+      "name": "Gaming Overload",
+      "members": [
+        "Gaming",
+        "Durin",
+        "Fischl",
+        "Chevreuse"
+      ],
+      "note": "Team from Prydwen's Gaming guide."
+    },
+    {
+      "name": "Gaming Lunar-Overcharged",
+      "members": [
+        "Gaming",
+        "Columbina",
+        "Ineffa",
+        "Bennett"
+      ],
+      "note": "Team from Prydwen's Gaming guide."
     }
   ]
 }

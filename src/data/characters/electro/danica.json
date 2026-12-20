@@ -1,0 +1,282 @@
+{
+  "id": "danica",
+  "name": "Danica",
+  "rarity": 5,
+  "element": "Electro",
+  "weaponType": "Claymore",
+  "role": "Shielder / ATK Buffer / Electro & Cryo RES Shred",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Torrents of Spring",
+      "note": "Prydwen ranking #1 (R1)"
+    },
+    {
+      "rank": 2,
+      "name": "A Thousand Blazing Suns",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 3,
+      "name": "Blade of Atonement",
+      "note": "Prydwen ranking #3 (R5)"
+    },
+    {
+      "rank": 4,
+      "name": "Wolf's Gravestone",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 5,
+      "name": "Beacon of the Reed Sea",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "The Unforged",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "\"Ultimate Overlord's Mega Magic Sword\"",
+      "note": "Prydwen ranking #7 (R5)"
+    },
+    {
+      "rank": 8,
+      "name": "Skyward Pride",
+      "note": "Prydwen ranking #8 (R1)"
+    },
+    {
+      "rank": 9,
+      "name": "Blazing Lionfang",
+      "note": "Prydwen ranking #9 (R5)"
+    },
+    {
+      "rank": 10,
+      "name": "Favonius Greatsword",
+      "note": "Prydwen ranking #10 (R5)"
+    },
+    {
+      "rank": 11,
+      "name": "A Teaspoon of Transcendence",
+      "note": "Prydwen ranking #11 (R1)"
+    },
+    {
+      "rank": 12,
+      "name": "Verdict",
+      "note": "Prydwen ranking #12 (R1)"
+    },
+    {
+      "rank": 13,
+      "name": "Forged by the Golden Melody",
+      "note": "Prydwen ranking #13 (R1)"
+    },
+    {
+      "rank": 14,
+      "name": "Gest of the Mighty Wolf",
+      "note": "Prydwen ranking #14 (R1)"
+    },
+    {
+      "rank": 15,
+      "name": "Redhorn Stonethresher",
+      "note": "Prydwen ranking #15 (R1)"
+    },
+    {
+      "rank": 16,
+      "name": "Tidal Shadow",
+      "note": "Prydwen ranking #16 (R5)"
+    },
+    {
+      "rank": 17,
+      "name": "Blackcliff Slasher",
+      "note": "Prydwen ranking #17 (R1)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Prydwen ranking #1"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Heart of the Furnace",
+        "note": "Prydwen ranking #2"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Disenchantment in Deep Shadow",
+        "note": "Prydwen ranking #3"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "ATK%"
+      ],
+      "circlet": [
+        "ATK%"
+      ]
+    },
+    "substats": [
+      "ER",
+      "ATK%",
+      "ATK"
+    ]
+  },
+  "teams": [
+    {
+      "name": "Anastasya DPS (Premium)",
+      "members": [
+        "Anastasya",
+        "Yae Miko",
+        "Odette",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    },
+    {
+      "name": "Anastasya DPS (Danica + Alyosha C6)",
+      "members": [
+        "Anastasya",
+        "Alyosha",
+        "Odette",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    },
+    {
+      "name": "Anastasya DPS (Yae + Alyosha C6)",
+      "members": [
+        "Anastasya",
+        "Yae Miko",
+        "Odette",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    },
+    {
+      "name": "Mitya DPS (Yae + Odette)",
+      "members": [
+        "Mitya",
+        "Yae Miko",
+        "Odette",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    },
+    {
+      "name": "Mitya DPS (Double Cryo)",
+      "members": [
+        "Mitya",
+        "Odette",
+        "Anastasya",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    },
+    {
+      "name": "Sandrone DPS (Yae + Odette)",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Odette",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    },
+    {
+      "name": "Sandrone DPS (Triple Cryo)",
+      "members": [
+        "Sandrone",
+        "Odette",
+        "Anastasya",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    },
+    {
+      "name": "Sandrone DPS (Triple Cryo, Alyosha C6)",
+      "members": [
+        "Sandrone",
+        "Alyosha",
+        "Odette",
+        "Anastasya"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    },
+    {
+      "name": "Wriothesley DPS (Double Electro)",
+      "members": [
+        "Wriothesley",
+        "Yae Miko",
+        "Odette",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    },
+    {
+      "name": "Wriothesley DPS (Triple Cryo)",
+      "members": [
+        "Wriothesley",
+        "Odette",
+        "Anastasya",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    },
+    {
+      "name": "Wriothesley DPS (Triple Cryo, Yae C1)",
+      "members": [
+        "Wriothesley",
+        "Yae Miko",
+        "Odette",
+        "Anastasya"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    },
+    {
+      "name": "Cyno DPS (Triple Electro)",
+      "members": [
+        "Cyno",
+        "Yae Miko",
+        "Odette",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    },
+    {
+      "name": "Cyno DPS (Double Cryo)",
+      "members": [
+        "Cyno",
+        "Anastasya",
+        "Odette",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    },
+    {
+      "name": "Danica DPS (Alyosha)",
+      "members": [
+        "Danica",
+        "Yae Miko",
+        "Odette",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    },
+    {
+      "name": "Danica DPS (Valeriy C2)",
+      "members": [
+        "Danica",
+        "Yae Miko",
+        "Odette",
+        "Valeriy"
+      ],
+      "note": "Team from Prydwen's Danica guide."
+    }
+  ]
+}

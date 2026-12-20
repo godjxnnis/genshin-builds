@@ -25,6 +25,51 @@
       "rank": 4,
       "name": "Favonius Sword / Fleuve Cendre Ferryman",
       "note": "Best F2P options for energy"
+    },
+    {
+      "rank": 5,
+      "name": "Haran Geppaku Futsu",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Absolution",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Light of Foliar Incision",
+      "note": "Prydwen ranking #7 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "Azurelight",
+      "note": "Prydwen ranking #8 (R1)"
+    },
+    {
+      "rank": 9,
+      "name": "Uraku Misugiri",
+      "note": "Prydwen ranking #9 (R1)"
+    },
+    {
+      "rank": 10,
+      "name": "Harbinger of Dawn",
+      "note": "Prydwen ranking #10 (R5)"
+    },
+    {
+      "rank": 11,
+      "name": "The Black Sword",
+      "note": "Prydwen ranking #11 (R5)"
+    },
+    {
+      "rank": 12,
+      "name": "Blackcliff Longsword",
+      "note": "Prydwen ranking #12 (R5)"
+    },
+    {
+      "rank": 13,
+      "name": "Lion's Roar",
+      "note": "Prydwen ranking #13 (R5)"
     }
   ],
   "artifacts": {
@@ -38,6 +83,21 @@
         "rank": 2,
         "pieces": "4x Noblesse Oblige",
         "note": "Strong team support alternative"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x A Day Carved From Rising Winds",
+        "note": "Prydwen ranking #1"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Celestial Gift",
+        "note": "Prydwen ranking #2"
+      },
+      {
+        "rank": 5,
+        "pieces": "4x Crimson Witch of Flames",
+        "note": "Prydwen ranking #5"
       }
     ],
     "mainStats": {
@@ -98,6 +158,16 @@
         "Nahida"
       ],
       "note": "Enables reliable Pyro auras for Hydro nukes."
+    },
+    {
+      "name": "Varka Premium Pyro",
+      "members": [
+        "Varka",
+        "Nicole",
+        "Durin",
+        "Prune"
+      ],
+      "note": "Team from Prydwen's Durin guide."
     }
   ]
 }

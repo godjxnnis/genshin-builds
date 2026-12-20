@@ -29,6 +29,16 @@
       "rank": 3,
       "name": "Kitain Cross Spear / \"The Catch\"",
       "note": "Solid F2P/craftable alternatives if Favonius Lance is occupied on another character."
+    },
+    {
+      "rank": 4,
+      "name": "Frostbreath",
+      "note": "Prydwen ranking #2 (R5)"
+    },
+    {
+      "rank": 5,
+      "name": "Song of the Vigil",
+      "note": "Prydwen ranking #4 (R5)"
     }
   ],
   "artifacts": {
@@ -103,6 +113,16 @@
         "Alyosha"
       ],
       "note": "Pairs with Cyno's longer field time while supporting team energy and reaction uptime."
+    },
+    {
+      "name": "Sandrone Premium (Escoffier)",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Odette",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Alyosha guide."
     }
   ]
 }

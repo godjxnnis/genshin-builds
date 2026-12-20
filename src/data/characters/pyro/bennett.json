@@ -25,6 +25,16 @@
       "rank": 4,
       "name": "Sapwood Blade",
       "note": "Best F2P craftable weapon (565 Base ATK + ER)"
+    },
+    {
+      "rank": 5,
+      "name": "Favonius Sword",
+      "note": "Prydwen ranking #5 (R5)"
+    },
+    {
+      "rank": 6,
+      "name": "Freedom-Sworn",
+      "note": "Prydwen ranking #6 (R1)"
     }
   ],
   "artifacts": {
@@ -38,6 +48,11 @@
         "rank": 2,
         "pieces": "4x Instructor",
         "note": "Best in Slot in reaction teams (Vape/Melt)"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Scroll of the Hero of Cinder City",
+        "note": "Prydwen ranking #3"
       }
     ],
     "mainStats": {
@@ -70,7 +85,7 @@
   ],
   "teams": [
     {
-      "name": "Universeller Hypercarry Support",
+      "name": "Universal Hypercarry Support",
       "members": [
         "Arlecchino",
         "Yelan",
@@ -78,6 +93,46 @@
         "Kazuha"
       ],
       "note": "Fits into nearly any ATK-scaling team."
+    },
+    {
+      "name": "Mavuika Premium Melt (Extreme)",
+      "members": [
+        "Mavuika",
+        "Citlali",
+        "Iansan",
+        "Bennett"
+      ],
+      "note": "Team from Prydwen's Bennett guide."
+    },
+    {
+      "name": "Mavuika Ororon Overload (Extreme)",
+      "members": [
+        "Mavuika",
+        "Ororon",
+        "Iansan",
+        "Chevreuse"
+      ],
+      "note": "Team from Prydwen's Bennett guide."
+    },
+    {
+      "name": "Mavuika Bennett Overload (Extreme)",
+      "members": [
+        "Mavuika",
+        "Bennett",
+        "Iansan",
+        "Chevreuse"
+      ],
+      "note": "Team from Prydwen's Bennett guide."
+    },
+    {
+      "name": "Varka Premium Pyro",
+      "members": [
+        "Varka",
+        "Nicole",
+        "Durin",
+        "Prune"
+      ],
+      "note": "Team from Prydwen's Bennett guide."
     }
   ]
 }

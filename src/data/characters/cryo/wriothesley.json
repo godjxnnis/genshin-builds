@@ -25,6 +25,51 @@
       "rank": 4,
       "name": "Flowing Purity (R5)",
       "note": "Best F2P craftable weapon"
+    },
+    {
+      "rank": 5,
+      "name": "Reliquary of Truth",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Vivid Notions",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Clash of Kings",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "Kagura's Verity",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 9,
+      "name": "Lost Prayer to the Sacred Winds",
+      "note": "Prydwen ranking #7 (R1)"
+    },
+    {
+      "rank": 10,
+      "name": "Memory of Dust",
+      "note": "Prydwen ranking #8 (R1)"
+    },
+    {
+      "rank": 11,
+      "name": "Angelos' Heptades",
+      "note": "Prydwen ranking #9 (R1)"
+    },
+    {
+      "rank": 12,
+      "name": "Skyward Atlas",
+      "note": "Prydwen ranking #10 (R1)"
+    },
+    {
+      "rank": 13,
+      "name": "Blackcliff Agate",
+      "note": "Prydwen ranking #11 (R1)"
     }
   ],
   "artifacts": {
@@ -38,6 +83,11 @@
         "rank": 2,
         "pieces": "4x Blizzard Strayer",
         "note": "Only worthwhile in pure Freeze teams"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Disenchantment in Deep Shadow",
+        "note": "Prydwen ranking #1"
       }
     ],
     "mainStats": {
@@ -97,6 +147,36 @@
         "Shenhe"
       ],
       "note": "Very comfortable and strong against freezable enemies."
+    },
+    {
+      "name": "Wriothesley Premium",
+      "members": [
+        "Wriothesley",
+        "Yae Miko",
+        "Odette",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Wriothesley guide."
+    },
+    {
+      "name": "Wriothesley Premium (Foxless Variant)",
+      "members": [
+        "Wriothesley",
+        "Beidou",
+        "Odette",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Wriothesley guide."
+    },
+    {
+      "name": "Wriothesley Premium (Odette -> CMC Variant)",
+      "members": [
+        "Wriothesley",
+        "Yae Miko",
+        "Traveler (Cryo)",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Wriothesley guide."
     }
   ]
 }

@@ -25,6 +25,31 @@
       "rank": 4,
       "name": "Tidal Shadow (R5) / Ultimate Overlord's Mega Magic Sword",
       "note": "Best F2P options"
+    },
+    {
+      "rank": 5,
+      "name": "A Thousand Blazing Suns",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Redhorn Stonethresher",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Verdict",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "The Unforged",
+      "note": "Prydwen ranking #7 (R1)"
+    },
+    {
+      "rank": 9,
+      "name": "Blackcliff Slasher",
+      "note": "Prydwen ranking #9 (R5)"
     }
   ],
   "artifacts": {
@@ -38,6 +63,21 @@
         "rank": 2,
         "pieces": "4x Marechaussee Hunter",
         "note": "Best in Slot in Furina teams"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x A Day Carved From Rising Winds",
+        "note": "Prydwen ranking #1"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Shimenawa's Reminiscence",
+        "note": "Prydwen ranking #2"
+      },
+      {
+        "rank": 5,
+        "pieces": "4x Gladiator's Finale",
+        "note": "Prydwen ranking #4"
       }
     ],
     "mainStats": {
@@ -87,6 +127,66 @@
         "Bennett"
       ],
       "note": "Takes advantage of Faruzan C6 buffs and Furina's DMG% bonus."
+    },
+    {
+      "name": "Varka Premium Pyro",
+      "members": [
+        "Varka",
+        "Nicole",
+        "Durin",
+        "Prune"
+      ],
+      "note": "Team from Prydwen's Varka guide."
+    },
+    {
+      "name": "Varka Budget Pyro",
+      "members": [
+        "Varka",
+        "Bennett",
+        "Durin",
+        "Venti"
+      ],
+      "note": "Team from Prydwen's Varka guide."
+    },
+    {
+      "name": "Varka Hydro Premium 7.1",
+      "members": [
+        "Varka",
+        "Prune",
+        "Mona",
+        "Vodyanitsa"
+      ],
+      "note": "Team from Prydwen's Varka guide."
+    },
+    {
+      "name": "Varka Hydro Premium 7.1 (Vodyanitsa -> Xingqiu Variant)",
+      "members": [
+        "Varka",
+        "Prune",
+        "Mona",
+        "Xingqiu"
+      ],
+      "note": "Team from Prydwen's Varka guide."
+    },
+    {
+      "name": "Varka Cryo",
+      "members": [
+        "Varka",
+        "Escoffier",
+        "Shenhe",
+        "Prune"
+      ],
+      "note": "Team from Prydwen's Varka guide."
+    },
+    {
+      "name": "Varka Cryo (Prune -> Venti Variant)",
+      "members": [
+        "Varka",
+        "Escoffier",
+        "Shenhe",
+        "Venti"
+      ],
+      "note": "Team from Prydwen's Varka guide."
     }
   ]
 }

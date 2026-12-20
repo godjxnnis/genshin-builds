@@ -25,6 +25,41 @@
       "rank": 4,
       "name": "The Widsith (R5)",
       "note": "Extremely high Burst DMG with a favorable RNG buff"
+    },
+    {
+      "rank": 5,
+      "name": "Reliquary of Truth",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Waveriding Whirl",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Tome of the Eternal Flow",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "A Thousand Floating Dreams",
+      "note": "Prydwen ranking #7 (R1)"
+    },
+    {
+      "rank": 9,
+      "name": "Hymn of the Maelstrom",
+      "note": "Prydwen ranking #8 (R1)"
+    },
+    {
+      "rank": 10,
+      "name": "Starcaller's Watch",
+      "note": "Prydwen ranking #10 (R1)"
+    },
+    {
+      "rank": 11,
+      "name": "Blackcliff Agate",
+      "note": "Prydwen ranking #11 (R1)"
     }
   ],
   "artifacts": {
@@ -97,6 +132,36 @@
         "Yaoyao"
       ],
       "note": "Burning keeps a stable Pyro aura on enemies."
+    },
+    {
+      "name": "Mualani Premium",
+      "members": [
+        "Mualani",
+        "Mona",
+        "Sucrose",
+        "Mavuika"
+      ],
+      "note": "Team from Prydwen's Mualani guide."
+    },
+    {
+      "name": "Mualani Premium (Mavuika - PMC Variant)",
+      "members": [
+        "Mualani",
+        "Mona",
+        "Sucrose",
+        "Traveler (Pyro)"
+      ],
+      "note": "Team from Prydwen's Mualani guide."
+    },
+    {
+      "name": "Mualani (Xilonen Variant)",
+      "members": [
+        "Mualani",
+        "Mona",
+        "Xilonen",
+        "Durin"
+      ],
+      "note": "Team from Prydwen's Mualani guide."
     }
   ]
 }

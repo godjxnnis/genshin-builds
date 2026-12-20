@@ -20,6 +20,11 @@
       "rank": 3,
       "name": "Prototype Amber (R5)",
       "note": "F2P option for additional teamwide healing"
+    },
+    {
+      "rank": 4,
+      "name": "Hymn of the Maelstrom",
+      "note": "Prydwen ranking #1 (R1)"
     }
   ],
   "artifacts": {
@@ -33,6 +38,11 @@
         "rank": 2,
         "pieces": "4x Silken Moon's Serenade",
         "note": "Strong support alternative in Nod-Krai teams"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Prydwen ranking #1"
       }
     ],
     "mainStats": {
@@ -75,6 +85,146 @@
         "Layla"
       ],
       "note": "Solid 4★ Hydro option for Freeze and Lunar reactions."
+    },
+    {
+      "name": "Skirk Premium 7.1",
+      "members": [
+        "Skirk",
+        "Vodyanitsa",
+        "Furina",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Vodyanitsa guide."
+    },
+    {
+      "name": "Skirk Premium 7.1 (Vodyanitsa -> Shenhe Variant)",
+      "members": [
+        "Skirk",
+        "Shenhe",
+        "Furina",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Vodyanitsa guide."
+    },
+    {
+      "name": "Skirk Premium 7.1 (Escoffier -> Shenhe)",
+      "members": [
+        "Skirk",
+        "Vodyanitsa",
+        "Furina",
+        "Shenhe"
+      ],
+      "note": "Team from Prydwen's Vodyanitsa guide."
+    },
+    {
+      "name": "Vesna Premium 2",
+      "members": [
+        "Vesna",
+        "Vodyanitsa",
+        "Odette",
+        "Faruzan"
+      ],
+      "note": "Team from Prydwen's Vodyanitsa guide."
+    },
+    {
+      "name": "Vesna Premium 2 (Vodyanitsa -> Qiqi Variant)",
+      "members": [
+        "Vesna",
+        "Qiqi",
+        "Odette",
+        "Faruzan"
+      ],
+      "note": "Team from Prydwen's Vodyanitsa guide."
+    },
+    {
+      "name": "Vesna Premium 2 (Vodyanitsa -> Diona Variant)",
+      "members": [
+        "Vesna",
+        "Diona",
+        "Odette",
+        "Faruzan"
+      ],
+      "note": "Team from Prydwen's Vodyanitsa guide."
+    },
+    {
+      "name": "Vesna Premium 2 (Vodyanitsa -> Nicole Variant)",
+      "members": [
+        "Vesna",
+        "Nicole",
+        "Odette",
+        "Faruzan"
+      ],
+      "note": "Team from Prydwen's Vodyanitsa guide."
+    },
+    {
+      "name": "Mizuki Premium 7.1",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Traveler (Cryo)",
+        "Vodyanitsa",
+        "Odette"
+      ],
+      "note": "Team from Prydwen's Vodyanitsa guide."
+    },
+    {
+      "name": "Mizuki Premium 7.1 (Vodyanitsa -> C6 Faruzan Variant)",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Traveler (Cryo)",
+        "Faruzan",
+        "Odette"
+      ],
+      "note": "Team from Prydwen's Vodyanitsa guide."
+    },
+    {
+      "name": "Varka Hydro Premium 7.1",
+      "members": [
+        "Varka",
+        "Prune",
+        "Mona",
+        "Vodyanitsa"
+      ],
+      "note": "Team from Prydwen's Vodyanitsa guide."
+    },
+    {
+      "name": "Varka Hydro Premium 7.1 (Vodyanitsa -> Xingqiu Variant)",
+      "members": [
+        "Varka",
+        "Prune",
+        "Mona",
+        "Xingqiu"
+      ],
+      "note": "Team from Prydwen's Vodyanitsa guide."
+    },
+    {
+      "name": "Lohen Freeze 7.1",
+      "members": [
+        "Lohen",
+        "Escoffier",
+        "Vodyanitsa",
+        "Mona"
+      ],
+      "note": "Team from Prydwen's Vodyanitsa guide."
+    },
+    {
+      "name": "Neuvillette Freeze 7.1",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Vodyanitsa",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Vodyanitsa guide."
+    },
+    {
+      "name": "Neuvillette Freeze",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Citlali",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Vodyanitsa guide."
     }
   ]
 }

@@ -25,6 +25,26 @@
       "rank": 4,
       "name": "Prototype Amber (R5)",
       "note": "Best F2P option (HP%, healing and energy)"
+    },
+    {
+      "rank": 5,
+      "name": "Reliquary of Truth",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Lost Prayer to the Sacred Winds",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Ash-Graven Drinking Horn",
+      "note": "Prydwen ranking #6 (R5)"
+    },
+    {
+      "rank": 8,
+      "name": "Blackcliff Agate",
+      "note": "Prydwen ranking #8 (R5)"
     }
   ],
   "artifacts": {
@@ -38,6 +58,11 @@
         "rank": 2,
         "pieces": "4x Heart of Depth",
         "note": "Transitional option until your MH set is complete"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Night of the Sky's Unveiling",
+        "note": "Prydwen ranking #2"
       }
     ],
     "mainStats": {
@@ -98,6 +123,46 @@
         "Layla"
       ],
       "note": "Very strong even without additional 5★ characters."
+    },
+    {
+      "name": "Neuvillette Bineffa Wheelchair",
+      "members": [
+        "Neuvillette",
+        "Columbina",
+        "Ineffa",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Neuvillette guide."
+    },
+    {
+      "name": "Neuvillette Modern Carry",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Xilonen",
+        "Durin"
+      ],
+      "note": "Team from Prydwen's Neuvillette guide."
+    },
+    {
+      "name": "Neuvillette Freeze 7.1",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Vodyanitsa",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Neuvillette guide."
+    },
+    {
+      "name": "Neuvillette Freeze",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Citlali",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Neuvillette guide."
     }
   ]
 }

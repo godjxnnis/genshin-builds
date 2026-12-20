@@ -25,6 +25,16 @@
       "rank": 4,
       "name": "Tidal Shadow (R5) / Mailed Flower (R5)",
       "note": "Best F2P options"
+    },
+    {
+      "rank": 5,
+      "name": "Verdict",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "The Unforged",
+      "note": "Prydwen ranking #5 (R1)"
     }
   ],
   "artifacts": {
@@ -101,6 +111,66 @@
         "Xilonen"
       ],
       "note": "Consistent Hydro aura for reliable Vaporize reactions."
+    },
+    {
+      "name": "Mavuika Premium Melt (Extreme)",
+      "members": [
+        "Mavuika",
+        "Citlali",
+        "Iansan",
+        "Bennett"
+      ],
+      "note": "Team from Prydwen's Mavuika guide."
+    },
+    {
+      "name": "Mavuika Escoffier Double Cryo",
+      "members": [
+        "Mavuika",
+        "Citlali",
+        "Iansan",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Mavuika guide."
+    },
+    {
+      "name": "Mavuika Hexerei Vape (Extreme)",
+      "members": [
+        "Mavuika",
+        "Mona",
+        "Iansan",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Mavuika guide."
+    },
+    {
+      "name": "Mavuika Ororon Overload (Extreme)",
+      "members": [
+        "Mavuika",
+        "Ororon",
+        "Iansan",
+        "Chevreuse"
+      ],
+      "note": "Team from Prydwen's Mavuika guide."
+    },
+    {
+      "name": "Mavuika Bennett Overload (Extreme)",
+      "members": [
+        "Mavuika",
+        "Bennett",
+        "Iansan",
+        "Chevreuse"
+      ],
+      "note": "Team from Prydwen's Mavuika guide."
+    },
+    {
+      "name": "Varesa Mavuika (Simple)",
+      "members": [
+        "Varesa",
+        "Mavuika",
+        "Iansan",
+        "Chevreuse"
+      ],
+      "note": "Team from Prydwen's Mavuika guide."
     }
   ]
 }

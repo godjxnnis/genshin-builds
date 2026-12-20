@@ -20,6 +20,11 @@
       "rank": 3,
       "name": "Elegy for the End",
       "note": "Best 5★ support option"
+    },
+    {
+      "rank": 4,
+      "name": "Breezeborne Refrain",
+      "note": "Prydwen ranking #1 (R1)"
     }
   ],
   "artifacts": {
@@ -33,6 +38,16 @@
         "rank": 2,
         "pieces": "4x Instructor",
         "note": "Very strong in Melt teams (up to +320 EM with C6)"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Prydwen ranking #2"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Heart of the Furnace",
+        "note": "Prydwen ranking #3"
       }
     ],
     "mainStats": {
@@ -74,6 +89,46 @@
         "Diona"
       ],
       "note": "Covers shielding, healing, and energy in a single slot."
+    },
+    {
+      "name": "Sandrone Premium 3 (Qiqi -> C6 Diona Variant)",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Odette",
+        "Diona"
+      ],
+      "note": "Team from Prydwen's Diona guide."
+    },
+    {
+      "name": "Sandrone Premium 3 (Qiqi)",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Odette",
+        "Qiqi"
+      ],
+      "note": "Team from Prydwen's Diona guide."
+    },
+    {
+      "name": "Cyno Premium 2 (Diona)",
+      "members": [
+        "Cyno",
+        "Yae Miko",
+        "Odette",
+        "Diona"
+      ],
+      "note": "Team from Prydwen's Diona guide."
+    },
+    {
+      "name": "Cyno Premium 2 (Qiqi)",
+      "members": [
+        "Cyno",
+        "Yae Miko",
+        "Odette",
+        "Qiqi"
+      ],
+      "note": "Team from Prydwen's Diona guide."
     }
   ]
 }

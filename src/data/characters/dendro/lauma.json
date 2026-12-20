@@ -25,6 +25,16 @@
       "rank": 4,
       "name": "Blackmarrow Lantern (R5) / Sacrificial Fragments",
       "note": "Best F2P/4★ EM options"
+    },
+    {
+      "rank": 5,
+      "name": "Favonius Codex",
+      "note": "Prydwen ranking #4 (R5)"
+    },
+    {
+      "rank": 6,
+      "name": "Thrilling Tales of Dragon Slayers",
+      "note": "Prydwen ranking #5 (R5)"
     }
   ],
   "artifacts": {
@@ -38,6 +48,11 @@
         "rank": 2,
         "pieces": "4x Deepwood Memories",
         "note": "Best in Slot if no one else holds Deepwood"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Gilded Dreams",
+        "note": "Prydwen ranking #3"
       }
     ],
     "mainStats": {
@@ -89,6 +104,76 @@
         "Sangonomiya Kokomi"
       ],
       "note": "Massive upgrade for classic Nilou Bloom teams."
+    },
+    {
+      "name": "Nefer Premium",
+      "members": [
+        "Nefer",
+        "Lauma",
+        "Columbina",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Lauma guide."
+    },
+    {
+      "name": "Nefer Premium (Lauma -> Nahida Variant)",
+      "members": [
+        "Nefer",
+        "Nahida",
+        "Columbina",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Lauma guide."
+    },
+    {
+      "name": "Lauma Hyperbloom",
+      "members": [
+        "Lauma",
+        "Xingqiu",
+        "Yelan",
+        "Kuki Shinobu"
+      ],
+      "note": "Team from Prydwen's Lauma guide."
+    },
+    {
+      "name": "Nahida Hyperbloom",
+      "members": [
+        "Nahida",
+        "Xingqiu",
+        "Yelan",
+        "Kuki Shinobu"
+      ],
+      "note": "Team from Prydwen's Lauma guide."
+    },
+    {
+      "name": "Columbina Hypercarry",
+      "members": [
+        "Columbina",
+        "Lauma",
+        "Aino",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Lauma guide."
+    },
+    {
+      "name": "Columbina Hypercarry (Lauma -> Nahida Variant)",
+      "members": [
+        "Columbina",
+        "Nahida",
+        "Aino",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Lauma guide."
+    },
+    {
+      "name": "Alhaitham Quickbloom",
+      "members": [
+        "Alhaitham",
+        "Lauma",
+        "Furina",
+        "Kuki Shinobu"
+      ],
+      "note": "Team from Prydwen's Lauma guide."
     }
   ]
 }

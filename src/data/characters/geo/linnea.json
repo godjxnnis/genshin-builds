@@ -25,6 +25,16 @@
       "rank": 4,
       "name": "The Stringless (R5)",
       "note": "For Sub-DPS builds"
+    },
+    {
+      "rank": 5,
+      "name": "Slingshot",
+      "note": "Prydwen ranking #4 (R5)"
+    },
+    {
+      "rank": 6,
+      "name": "Snare Hook",
+      "note": "Prydwen ranking #5 (R5)"
     }
   ],
   "artifacts": {
@@ -38,6 +48,16 @@
         "rank": 2,
         "pieces": "4x Silken Moon's Serenade / 4x Noblesse Oblige",
         "note": "For team support"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Aubade of Morningstar and Moon",
+        "note": "Prydwen ranking #1"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Husk of Opulent Dreams",
+        "note": "Prydwen ranking #2"
       }
     ],
     "mainStats": {
@@ -88,6 +108,16 @@
         "Illuga"
       ],
       "note": "Enhances Geo and Lunar-Crystallize teams."
+    },
+    {
+      "name": "Navia Lunar Crystallize",
+      "members": [
+        "Navia",
+        "Columbina",
+        "Linnea",
+        "Furina"
+      ],
+      "note": "Team from Prydwen's Linnea guide."
     }
   ]
 }

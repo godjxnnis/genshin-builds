@@ -20,6 +20,11 @@
       "rank": 3,
       "name": "Aquila Favonia / Skyward Blade",
       "note": "5★ options for high healing / energy"
+    },
+    {
+      "rank": 4,
+      "name": "Freedom-Sworn",
+      "note": "Prydwen ranking #1 (R1)"
     }
   ],
   "artifacts": {
@@ -33,6 +38,11 @@
         "rank": 2,
         "pieces": "4x Tenacity of the Millelith",
         "note": "For ATK support with Sacrificial Sword"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Heart of the Furnace",
+        "note": "Prydwen ranking #2"
       }
     ],
     "mainStats": {
@@ -74,6 +84,76 @@
         "Kuki Shinobu"
       ],
       "note": "Fridge Hyperbloom variant with high sustain."
+    },
+    {
+      "name": "Sandrone Premium 3 (Qiqi)",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Odette",
+        "Qiqi"
+      ],
+      "note": "Team from Prydwen's Qiqi guide."
+    },
+    {
+      "name": "Sandrone Premium 3 (Qiqi -> Alyosha C6 Variant)",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Odette",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Qiqi guide."
+    },
+    {
+      "name": "Sandrone Premium 3 (Qiqi -> C6 Diona Variant)",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Odette",
+        "Diona"
+      ],
+      "note": "Team from Prydwen's Qiqi guide."
+    },
+    {
+      "name": "Cyno Premium 2 (Qiqi)",
+      "members": [
+        "Cyno",
+        "Yae Miko",
+        "Odette",
+        "Qiqi"
+      ],
+      "note": "Team from Prydwen's Qiqi guide."
+    },
+    {
+      "name": "Cyno Premium 2 (C6 Alyosha)",
+      "members": [
+        "Cyno",
+        "Yae Miko",
+        "Odette",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Qiqi guide."
+    },
+    {
+      "name": "Mizuki Premium 7.0 (CMC -> Qiqi Variant)",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Faruzan",
+        "Odette",
+        "Qiqi"
+      ],
+      "note": "Team from Prydwen's Qiqi guide."
+    },
+    {
+      "name": "Mizuki Premium 7.0",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Faruzan",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Qiqi guide."
     }
   ]
 }

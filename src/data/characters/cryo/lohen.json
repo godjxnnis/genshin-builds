@@ -20,6 +20,26 @@
       "rank": 3,
       "name": "Deathmatch (R5)",
       "note": "Best 4★ option for consistent CRIT Rate and ATK"
+    },
+    {
+      "rank": 4,
+      "name": "Staff of the Scarlet Sands",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 5,
+      "name": "Vortex Vanquisher",
+      "note": "Prydwen ranking #7 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Ballad of the Fjords",
+      "note": "Prydwen ranking #8 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Blackcliff Pole",
+      "note": "Prydwen ranking #9 (R5)"
     }
   ],
   "artifacts": {
@@ -93,6 +113,16 @@
         "Odette"
       ],
       "note": "Uses Lohen's Cryo application alongside strong off-field Sub-DPS and Nicole's teamwide buffs."
+    },
+    {
+      "name": "Lohen Freeze 7.1",
+      "members": [
+        "Lohen",
+        "Escoffier",
+        "Vodyanitsa",
+        "Mona"
+      ],
+      "note": "Team from Prydwen's Lohen guide."
     }
   ]
 }

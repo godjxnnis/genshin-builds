@@ -25,6 +25,41 @@
       "rank": 4,
       "name": "Magic Guide (R5) / Hakushin Ring (R5)",
       "note": "Best F2P options (Hakushin Ring in Taser)"
+    },
+    {
+      "rank": 5,
+      "name": "Starcaller's Watch",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Sacrificial Jade",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Reliquary of Truth",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "The Widsith",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 9,
+      "name": "Lost Prayer to the Sacred Winds",
+      "note": "Prydwen ranking #8 (R1)"
+    },
+    {
+      "rank": 10,
+      "name": "Wandering Evenstar",
+      "note": "Prydwen ranking #9 (R1)"
+    },
+    {
+      "rank": 11,
+      "name": "Blackcliff Agate",
+      "note": "Prydwen ranking #10 (R1)"
     }
   ],
   "artifacts": {
@@ -33,6 +68,16 @@
         "rank": 1,
         "pieces": "4x Viridescent Venerer",
         "note": "Undisputed Best in Slot"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Gilded Dreams",
+        "note": "Prydwen ranking #1"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Scarlet Proof",
+        "note": "Prydwen ranking #3"
       }
     ],
     "mainStats": {
@@ -75,6 +120,66 @@
         "Ororon"
       ],
       "note": "Buffs teamwide Swirl DMG and heals while floating."
+    },
+    {
+      "name": "Mizuki Premium 7.0",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Faruzan",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Yumemizuki Mizuki guide."
+    },
+    {
+      "name": "Mizuki Premium 7.0 (Faruzan -> Sucrose Variant)",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Sucrose",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Yumemizuki Mizuki guide."
+    },
+    {
+      "name": "Mizuki Premium 7.0 (CMC -> Qiqi Variant)",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Faruzan",
+        "Odette",
+        "Qiqi"
+      ],
+      "note": "Team from Prydwen's Yumemizuki Mizuki guide."
+    },
+    {
+      "name": "Mizuki Stellar Swirl Alternative",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Sucrose",
+        "Odette",
+        "Qiqi"
+      ],
+      "note": "Team from Prydwen's Yumemizuki Mizuki guide."
+    },
+    {
+      "name": "Mizuki Premium 7.0 (Odette -> Qiqi Variant)",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Faruzan",
+        "Qiqi",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Yumemizuki Mizuki guide."
+    },
+    {
+      "name": "Mizuki Premium 7.1",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Traveler (Cryo)",
+        "Vodyanitsa",
+        "Odette"
+      ],
+      "note": "Team from Prydwen's Yumemizuki Mizuki guide."
     }
   ]
 }

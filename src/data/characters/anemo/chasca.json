@@ -25,6 +25,41 @@
       "rank": 4,
       "name": "Chain Breaker (R5) / Song of Stillness (R5)",
       "note": "Best F2P craftable bows"
+    },
+    {
+      "rank": 5,
+      "name": "Thundering Pulse",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Flower-Wreathed Feathers",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "The Daybreak Chronicles",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "Skyward Harp",
+      "note": "Prydwen ranking #9 (R1)"
+    },
+    {
+      "rank": 9,
+      "name": "Amos' Bow",
+      "note": "Prydwen ranking #10 (R1)"
+    },
+    {
+      "rank": 10,
+      "name": "Blackcliff Warbow",
+      "note": "Prydwen ranking #11 (R1)"
+    },
+    {
+      "rank": 11,
+      "name": "Hamayumi",
+      "note": "Prydwen ranking #13 (R5)"
     }
   ],
   "artifacts": {
@@ -38,6 +73,11 @@
         "rank": 2,
         "pieces": "4x Viridescent Venerer",
         "note": "Only for support / driver variants"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Marechaussee Hunter",
+        "note": "Prydwen ranking #3"
       }
     ],
     "mainStats": {
@@ -85,7 +125,57 @@
         "Bennett",
         "Citlali"
       ],
-      "note": "Erfordert 3 verschiedene Pyro/Hydro/Cryo/Electro-Teammates."
+      "note": "Requires 3 teammates of different elements among Pyro, Hydro, Cryo and Electro."
+    },
+    {
+      "name": "Chasca Hexerei",
+      "members": [
+        "Chasca",
+        "Iansan",
+        "Nicole",
+        "Durin"
+      ],
+      "note": "Team from Prydwen's Chasca guide."
+    },
+    {
+      "name": "Chasca Hexerei (Iansan -> Fischl Variant)",
+      "members": [
+        "Chasca",
+        "Fischl",
+        "Nicole",
+        "Durin"
+      ],
+      "note": "Team from Prydwen's Chasca guide."
+    },
+    {
+      "name": "Chasca Hexerei Melt",
+      "members": [
+        "Chasca",
+        "Citlali",
+        "Nicole",
+        "Durin"
+      ],
+      "note": "Team from Prydwen's Chasca guide."
+    },
+    {
+      "name": "Stellar Chasca",
+      "members": [
+        "Chasca",
+        "Nicole",
+        "Yae Miko",
+        "Odette"
+      ],
+      "note": "Team from Prydwen's Chasca guide."
+    },
+    {
+      "name": "Chasca Lunar-Charged",
+      "members": [
+        "Chasca",
+        "Nicole",
+        "Columbina",
+        "Ineffa"
+      ],
+      "note": "Team from Prydwen's Chasca guide."
     }
   ]
 }

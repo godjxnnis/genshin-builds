@@ -25,6 +25,11 @@
       "rank": 4,
       "name": "Favonius Lance / Tamayuratei no Ohanashi",
       "note": "Best F2P options"
+    },
+    {
+      "rank": 5,
+      "name": "Skyward Spine",
+      "note": "Prydwen ranking #3 (R1)"
     }
   ],
   "artifacts": {
@@ -38,6 +43,16 @@
         "rank": 2,
         "pieces": "4x Noblesse Oblige",
         "note": "Good team buff alternative"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Scroll of the Hero of Cinder City",
+        "note": "Prydwen ranking #2"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Prydwen ranking #3"
       }
     ],
     "mainStats": {
@@ -98,6 +113,76 @@
         "Shenhe"
       ],
       "note": "Heals Furina's HP drain while contributing strong off-field DMG."
+    },
+    {
+      "name": "Skirk Premium 7.0",
+      "members": [
+        "Skirk",
+        "Escoffier",
+        "Furina",
+        "Citlali"
+      ],
+      "note": "Team from Prydwen's Escoffier guide."
+    },
+    {
+      "name": "Skirk Premium (Escoffier -> Charlotte Variant)",
+      "members": [
+        "Skirk",
+        "Charlotte",
+        "Furina",
+        "Citlali"
+      ],
+      "note": "Team from Prydwen's Escoffier guide."
+    },
+    {
+      "name": "Sandrone Premium 2",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Odette",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Escoffier guide."
+    },
+    {
+      "name": "Sandrone Premium 2 (Odette -> Escoffier Variant)",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Escoffier",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Escoffier guide."
+    },
+    {
+      "name": "Mavuika Premium Melt (Extreme)",
+      "members": [
+        "Mavuika",
+        "Citlali",
+        "Iansan",
+        "Bennett"
+      ],
+      "note": "Team from Prydwen's Escoffier guide."
+    },
+    {
+      "name": "Mavuika Escoffier Double Cryo",
+      "members": [
+        "Mavuika",
+        "Citlali",
+        "Iansan",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Escoffier guide."
+    },
+    {
+      "name": "Wriothesley Premium (Foxless Variant)",
+      "members": [
+        "Wriothesley",
+        "Beidou",
+        "Odette",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Escoffier guide."
     }
   ]
 }

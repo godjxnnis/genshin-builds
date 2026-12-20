@@ -20,6 +20,26 @@
       "rank": 3,
       "name": "Hakushin Ring (R5)",
       "note": "Very strong in Taser and Aggravate teams"
+    },
+    {
+      "rank": 4,
+      "name": "A Thousand Floating Dreams",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 5,
+      "name": "Favonius Codex",
+      "note": "Prydwen ranking #3 (R5)"
+    },
+    {
+      "rank": 6,
+      "name": "Wandering Evenstar",
+      "note": "Prydwen ranking #4 (R5)"
+    },
+    {
+      "rank": 7,
+      "name": "Sunny Morning Sleep-In",
+      "note": "Prydwen ranking #5 (R1)"
     }
   ],
   "artifacts": {
@@ -28,6 +48,16 @@
         "rank": 1,
         "pieces": "4x Viridescent Venerer",
         "note": "Undisputed Best in Slot"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Instructor",
+        "note": "Prydwen ranking #2"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Deepwood Memories",
+        "note": "Prydwen ranking #3"
       }
     ],
     "mainStats": {
@@ -70,6 +100,46 @@
         "Sucrose"
       ],
       "note": "Shares 200+ EM with the entire team."
+    },
+    {
+      "name": "Mavuika Premium Melt (Extreme)",
+      "members": [
+        "Mavuika",
+        "Citlali",
+        "Iansan",
+        "Bennett"
+      ],
+      "note": "Team from Prydwen's Sucrose guide."
+    },
+    {
+      "name": "Mizuki Premium 7.0",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Faruzan",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Sucrose guide."
+    },
+    {
+      "name": "Mizuki Premium 7.0 (Faruzan -> Sucrose Variant)",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Sucrose",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Sucrose guide."
+    },
+    {
+      "name": "Nefer Premium",
+      "members": [
+        "Nefer",
+        "Lauma",
+        "Columbina",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Sucrose guide."
     }
   ]
 }

@@ -25,6 +25,16 @@
       "rank": 4,
       "name": "Prototype Amber (R5)",
       "note": "Best F2P option for on-field healing and energy"
+    },
+    {
+      "rank": 5,
+      "name": "Hymn of the Maelstrom",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Hakushin Ring",
+      "note": "Prydwen ranking #5 (R5)"
     }
   ],
   "artifacts": {
@@ -43,6 +53,11 @@
         "rank": 3,
         "pieces": "4x Flower of Paradise Lost",
         "note": "For Full-EM in Nilou Bloom"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Instructor",
+        "note": "Prydwen ranking #3"
       }
     ],
     "mainStats": {
@@ -101,6 +116,66 @@
         "Sangonomiya Kokomi"
       ],
       "note": "Provides healing, Hydro aura, and TTDS buff in a single slot."
+    },
+    {
+      "name": "Kokomi DPS Premium",
+      "members": [
+        "Sangonomiya Kokomi",
+        "Furina",
+        "Vodyanitsa",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Sangonomiya Kokomi guide."
+    },
+    {
+      "name": "Kokomi DPS Premium (Furina -> Yelan)",
+      "members": [
+        "Sangonomiya Kokomi",
+        "Yelan",
+        "Vodyanitsa",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Sangonomiya Kokomi guide."
+    },
+    {
+      "name": "Sukokomon",
+      "members": [
+        "Sangonomiya Kokomi",
+        "Xiangling",
+        "Fischl",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Sangonomiya Kokomi guide."
+    },
+    {
+      "name": "Kokomi Taser",
+      "members": [
+        "Sangonomiya Kokomi",
+        "Beidou",
+        "Fischl",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Sangonomiya Kokomi guide."
+    },
+    {
+      "name": "Kokomi Freeze Support",
+      "members": [
+        "Kamisato Ayaka",
+        "Escoffier",
+        "Sangonomiya Kokomi",
+        "Furina"
+      ],
+      "note": "Team from Prydwen's Sangonomiya Kokomi guide."
+    },
+    {
+      "name": "Kokomi Lunar Bloom",
+      "members": [
+        "Sangonomiya Kokomi",
+        "Nilou",
+        "Nahida",
+        "Lauma"
+      ],
+      "note": "Team from Prydwen's Sangonomiya Kokomi guide."
     }
   ]
 }

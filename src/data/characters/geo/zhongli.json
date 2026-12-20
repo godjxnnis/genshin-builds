@@ -33,6 +33,11 @@
         "rank": 2,
         "pieces": "4x Archaic Petra",
         "note": "Very strong in mono-element teams (e.g., Neuvillette/Arlecchino)"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Instructor",
+        "note": "Prydwen ranking #1"
       }
     ],
     "mainStats": {
@@ -65,7 +70,7 @@
   ],
   "teams": [
     {
-      "name": "Universeller Komfort-Shielder",
+      "name": "Universal Comfort Shielder",
       "members": [
         "Arlecchino",
         "Yelan",
@@ -73,6 +78,46 @@
         "Zhongli"
       ],
       "note": "Provides the strongest shield in the game plus -20% All-RES shred."
+    },
+    {
+      "name": "Zhongli Zibai",
+      "members": [
+        "Zibai",
+        "Columbina",
+        "Illuga",
+        "Zhongli"
+      ],
+      "note": "Team from Prydwen's Zhongli guide."
+    },
+    {
+      "name": "Zhongli Flins",
+      "members": [
+        "Flins",
+        "Ineffa",
+        "Columbina",
+        "Zhongli"
+      ],
+      "note": "Team from Prydwen's Zhongli guide."
+    },
+    {
+      "name": "Zhongli Nefer",
+      "members": [
+        "Nefer",
+        "Lauma",
+        "Columbina",
+        "Zhongli"
+      ],
+      "note": "Team from Prydwen's Zhongli guide."
+    },
+    {
+      "name": "Zhongli Navia",
+      "members": [
+        "Navia",
+        "Zhongli",
+        "Nicole",
+        "Durin"
+      ],
+      "note": "Team from Prydwen's Zhongli guide."
     }
   ]
 }

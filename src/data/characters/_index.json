@@ -1,14 +1,14 @@
 {
-  "totalCount": 127,
+  "totalCount": 131,
   "byElement": {
     "Pyro": 18,
-    "Hydro": 16,
-    "Cryo": 22,
-    "Electro": 21,
+    "Hydro": 17,
+    "Cryo": 23,
+    "Electro": 22,
     "Dendro": 12,
     "Anemo": 18,
     "Geo": 14,
-    "Traveler (All Elements)": 6
+    "Traveler (All Elements)": 7
   },
   "characters": [
     {
@@ -273,6 +273,15 @@
       "path": "hydro/yelan.json"
     },
     {
+      "id": "aino",
+      "name": "Aino",
+      "rarity": 4,
+      "element": "Hydro",
+      "weaponType": "Claymore",
+      "role": "Off-Field Hydro Applicator / Lunar Support",
+      "path": "hydro/aino.json"
+    },
+    {
       "id": "barbara",
       "name": "Barbara",
       "rarity": 4,
@@ -325,6 +334,15 @@
       "weaponType": "Bow",
       "role": "Quickswap Burst DPS",
       "path": "cryo/aloy.json"
+    },
+    {
+      "id": "anastasya",
+      "name": "Anastasya",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Bow",
+      "role": "Stellar DPS (On- or Off-Field) / Team Buffer",
+      "path": "cryo/anastasya.json"
     },
     {
       "id": "citlali",
@@ -532,6 +550,15 @@
       "weaponType": "Polearm",
       "role": "On-Field Main DPS",
       "path": "electro/cyno.json"
+    },
+    {
+      "id": "danica",
+      "name": "Danica",
+      "rarity": 5,
+      "element": "Electro",
+      "weaponType": "Claymore",
+      "role": "Shielder / ATK Buffer / Electro & Cryo RES Shred",
+      "path": "electro/danica.json"
     },
     {
       "id": "flins",
@@ -1108,6 +1135,15 @@
       "weaponType": "Sword",
       "role": "VV Shredder / Swirl Support",
       "path": "traveler/anemo/traveler_anemo.json"
+    },
+    {
+      "id": "traveler_cryo",
+      "name": "Traveler (Cryo)",
+      "rarity": 5,
+      "element": "Cryo",
+      "weaponType": "Sword",
+      "role": "On-Field Charged Attack & Burst DPS (Stellar)",
+      "path": "traveler/cryo/traveler_cryo.json"
     },
     {
       "id": "traveler_dendro",

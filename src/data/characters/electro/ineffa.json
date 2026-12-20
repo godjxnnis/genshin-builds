@@ -25,6 +25,21 @@
       "rank": 4,
       "name": "Prospector's Shovel (R5)",
       "note": "Best F2P craftable weapon"
+    },
+    {
+      "rank": 5,
+      "name": "Bloodsoaked Ruins",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Calamity Queller",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Sacrificer's Staff",
+      "note": "Prydwen ranking #8 (R1)"
     }
   ],
   "artifacts": {
@@ -98,6 +113,36 @@
         "Kazuha"
       ],
       "note": "Provides shielding, off-field DMG, and Lunar-Charged reactions."
+    },
+    {
+      "name": "Flins Premium (Ineffa -> Fischl Variant)",
+      "members": [
+        "Flins",
+        "Fischl",
+        "Columbina",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Ineffa guide."
+    },
+    {
+      "name": "Ineffa Overvape",
+      "members": [
+        "Arlecchino",
+        "Ineffa",
+        "Yelan",
+        "Bennett"
+      ],
+      "note": "Team from Prydwen's Ineffa guide."
+    },
+    {
+      "name": "Ineffa Hyperbloom",
+      "members": [
+        "Neuvillette",
+        "Ineffa",
+        "Furina",
+        "Lauma"
+      ],
+      "note": "Team from Prydwen's Ineffa guide."
     }
   ]
 }

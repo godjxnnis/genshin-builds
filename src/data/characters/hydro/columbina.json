@@ -25,6 +25,36 @@
       "rank": 4,
       "name": "Prototype Amber (R5)",
       "note": "Best F2P option (HP%, healing and energy)"
+    },
+    {
+      "rank": 5,
+      "name": "Favonius Codex",
+      "note": "Prydwen ranking #3 (R5)"
+    },
+    {
+      "rank": 6,
+      "name": "Reliquary of Truth",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Surf's Up",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "The Widsith",
+      "note": "Prydwen ranking #8 (R5)"
+    },
+    {
+      "rank": 9,
+      "name": "Blackmarrow Lantern",
+      "note": "Prydwen ranking #9 (R5)"
+    },
+    {
+      "rank": 10,
+      "name": "Ash-Graven Drinking Horn",
+      "note": "Prydwen ranking #10 (R5)"
     }
   ],
   "artifacts": {
@@ -38,6 +68,26 @@
         "rank": 2,
         "pieces": "4x Golden Troupe",
         "note": "Very strong alternative for Skill DMG"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Silken Moon's Serenade",
+        "note": "Prydwen ranking #1"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Deepwood Memories",
+        "note": "Prydwen ranking #3"
+      },
+      {
+        "rank": 5,
+        "pieces": "4x Night of the Sky's Unveiling",
+        "note": "Prydwen ranking #4"
+      },
+      {
+        "rank": 6,
+        "pieces": "4x Gilded Dreams",
+        "note": "Prydwen ranking #5"
       }
     ],
     "mainStats": {
@@ -99,6 +149,76 @@
         "Sucrose"
       ],
       "note": "Strong off-field Hydro enabler for Lunar-Charged teams."
+    },
+    {
+      "name": "Nefer Premium",
+      "members": [
+        "Nefer",
+        "Lauma",
+        "Columbina",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Columbina guide."
+    },
+    {
+      "name": "Zibai Premium",
+      "members": [
+        "Zibai",
+        "Linnea",
+        "Columbina",
+        "Illuga"
+      ],
+      "note": "Team from Prydwen's Columbina guide."
+    },
+    {
+      "name": "Columbina Hypercarry",
+      "members": [
+        "Columbina",
+        "Lauma",
+        "Aino",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Columbina guide."
+    },
+    {
+      "name": "Columbina Hypercarry (Lauma -> Nahida Variant)",
+      "members": [
+        "Columbina",
+        "Nahida",
+        "Aino",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Columbina guide."
+    },
+    {
+      "name": "Columbina Hyper Premium",
+      "members": [
+        "Columbina",
+        "Lauma",
+        "Ineffa",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Columbina guide."
+    },
+    {
+      "name": "Neuvillette Bineffa Wheelchair",
+      "members": [
+        "Neuvillette",
+        "Columbina",
+        "Ineffa",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Columbina guide."
+    },
+    {
+      "name": "Hu Tao Bineffa Wheelchair",
+      "members": [
+        "Hu Tao",
+        "Columbina",
+        "Ineffa",
+        "Yelan"
+      ],
+      "note": "Team from Prydwen's Columbina guide."
     }
   ]
 }

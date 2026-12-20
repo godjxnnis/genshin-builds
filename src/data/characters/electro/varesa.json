@@ -25,6 +25,16 @@
       "rank": 4,
       "name": "Flowing Purity (R5)",
       "note": "Best F2P craftable weapon"
+    },
+    {
+      "rank": 5,
+      "name": "Lost Prayer to the Sacred Winds",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Crane's Echoing Call",
+      "note": "Prydwen ranking #4 (R1)"
     }
   ],
   "artifacts": {
@@ -96,6 +106,36 @@
         "Iansan"
       ],
       "note": "Maximizes Plunge multipliers and team buffs."
+    },
+    {
+      "name": "Varesa Durin Overload",
+      "members": [
+        "Varesa",
+        "Durin",
+        "Iansan",
+        "Chevreuse"
+      ],
+      "note": "Team from Prydwen's Varesa guide."
+    },
+    {
+      "name": "Varesa Bennett Overload",
+      "members": [
+        "Varesa",
+        "Bennett",
+        "Iansan",
+        "Chevreuse"
+      ],
+      "note": "Team from Prydwen's Varesa guide."
+    },
+    {
+      "name": "Varesa Furina Xilonen",
+      "members": [
+        "Varesa",
+        "Furina",
+        "Xilonen",
+        "Iansan"
+      ],
+      "note": "Team from Prydwen's Varesa guide."
     }
   ]
 }

@@ -34,6 +34,56 @@
       "rank": 4,
       "name": "Emberwell",
       "note": "Snezhnaya craftable alternative; best when team element requirements match its passive."
+    },
+    {
+      "rank": 5,
+      "name": "New Bough",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Primordial Jade Cutter",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Azurelight",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "Mistsplitter Reforged",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 9,
+      "name": "Light of Foliar Incision",
+      "note": "Prydwen ranking #7 (R1)"
+    },
+    {
+      "rank": 10,
+      "name": "Exaiphanes Blade",
+      "note": "Prydwen ranking #9 (R1)"
+    },
+    {
+      "rank": 11,
+      "name": "Silver Light",
+      "note": "Prydwen ranking #10 (R5)"
+    },
+    {
+      "rank": 12,
+      "name": "Aquila Favonia",
+      "note": "Prydwen ranking #12 (R1)"
+    },
+    {
+      "rank": 13,
+      "name": "Wolf-Fang",
+      "note": "Prydwen ranking #13 (R1)"
+    },
+    {
+      "rank": 14,
+      "name": "Blackcliff Longsword",
+      "note": "Prydwen ranking #14 (R5)"
     }
   ],
   "artifacts": {
@@ -121,6 +171,96 @@
         "Sucrose"
       ],
       "note": "Focuses on Cryo + Anemo Stellar Swirl damage and resistance shred."
+    },
+    {
+      "name": "Sandrone Premium 2 (Yaeless Variant)",
+      "members": [
+        "Sandrone",
+        "Alyosha",
+        "Odette",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Odette guide."
+    },
+    {
+      "name": "Mizuki Premium 7.1",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Traveler (Cryo)",
+        "Vodyanitsa",
+        "Odette"
+      ],
+      "note": "Team from Prydwen's Odette guide."
+    },
+    {
+      "name": "Mizuki Premium 7.1 (Vodyanitsa -> C6 Faruzan Variant)",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Traveler (Cryo)",
+        "Faruzan",
+        "Odette"
+      ],
+      "note": "Team from Prydwen's Odette guide."
+    },
+    {
+      "name": "Wriothesley Premium",
+      "members": [
+        "Wriothesley",
+        "Yae Miko",
+        "Odette",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Odette guide."
+    },
+    {
+      "name": "Wriothesley Premium (Foxless Variant)",
+      "members": [
+        "Wriothesley",
+        "Beidou",
+        "Odette",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Odette guide."
+    },
+    {
+      "name": "Cyno Premium",
+      "members": [
+        "Cyno",
+        "Yae Miko",
+        "Odette",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Odette guide."
+    },
+    {
+      "name": "Cyno Premium (Foxless Variant)",
+      "members": [
+        "Cyno",
+        "Nicole",
+        "Odette",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Odette guide."
+    },
+    {
+      "name": "Vesna Premium",
+      "members": [
+        "Vesna",
+        "Faruzan",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Odette guide."
+    },
+    {
+      "name": "Vesna Premium (C6 Faruzan -> Vodyanitsa Variant)",
+      "members": [
+        "Vesna",
+        "Vodyanitsa",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Odette guide."
     }
   ]
 }

@@ -33,6 +33,11 @@
         "rank": 2,
         "pieces": "4x Noblesse Oblige",
         "note": "Good support alternative"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Instructor",
+        "note": "Prydwen ranking #2"
       }
     ],
     "mainStats": {
@@ -75,6 +80,16 @@
         "Zhongli"
       ],
       "note": "Dedicated 4★-Support for Zibai and Lunar-Crystallize."
+    },
+    {
+      "name": "Zibai Premium",
+      "members": [
+        "Zibai",
+        "Linnea",
+        "Columbina",
+        "Illuga"
+      ],
+      "note": "Team from Prydwen's Illuga guide."
     }
   ]
 }

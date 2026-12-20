@@ -20,6 +20,11 @@
       "rank": 3,
       "name": "Oathsworn Eye (R5) / Thrilling Tales of Dragon Slayers (R5)",
       "note": "Best F2P/4★ choices depending on ER needs or hypercarry ATK buffing"
+    },
+    {
+      "rank": 4,
+      "name": "Favonius Codex",
+      "note": "Prydwen ranking #5 (R5)"
     }
   ],
   "artifacts": {
@@ -87,6 +92,46 @@
         "Xilonen"
       ],
       "note": "Buffs both Lohen and off-field Pyro damage while enabling Hexerei synergy and shielding."
+    },
+    {
+      "name": "Mavuika Premium Melt (Extreme)",
+      "members": [
+        "Mavuika",
+        "Citlali",
+        "Iansan",
+        "Bennett"
+      ],
+      "note": "Team from Prydwen's Nicole guide."
+    },
+    {
+      "name": "Arlecchino Overload",
+      "members": [
+        "Arlecchino",
+        "Chevreuse",
+        "Fischl",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Nicole guide."
+    },
+    {
+      "name": "Varka Premium Pyro",
+      "members": [
+        "Varka",
+        "Nicole",
+        "Durin",
+        "Prune"
+      ],
+      "note": "Team from Prydwen's Nicole guide."
+    },
+    {
+      "name": "Wriothesley Premium",
+      "members": [
+        "Wriothesley",
+        "Yae Miko",
+        "Odette",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Nicole guide."
     }
   ]
 }

@@ -25,6 +25,61 @@
       "rank": 4,
       "name": "Blackcliff Pole / Tamayuratei no Ohanashi",
       "note": "Best F2P options"
+    },
+    {
+      "rank": 5,
+      "name": "Beyond the Chrysalis",
+      "note": "Prydwen ranking #1 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Whitelake Frostfeather",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "New Bough",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "Primordial Jade Cutter",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 9,
+      "name": "Absolution",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 10,
+      "name": "Light of Foliar Incision",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 11,
+      "name": "Azurelight",
+      "note": "Prydwen ranking #7 (R1)"
+    },
+    {
+      "rank": 12,
+      "name": "Heretic's Molten Blade",
+      "note": "Prydwen ranking #8 (R1)"
+    },
+    {
+      "rank": 13,
+      "name": "Haran Geppaku Futsu",
+      "note": "Prydwen ranking #9 (R1)"
+    },
+    {
+      "rank": 14,
+      "name": "Emberwell",
+      "note": "Prydwen ranking #10 (R5)"
+    },
+    {
+      "rank": 15,
+      "name": "Silver Light",
+      "note": "Prydwen ranking #11 (R5)"
     }
   ],
   "artifacts": {
@@ -38,6 +93,16 @@
         "rank": 2,
         "pieces": "4x Marechaussee Hunter",
         "note": "Best in Slot in Furina teams"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Scarlet Proof",
+        "note": "Prydwen ranking #1"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Gilded Dreams",
+        "note": "Prydwen ranking #2"
       }
     ],
     "mainStats": {
@@ -86,6 +151,76 @@
         "Shenhe"
       ],
       "note": "Takes full advantage of Cryo/Hydro synergies."
+    },
+    {
+      "name": "Vesna Premium",
+      "members": [
+        "Vesna",
+        "Faruzan",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Vesna guide."
+    },
+    {
+      "name": "Vesna Premium (C6 Faruzan -> Vodyanitsa Variant)",
+      "members": [
+        "Vesna",
+        "Vodyanitsa",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Vesna guide."
+    },
+    {
+      "name": "Vesna Premium (Odette -> Diona Variant)",
+      "members": [
+        "Vesna",
+        "Faruzan",
+        "Diona",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Vesna guide."
+    },
+    {
+      "name": "Vesna Premium 2",
+      "members": [
+        "Vesna",
+        "Vodyanitsa",
+        "Odette",
+        "Faruzan"
+      ],
+      "note": "Team from Prydwen's Vesna guide."
+    },
+    {
+      "name": "Vesna Premium 2 (Vodyanitsa -> Qiqi Variant)",
+      "members": [
+        "Vesna",
+        "Qiqi",
+        "Odette",
+        "Faruzan"
+      ],
+      "note": "Team from Prydwen's Vesna guide."
+    },
+    {
+      "name": "Vesna Premium 2 (Vodyanitsa -> Diona Variant)",
+      "members": [
+        "Vesna",
+        "Diona",
+        "Odette",
+        "Faruzan"
+      ],
+      "note": "Team from Prydwen's Vesna guide."
+    },
+    {
+      "name": "Vesna Premium 2 (Vodyanitsa -> Nicole Variant)",
+      "members": [
+        "Vesna",
+        "Nicole",
+        "Odette",
+        "Faruzan"
+      ],
+      "note": "Team from Prydwen's Vesna guide."
     }
   ]
 }

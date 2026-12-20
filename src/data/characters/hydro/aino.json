@@ -1,0 +1,101 @@
+{
+  "id": "aino",
+  "name": "Aino",
+  "rarity": 4,
+  "element": "Hydro",
+  "weaponType": "Claymore",
+  "role": "Off-Field Hydro Applicator / Lunar Support",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Favonius Greatsword",
+      "note": "Prydwen ranking #1 (R1)"
+    },
+    {
+      "rank": 2,
+      "name": "Makhaira Aquamarine",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 3,
+      "name": "Flame-Forged Insight",
+      "note": "Prydwen ranking #3 (R5)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Silken Moon's Serenade",
+        "note": "Prydwen ranking #1"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Prydwen ranking #2"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Instructor",
+        "note": "Prydwen ranking #3"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Deepwood Memories",
+        "note": "Prydwen ranking #4"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "Energy Recharge"
+      ],
+      "goblet": [
+        "Anything",
+        "Elemental Mastery"
+      ],
+      "circlet": [
+        "Anything",
+        "CRIT Rate",
+        "Elemental Mastery"
+      ]
+    },
+    "substats": [
+      "ER",
+      "CRIT Rate",
+      "EM",
+      "ATK%"
+    ]
+  },
+  "teams": [
+    {
+      "name": "Zibai Premium (Columbina -> Aino Variant)",
+      "members": [
+        "Zibai",
+        "Linnea",
+        "Aino",
+        "Illuga"
+      ],
+      "note": "Team from Prydwen's Aino guide."
+    },
+    {
+      "name": "Nefer Premium (Columbina -> Aino Variant)",
+      "members": [
+        "Nefer",
+        "Lauma",
+        "Aino",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Aino guide."
+    },
+    {
+      "name": "Flins Premium (Columbina -> Aino Variant)",
+      "members": [
+        "Flins",
+        "Ineffa",
+        "Aino",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Aino guide."
+    }
+  ]
+}

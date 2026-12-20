@@ -20,6 +20,31 @@
       "rank": 3,
       "name": "Freedom-Sworn",
       "note": "Best 5★ support option"
+    },
+    {
+      "rank": 4,
+      "name": "Xiphos' Moonlight",
+      "note": "Prydwen ranking #3 (R5)"
+    },
+    {
+      "rank": 5,
+      "name": "Skyward Blade",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Fleuve Cendre Ferryman",
+      "note": "Prydwen ranking #5 (R5)"
+    },
+    {
+      "rank": 7,
+      "name": "Iron Sting",
+      "note": "Prydwen ranking #7 (R5)"
+    },
+    {
+      "rank": 8,
+      "name": "Emberwell",
+      "note": "Prydwen ranking #8 (R5)"
     }
   ],
   "artifacts": {
@@ -28,6 +53,21 @@
         "rank": 1,
         "pieces": "4x Viridescent Venerer",
         "note": "Undisputed Best in Slot"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Prydwen ranking #2"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Heart of the Furnace",
+        "note": "Prydwen ranking #3"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Scroll of the Hero of Cinder City",
+        "note": "Prydwen ranking #4"
       }
     ],
     "mainStats": {
@@ -70,6 +110,36 @@
         "Fischl"
       ],
       "note": "Combines VV RES shred and full-party healing in a single slot."
+    },
+    {
+      "name": "Jean Furina",
+      "members": [
+        "Neuvillette",
+        "Furina",
+        "Jean",
+        "Xilonen"
+      ],
+      "note": "Team from Prydwen's Jean guide."
+    },
+    {
+      "name": "Jean Xiao",
+      "members": [
+        "Xiao",
+        "Furina",
+        "Jean",
+        "Faruzan"
+      ],
+      "note": "Team from Prydwen's Jean guide."
+    },
+    {
+      "name": "Jean Vesna",
+      "members": [
+        "Vesna",
+        "Traveler (Cryo)",
+        "Jean",
+        "Odette"
+      ],
+      "note": "Team from Prydwen's Jean guide."
     }
   ]
 }

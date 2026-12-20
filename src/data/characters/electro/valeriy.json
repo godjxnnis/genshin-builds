@@ -20,6 +20,11 @@
       "rank": 3,
       "name": "Summit Shaper",
       "note": "Best 5★ option for high ATK and shield strength"
+    },
+    {
+      "rank": 4,
+      "name": "Sapwood Blade",
+      "note": "Prydwen ranking #3 (R5)"
     }
   ],
   "artifacts": {
@@ -33,6 +38,11 @@
         "rank": 2,
         "pieces": "2x ATK% + 2x ATK%",
         "note": "Easiest way to maximize his ATK-based quill buffs"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Instructor",
+        "note": "Prydwen ranking #2"
       }
     ],
     "mainStats": {
@@ -79,6 +89,26 @@
         "Yae Miko"
       ],
       "note": "Provides shielding, energy, and dedicated Stellar-Conduct buffs (especially strong at C2/C6)."
+    },
+    {
+      "name": "Cyno (Valeriy C6)",
+      "members": [
+        "Cyno",
+        "Yae Miko",
+        "Odette",
+        "Valeriy"
+      ],
+      "note": "Team from Prydwen's Valeriy guide."
+    },
+    {
+      "name": "Nefer (Valeriy C2)",
+      "members": [
+        "Nefer",
+        "Lauma",
+        "Columbina",
+        "Valeriy"
+      ],
+      "note": "Team from Prydwen's Valeriy guide."
     }
   ]
 }

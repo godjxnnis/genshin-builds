@@ -1,0 +1,305 @@
+{
+  "id": "anastasya",
+  "name": "Anastasya",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Bow",
+  "role": "Stellar DPS (On- or Off-Field) / Team Buffer",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Silverdawn",
+      "note": "Prydwen ranking #1 (R1)"
+    },
+    {
+      "rank": 2,
+      "name": "Jade Vista",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 3,
+      "name": "Skyward Harp",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 4,
+      "name": "The First Great Magic",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 5,
+      "name": "Thundering Pulse",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "The Daybreak Chronicles",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Polar Star",
+      "note": "Prydwen ranking #7 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "Aqua Simulacra",
+      "note": "Prydwen ranking #8 (R1)"
+    },
+    {
+      "rank": 9,
+      "name": "Astral Vulture's Crimson Plumage",
+      "note": "Prydwen ranking #9 (R1)"
+    },
+    {
+      "rank": 10,
+      "name": "Amos' Bow",
+      "note": "Prydwen ranking #10 (R1)"
+    },
+    {
+      "rank": 11,
+      "name": "King's Squire",
+      "note": "Prydwen ranking #11 (R5)"
+    },
+    {
+      "rank": 12,
+      "name": "Chain Breaker",
+      "note": "Prydwen ranking #12 (R5)"
+    },
+    {
+      "rank": 13,
+      "name": "Rust",
+      "note": "Prydwen ranking #13 (R5)"
+    },
+    {
+      "rank": 14,
+      "name": "Hamayumi",
+      "note": "Prydwen ranking #14 (R5)"
+    },
+    {
+      "rank": 15,
+      "name": "Slingshot",
+      "note": "Prydwen ranking #15 (R5)"
+    },
+    {
+      "rank": 16,
+      "name": "Breezeborne Refrain",
+      "note": "Prydwen ranking #16 (R1)"
+    },
+    {
+      "rank": 17,
+      "name": "The Viridescent Hunt",
+      "note": "Prydwen ranking #17 (R1)"
+    },
+    {
+      "rank": 18,
+      "name": "Song of Stillness",
+      "note": "Prydwen ranking #18 (R5)"
+    },
+    {
+      "rank": 19,
+      "name": "Elegy for the End",
+      "note": "Prydwen ranking #19 (R1)"
+    },
+    {
+      "rank": 20,
+      "name": "Rainbow Serpent's Rain Bow",
+      "note": "Prydwen ranking #20 (R5)"
+    },
+    {
+      "rank": 21,
+      "name": "Favonius Warbow",
+      "note": "Prydwen ranking #21 (R5)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Epochal Advent",
+        "note": "Prydwen ranking #1"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Disenchantment in Deep Shadow",
+        "note": "Prydwen ranking #2"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Heart of the Furnace",
+        "note": "Prydwen ranking #3"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Prydwen ranking #4"
+      },
+      {
+        "rank": 5,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Prydwen ranking #5"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "ATK%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "ER",
+      "CRIT Rate",
+      "CRIT DMG",
+      "ATK%",
+      "EM"
+    ]
+  },
+  "teams": [
+    {
+      "name": "Anastasya DPS (Premium)",
+      "members": [
+        "Anastasya",
+        "Yae Miko",
+        "Odette",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Anastasya guide."
+    },
+    {
+      "name": "Anastasya DPS (Danica + Alyosha C6)",
+      "members": [
+        "Anastasya",
+        "Alyosha",
+        "Odette",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Anastasya guide."
+    },
+    {
+      "name": "Anastasya DPS (Yae + Alyosha C6)",
+      "members": [
+        "Anastasya",
+        "Yae Miko",
+        "Odette",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Anastasya guide."
+    },
+    {
+      "name": "Anastasya DPS (Qiqi)",
+      "members": [
+        "Anastasya",
+        "Yae Miko",
+        "Qiqi",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Anastasya guide."
+    },
+    {
+      "name": "Sandrone DPS (Yae + Anastasya)",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Anastasya",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Anastasya guide."
+    },
+    {
+      "name": "Sandrone DPS (Yae + Odette)",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Odette",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Anastasya guide."
+    },
+    {
+      "name": "Sandrone DPS (Triple Cryo)",
+      "members": [
+        "Sandrone",
+        "Odette",
+        "Anastasya",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Anastasya guide."
+    },
+    {
+      "name": "Mitya DPS (Double Cryo)",
+      "members": [
+        "Mitya",
+        "Odette",
+        "Anastasya",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Anastasya guide."
+    },
+    {
+      "name": "Mitya DPS (Yae + Odette)",
+      "members": [
+        "Mitya",
+        "Yae Miko",
+        "Odette",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Anastasya guide."
+    },
+    {
+      "name": "Mitya DPS (Yae + Anastasya)",
+      "members": [
+        "Mitya",
+        "Yae Miko",
+        "Anastasya",
+        "Danica"
+      ],
+      "note": "Team from Prydwen's Anastasya guide."
+    },
+    {
+      "name": "Vesna DPS (Anastasya)",
+      "members": [
+        "Vesna",
+        "Vodyanitsa",
+        "Odette",
+        "Anastasya"
+      ],
+      "note": "Team from Prydwen's Anastasya guide."
+    },
+    {
+      "name": "Vesna DPS (Cryo Traveler)",
+      "members": [
+        "Vesna",
+        "Vodyanitsa",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Anastasya guide."
+    },
+    {
+      "name": "Mizuki DPS (Anastasya)",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Anastasya",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Anastasya guide."
+    },
+    {
+      "name": "Mizuki DPS (Faruzan)",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Faruzan",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Anastasya guide."
+    }
+  ]
+}

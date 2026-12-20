@@ -34,6 +34,21 @@
       "rank": 4,
       "name": "Blade of Atonement (R5) / Tidal Shadow (R5)",
       "note": "Strong craftable Claymore alternatives when supported properly by the team."
+    },
+    {
+      "rank": 5,
+      "name": "Forged by the Golden Melody",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Mailed Flower",
+      "note": "Prydwen ranking #8 (R5)"
+    },
+    {
+      "rank": 7,
+      "name": "Blackcliff Slasher",
+      "note": "Prydwen ranking #9 (R5)"
     }
   ],
   "artifacts": {
@@ -52,6 +67,11 @@
         "rank": 3,
         "pieces": "4x Gilded Dreams / 2pc + 2pc ATK% & EM",
         "note": "Solid transitional options while farming her best 4-piece set."
+      },
+      {
+        "rank": 4,
+        "pieces": "4x A Day Carved From Rising Winds",
+        "note": "Prydwen ranking #3"
       }
     ],
     "mainStats": {
@@ -112,6 +132,36 @@
         "Diona"
       ],
       "note": "Practical option using established 4★ characters for Electro application and shield/healing sustain."
+    },
+    {
+      "name": "Sandrone Premium (Escoffier)",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Odette",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Sandrone guide."
+    },
+    {
+      "name": "Sandrone Premium Variant (Odette -> Qiqi)",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Qiqi",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Sandrone guide."
+    },
+    {
+      "name": "Sandrone Stellar Swirl (Sucrose)",
+      "members": [
+        "Sandrone",
+        "Traveler (Cryo)",
+        "Odette",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Sandrone guide."
     }
   ]
 }

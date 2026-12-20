@@ -25,6 +25,26 @@
       "rank": 4,
       "name": "Missive Windspear (R5) / Tamayuratei no Ohanashi (R5)",
       "note": "Best F2P options"
+    },
+    {
+      "rank": 5,
+      "name": "Fractured Halo",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Sacrificer's Staff",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Primordial Jade Winged-Spear",
+      "note": "Prydwen ranking #7 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "Blackcliff Pole",
+      "note": "Prydwen ranking #8 (R1)"
     }
   ],
   "artifacts": {
@@ -86,6 +106,56 @@
         "Bennett"
       ],
       "note": "Provides massive off-field Dendro DMG without relying on enemy waves."
+    },
+    {
+      "name": "Kinich Burning",
+      "members": [
+        "Kinich",
+        "Emilie",
+        "Durin",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Emilie guide."
+    },
+    {
+      "name": "Arlecchino Burning",
+      "members": [
+        "Arlecchino",
+        "Emilie",
+        "Durin",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Emilie guide."
+    },
+    {
+      "name": "Lohen Burnmelt",
+      "members": [
+        "Lohen",
+        "Emilie",
+        "Durin",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Emilie guide."
+    },
+    {
+      "name": "Ganyu Burnmelt",
+      "members": [
+        "Ganyu",
+        "Emilie",
+        "Durin",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Emilie guide."
+    },
+    {
+      "name": "Clorinde Quickburn",
+      "members": [
+        "Clorinde",
+        "Emilie",
+        "Fischl",
+        "Durin"
+      ],
+      "note": "Team from Prydwen's Emilie guide."
     }
   ]
 }

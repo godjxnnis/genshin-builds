@@ -25,6 +25,51 @@
       "rank": 4,
       "name": "Oathsworn Eye (R5)",
       "note": "Good F2P event weapon (ATK% + ER)"
+    },
+    {
+      "rank": 5,
+      "name": "Reliquary of Truth",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Vivid Notions",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Cashflow Supervision",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "Echoes of the Heart",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 9,
+      "name": "Lost Prayer to the Sacred Winds",
+      "note": "Prydwen ranking #7 (R1)"
+    },
+    {
+      "rank": 10,
+      "name": "Clash of Kings",
+      "note": "Prydwen ranking #9 (R1)"
+    },
+    {
+      "rank": 11,
+      "name": "Wandering Evenstar",
+      "note": "Prydwen ranking #11 (R1)"
+    },
+    {
+      "rank": 12,
+      "name": "Sacrificial Jade",
+      "note": "Prydwen ranking #12 (R1)"
+    },
+    {
+      "rank": 13,
+      "name": "Blackcliff Agate",
+      "note": "Prydwen ranking #13 (R1)"
     }
   ],
   "artifacts": {
@@ -38,6 +83,16 @@
         "rank": 2,
         "pieces": "4x Gilded Dreams",
         "note": "Best in Slot as On-Field Aggravate Driver"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Disenchantment in Deep Shadow",
+        "note": "Prydwen ranking #1"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Heart of the Furnace",
+        "note": "Prydwen ranking #3"
       }
     ],
     "mainStats": {
@@ -102,6 +157,76 @@
         "Kazuha"
       ],
       "note": "Extreme single-target and multi-target DMG."
+    },
+    {
+      "name": "Sandrone Premium 2",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Odette",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Yae Miko guide."
+    },
+    {
+      "name": "Sandrone Premium 2 (Yaeless Variant)",
+      "members": [
+        "Sandrone",
+        "Alyosha",
+        "Odette",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Yae Miko guide."
+    },
+    {
+      "name": "Sandrone Premium 2 (Odette -> Escoffier Variant)",
+      "members": [
+        "Sandrone",
+        "Yae Miko",
+        "Escoffier",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Yae Miko guide."
+    },
+    {
+      "name": "Wriothesley Premium",
+      "members": [
+        "Wriothesley",
+        "Yae Miko",
+        "Odette",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Yae Miko guide."
+    },
+    {
+      "name": "Wriothesley Premium (Foxless Variant)",
+      "members": [
+        "Wriothesley",
+        "Beidou",
+        "Odette",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Yae Miko guide."
+    },
+    {
+      "name": "Cyno Premium",
+      "members": [
+        "Cyno",
+        "Yae Miko",
+        "Odette",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Yae Miko guide."
+    },
+    {
+      "name": "Cyno Premium (Foxless Variant)",
+      "members": [
+        "Cyno",
+        "Nicole",
+        "Odette",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Yae Miko guide."
     }
   ]
 }

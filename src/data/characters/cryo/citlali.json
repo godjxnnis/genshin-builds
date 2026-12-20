@@ -25,6 +25,16 @@
       "rank": 4,
       "name": "Sacrificial Fragments (R5)",
       "note": "Best 4★ EM option for stronger shields"
+    },
+    {
+      "rank": 5,
+      "name": "Favonius Codex",
+      "note": "Prydwen ranking #4 (R5)"
+    },
+    {
+      "rank": 6,
+      "name": "Wandering Evenstar",
+      "note": "Prydwen ranking #5 (R5)"
     }
   ],
   "artifacts": {
@@ -38,6 +48,16 @@
         "rank": 2,
         "pieces": "4x Tenacity of the Millelith",
         "note": "Only if another Natlan support already holds Cinder City"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Instructor",
+        "note": "Prydwen ranking #2"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Noblesse Oblige",
+        "note": "Prydwen ranking #3"
       }
     ],
     "mainStats": {
@@ -88,6 +108,36 @@
         "Kazuha"
       ],
       "note": "Enables consistent Melt hits with built-in shielding."
+    },
+    {
+      "name": "Mavuika Premium Melt (Extreme)",
+      "members": [
+        "Mavuika",
+        "Citlali",
+        "Iansan",
+        "Bennett"
+      ],
+      "note": "Team from Prydwen's Citlali guide."
+    },
+    {
+      "name": "Mavuika Hexerei Vape (Extreme)",
+      "members": [
+        "Mavuika",
+        "Mona",
+        "Iansan",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Citlali guide."
+    },
+    {
+      "name": "Skirk Premium 7.0",
+      "members": [
+        "Skirk",
+        "Escoffier",
+        "Furina",
+        "Citlali"
+      ],
+      "note": "Team from Prydwen's Citlali guide."
     }
   ]
 }

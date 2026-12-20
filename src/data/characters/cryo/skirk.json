@@ -25,6 +25,21 @@
       "rank": 4,
       "name": "Finale of the Deep (R5) / Calamity of Eshu (R5)",
       "note": "Best F2P options (Calamity with a shield)"
+    },
+    {
+      "rank": 5,
+      "name": "Primordial Jade Cutter",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Absolution",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Harbinger of Dawn",
+      "note": "Prydwen ranking #7 (R5)"
     }
   ],
   "artifacts": {
@@ -96,6 +111,56 @@
         "Yelan"
       ],
       "note": "Supports shield-synergistic weapons and interruption resistance."
+    },
+    {
+      "name": "Skirk Premium 7.1",
+      "members": [
+        "Skirk",
+        "Vodyanitsa",
+        "Furina",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Skirk guide."
+    },
+    {
+      "name": "Skirk Premium 7.1 (Escoffier -> Shenhe)",
+      "members": [
+        "Skirk",
+        "Vodyanitsa",
+        "Furina",
+        "Shenhe"
+      ],
+      "note": "Team from Prydwen's Skirk guide."
+    },
+    {
+      "name": "Skirk Premium 7.0",
+      "members": [
+        "Skirk",
+        "Escoffier",
+        "Furina",
+        "Citlali"
+      ],
+      "note": "Team from Prydwen's Skirk guide."
+    },
+    {
+      "name": "Skirk Premium (Escoffier -> Charlotte Variant)",
+      "members": [
+        "Skirk",
+        "Charlotte",
+        "Furina",
+        "Citlali"
+      ],
+      "note": "Team from Prydwen's Skirk guide."
+    },
+    {
+      "name": "Skirk Furina Budget",
+      "members": [
+        "Skirk",
+        "Charlotte",
+        "Furina",
+        "Layla"
+      ],
+      "note": "Team from Prydwen's Skirk guide."
     }
   ]
 }

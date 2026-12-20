@@ -25,6 +25,41 @@
       "rank": 4,
       "name": "White Tassel (R5)",
       "note": "Best F2P option"
+    },
+    {
+      "rank": 5,
+      "name": "Staff of the Scarlet Sands",
+      "note": "Prydwen ranking #1 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Staff of Homa",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Ballad of the Fjords",
+      "note": "Prydwen ranking #6 (R5)"
+    },
+    {
+      "rank": 8,
+      "name": "Missive Windspear",
+      "note": "Prydwen ranking #7 (R5)"
+    },
+    {
+      "rank": 9,
+      "name": "Sacrificer's Staff",
+      "note": "Prydwen ranking #9 (R5)"
+    },
+    {
+      "rank": 10,
+      "name": "Fractured Halo",
+      "note": "Prydwen ranking #10 (R1)"
+    },
+    {
+      "rank": 11,
+      "name": "Lumidouce Elegy",
+      "note": "Prydwen ranking #11 (R1)"
     }
   ],
   "artifacts": {
@@ -102,6 +137,16 @@
         "Bennett"
       ],
       "note": "Very F2P-friendly and extremely stable without a Vaporize setup."
+    },
+    {
+      "name": "Arlecchino Overload",
+      "members": [
+        "Arlecchino",
+        "Chevreuse",
+        "Fischl",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Arlecchino guide."
     }
   ]
 }

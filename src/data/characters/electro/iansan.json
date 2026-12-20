@@ -20,6 +20,11 @@
       "rank": 3,
       "name": "Tamayuratei no Ohanashi (R5) / Missive Windspear (R5)",
       "note": "Best F2P ATK% options"
+    },
+    {
+      "rank": 4,
+      "name": "Moonpiercer",
+      "note": "Prydwen ranking #4 (R5)"
     }
   ],
   "artifacts": {
@@ -74,6 +79,16 @@
         "Mavuika"
       ],
       "note": "Works seamlessly with mobile carries like Varesa, Kinich, or Xiao."
+    },
+    {
+      "name": "Mavuika Premium Melt (Extreme)",
+      "members": [
+        "Mavuika",
+        "Citlali",
+        "Iansan",
+        "Bennett"
+      ],
+      "note": "Team from Prydwen's Iansan guide."
     }
   ]
 }

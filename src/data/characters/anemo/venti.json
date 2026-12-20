@@ -20,6 +20,66 @@
       "rank": 3,
       "name": "Favonius Warbow",
       "note": "For additional team energy support"
+    },
+    {
+      "rank": 4,
+      "name": "The Daybreak Chronicles",
+      "note": "Prydwen ranking #1 (R1)"
+    },
+    {
+      "rank": 5,
+      "name": "Polar Star",
+      "note": "Prydwen ranking #2 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Thundering Pulse",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Hunter's Path",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "Skyward Harp",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 9,
+      "name": "Astral Vulture's Crimson Plumage",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 10,
+      "name": "Jade Vista",
+      "note": "Prydwen ranking #7 (R1)"
+    },
+    {
+      "rank": 11,
+      "name": "Amos' Bow",
+      "note": "Prydwen ranking #8 (R1)"
+    },
+    {
+      "rank": 12,
+      "name": "Rust",
+      "note": "Prydwen ranking #9 (R5)"
+    },
+    {
+      "rank": 13,
+      "name": "The Viridescent Hunt",
+      "note": "Prydwen ranking #10 (R1)"
+    },
+    {
+      "rank": 14,
+      "name": "Blackcliff Warbow",
+      "note": "Prydwen ranking #11 (R5)"
+    },
+    {
+      "rank": 15,
+      "name": "Hamayumi",
+      "note": "Prydwen ranking #12 (R5)"
     }
   ],
   "artifacts": {
@@ -28,6 +88,16 @@
         "rank": 1,
         "pieces": "4x Viridescent Venerer",
         "note": "Undisputed Best in Slot"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x A Day Carved From Rising Winds",
+        "note": "Prydwen ranking #1"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Desert Pavilion Chronicle",
+        "note": "Prydwen ranking #2"
       }
     ],
     "mainStats": {
@@ -74,6 +144,46 @@
         "Diona"
       ],
       "note": "Especially strong in chambers with groupings of light or medium enemies."
+    },
+    {
+      "name": "Venti Hypercarry (Faruzan)",
+      "members": [
+        "Venti",
+        "Faruzan",
+        "Nicole",
+        "Durin"
+      ],
+      "note": "Team from Prydwen's Venti guide."
+    },
+    {
+      "name": "Venti Hypercarry (Prune)",
+      "members": [
+        "Venti",
+        "Prune",
+        "Nicole",
+        "Durin"
+      ],
+      "note": "Team from Prydwen's Venti guide."
+    },
+    {
+      "name": "Venti Hypercarry (Nicole -> Bennett Variant)",
+      "members": [
+        "Venti",
+        "Faruzan",
+        "Bennett",
+        "Durin"
+      ],
+      "note": "Team from Prydwen's Venti guide."
+    },
+    {
+      "name": "Varka Budget Pyro",
+      "members": [
+        "Varka",
+        "Bennett",
+        "Durin",
+        "Venti"
+      ],
+      "note": "Team from Prydwen's Venti guide."
     }
   ]
 }

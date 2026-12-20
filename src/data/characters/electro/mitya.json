@@ -20,6 +20,71 @@
       "rank": 3,
       "name": "Wandering Evenstar (R5) / Dawning Frost (R5)",
       "note": "Best 4★ options (Evenstar for support, Dawning Frost for DPS)"
+    },
+    {
+      "rank": 4,
+      "name": "Winter's Heavy Heart",
+      "note": "Prydwen ranking #3 (R1)"
+    },
+    {
+      "rank": 5,
+      "name": "Reliquary of Truth",
+      "note": "Prydwen ranking #4 (R1)"
+    },
+    {
+      "rank": 6,
+      "name": "Sunny Morning Sleep-In",
+      "note": "Prydwen ranking #5 (R1)"
+    },
+    {
+      "rank": 7,
+      "name": "Clash of Kings",
+      "note": "Prydwen ranking #6 (R1)"
+    },
+    {
+      "rank": 8,
+      "name": "Starcaller's Watch",
+      "note": "Prydwen ranking #7 (R1)"
+    },
+    {
+      "rank": 9,
+      "name": "Sacrificial Jade",
+      "note": "Prydwen ranking #9 (R1)"
+    },
+    {
+      "rank": 10,
+      "name": "The Widsith",
+      "note": "Prydwen ranking #11 (R5)"
+    },
+    {
+      "rank": 11,
+      "name": "Etherlight Spindlelute",
+      "note": "Prydwen ranking #12 (R5)"
+    },
+    {
+      "rank": 12,
+      "name": "Kagura's Verity",
+      "note": "Prydwen ranking #13 (R1)"
+    },
+    {
+      "rank": 13,
+      "name": "Sacrificial Fragments",
+      "note": "Prydwen ranking #14 (R1)"
+    },
+    {
+      "rank": 14,
+      "name": "Magic Guide",
+      "note": "Prydwen ranking #15 (R5)"
+    },
+    {
+      "rank": 15,
+      "name": "Tome of the Eternal Flow",
+      "note": "Prydwen ranking #16 (R1)"
+    },
+    {
+      "rank": 16,
+      "name": "Thrilling Tales of Dragon Slayers",
+      "note": "Prydwen ranking #17 (R5)"
     }
   ],
   "artifacts": {
@@ -33,6 +98,16 @@
         "rank": 2,
         "pieces": "2x EM + 2x EM / 4x Disenchantment in Deep Shadow",
         "note": "Strong alternatives for personal Stellar-Conduct DMG"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Heart of the Furnace",
+        "note": "Prydwen ranking #3"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Prydwen ranking #4"
       }
     ],
     "mainStats": {
@@ -83,6 +158,96 @@
         "Valeriy"
       ],
       "note": "Core Electro Stellar-Conduct team with strong EM and reaction buffs."
+    },
+    {
+      "name": "Mitya Premium (Yae -> Sucrose Variant)",
+      "members": [
+        "Mitya",
+        "Sucrose",
+        "Odette",
+        "Valeriy"
+      ],
+      "note": "Team from Prydwen's Mitya guide."
+    },
+    {
+      "name": "Mitya Premium (Odette -> Qiqi Variant)",
+      "members": [
+        "Mitya",
+        "Yae Miko",
+        "Qiqi",
+        "Valeriy"
+      ],
+      "note": "Team from Prydwen's Mitya guide."
+    },
+    {
+      "name": "Wriothesley (Yae + Mitya)",
+      "members": [
+        "Wriothesley",
+        "Mitya",
+        "Odette",
+        "Yae Miko"
+      ],
+      "note": "Team from Prydwen's Mitya guide."
+    },
+    {
+      "name": "Wriothesley (Yae + Mitya, Odetteless)",
+      "members": [
+        "Wriothesley",
+        "Mitya",
+        "Escoffier",
+        "Yae Miko"
+      ],
+      "note": "Team from Prydwen's Mitya guide."
+    },
+    {
+      "name": "Wriothesley (Nicole + Mitya)",
+      "members": [
+        "Wriothesley",
+        "Mitya",
+        "Odette",
+        "Nicole"
+      ],
+      "note": "Team from Prydwen's Mitya guide."
+    },
+    {
+      "name": "Cyno (Alyosha + Mitya)",
+      "members": [
+        "Cyno",
+        "Mitya",
+        "Odette",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Mitya guide."
+    },
+    {
+      "name": "Cyno (Yae + Mitya, Odetteless)",
+      "members": [
+        "Cyno",
+        "Mitya",
+        "Qiqi",
+        "Yae Miko"
+      ],
+      "note": "Team from Prydwen's Mitya guide."
+    },
+    {
+      "name": "Sandrone (Alyosha + Mitya)",
+      "members": [
+        "Sandrone",
+        "Mitya",
+        "Odette",
+        "Alyosha"
+      ],
+      "note": "Team from Prydwen's Mitya guide."
+    },
+    {
+      "name": "Sandrone (Yae + Mitya, Odetteless)",
+      "members": [
+        "Sandrone",
+        "Mitya",
+        "Yae Miko",
+        "Escoffier"
+      ],
+      "note": "Team from Prydwen's Mitya guide."
     }
   ]
 }

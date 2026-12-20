@@ -1,0 +1,94 @@
+{
+  "id": "traveler_cryo",
+  "name": "Traveler (Cryo)",
+  "rarity": 5,
+  "element": "Cryo",
+  "weaponType": "Sword",
+  "role": "On-Field Charged Attack & Burst DPS (Stellar)",
+  "weapons": [
+    {
+      "rank": 1,
+      "name": "Exaiphanes Blade",
+      "note": "Prydwen ranking #1 (R1)"
+    }
+  ],
+  "artifacts": {
+    "sets": [
+      {
+        "rank": 1,
+        "pieces": "4x Disenchantment in Deep Shadow",
+        "note": "Prydwen ranking #1"
+      },
+      {
+        "rank": 2,
+        "pieces": "4x Heart of the Furnace",
+        "note": "Prydwen ranking #2"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Tenacity of the Millelith",
+        "note": "Prydwen ranking #3"
+      }
+    ],
+    "mainStats": {
+      "sands": [
+        "ATK%"
+      ],
+      "goblet": [
+        "ATK%"
+      ],
+      "circlet": [
+        "CRIT Rate",
+        "CRIT DMG"
+      ]
+    },
+    "substats": [
+      "CRIT Rate",
+      "CRIT DMG",
+      "ATK%",
+      "EM"
+    ]
+  },
+  "teams": [
+    {
+      "name": "Cryo MC Main Carry",
+      "members": [
+        "Traveler (Cryo)",
+        "Yae Miko",
+        "Odette",
+        "Qiqi"
+      ],
+      "note": "Team from Prydwen's Traveler (Cryo) guide."
+    },
+    {
+      "name": "Mizuki Premium 7.0",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Faruzan",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Traveler (Cryo) guide."
+    },
+    {
+      "name": "Mizuki Premium 7.0 (CMC -> Qiqi Variant)",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Faruzan",
+        "Odette",
+        "Qiqi"
+      ],
+      "note": "Team from Prydwen's Traveler (Cryo) guide."
+    },
+    {
+      "name": "Vesna Premium",
+      "members": [
+        "Vesna",
+        "Faruzan",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Traveler (Cryo) guide."
+    }
+  ]
+}

@@ -15,6 +15,11 @@
       "rank": 2,
       "name": "Elegy for the End",
       "note": "Best 5★ option (at C6+ with enough ER)"
+    },
+    {
+      "rank": 3,
+      "name": "Breezeborne Refrain",
+      "note": "Prydwen ranking #1 (R1)"
     }
   ],
   "artifacts": {
@@ -28,6 +33,11 @@
         "rank": 2,
         "pieces": "4x Noblesse Oblige / 2pc Emblem + 2pc Exile",
         "note": "Before C6 for maximum Energy Recharge"
+      },
+      {
+        "rank": 3,
+        "pieces": "4x Viridescent Venerer",
+        "note": "Prydwen ranking #2"
       }
     ],
     "mainStats": {
@@ -68,6 +78,56 @@
         "Xianyun"
       ],
       "note": "Essential support for Xiao, Wanderer, Varka, and Heizou."
+    },
+    {
+      "name": "Vesna Premium",
+      "members": [
+        "Vesna",
+        "Faruzan",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Faruzan guide."
+    },
+    {
+      "name": "Vesna Premium (Odette -> Diona Variant)",
+      "members": [
+        "Vesna",
+        "Faruzan",
+        "Diona",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Faruzan guide."
+    },
+    {
+      "name": "Vesna Premium (C6 Faruzan -> Vodyanitsa Variant)",
+      "members": [
+        "Vesna",
+        "Vodyanitsa",
+        "Odette",
+        "Traveler (Cryo)"
+      ],
+      "note": "Team from Prydwen's Faruzan guide."
+    },
+    {
+      "name": "Mizuki Premium 7.1 (Vodyanitsa -> C6 Faruzan Variant)",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Traveler (Cryo)",
+        "Faruzan",
+        "Odette"
+      ],
+      "note": "Team from Prydwen's Faruzan guide."
+    },
+    {
+      "name": "Mizuki Premium 7.1",
+      "members": [
+        "Yumemizuki Mizuki",
+        "Traveler (Cryo)",
+        "Vodyanitsa",
+        "Odette"
+      ],
+      "note": "Team from Prydwen's Faruzan guide."
     }
   ]
 }

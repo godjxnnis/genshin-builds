@@ -43,6 +43,11 @@
         "rank": 3,
         "pieces": "4x Emblem of Severed Fate",
         "note": "For Sub-DPS / Burst nuke"
+      },
+      {
+        "rank": 4,
+        "pieces": "4x Celestial Gift",
+        "note": "Prydwen ranking #1"
       }
     ],
     "mainStats": {
@@ -85,6 +90,36 @@
         "Diona"
       ],
       "note": "Classic Freeze team that extends Mona's Omen duration."
+    },
+    {
+      "name": "Mavuika Premium Melt (Extreme)",
+      "members": [
+        "Mavuika",
+        "Citlali",
+        "Iansan",
+        "Bennett"
+      ],
+      "note": "Team from Prydwen's Mona guide."
+    },
+    {
+      "name": "Mavuika Hexerei Vape (Extreme)",
+      "members": [
+        "Mavuika",
+        "Mona",
+        "Iansan",
+        "Sucrose"
+      ],
+      "note": "Team from Prydwen's Mona guide."
+    },
+    {
+      "name": "Varka Hydro",
+      "members": [
+        "Varka",
+        "Xingqiu",
+        "Mona",
+        "Prune"
+      ],
+      "note": "Team from Prydwen's Mona guide."
     }
   ]
 }
