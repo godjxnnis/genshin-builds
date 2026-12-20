@@ -101,3 +101,12 @@ test('buildTeamPool drops unresolved', () => {
   );
   assert.deepEqual(pool, []);
 });
+
+test('findAlternative prefers same element over shared roles', () => {
+  const local = new Map(chars);
+  local.set('elec', { slug: 'elec', name: 'Elec', element: 'Electro', role: 'On-Field Main DPS' });
+  local.set('generic', { slug: 'generic', name: 'Generic', element: 'Hydro', role: 'Off-Field Sub-DPS / Buffer' });
+  const missing: CharInfo = { slug: 'ineffa', name: 'Ineffa', element: 'Electro', role: 'Off-Field Sub-DPS / Buffer' };
+  const team = t('Taser', ['dps', 'heal', 'vv', 'ineffa']);
+  assert.equal(findAlternative(missing, team, new Set(['dps', 'heal', 'vv', 'elec', 'generic']), local)?.slug, 'elec');
+});

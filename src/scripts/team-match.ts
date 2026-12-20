@@ -39,7 +39,8 @@ export function findAlternative(
     const char = chars.get(slug);
     if (!char) continue;
     const shared = [...roleBuckets(char.role)].filter((b) => wanted.has(b)).length;
-    const score = shared * 2 + (missing.element && char.element === missing.element ? 1 : 0);
+    // Same element outweighs any role overlap: reaction teams depend on the element.
+    const score = shared * 2 + (missing.element && char.element === missing.element ? 5 : 0);
     if (score < 2) continue;
     if (!best || score > best.score || (score === best.score && char.name.localeCompare(best.char.name) < 0)) {
       best = { char, score };

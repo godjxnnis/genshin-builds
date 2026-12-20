@@ -1,7 +1,7 @@
 const ROSTER_STORAGE_KEY = 'genshin_owned_characters_v1';
 const CHECK_MARK = '\u2713';
 
-function loadOwnedSet(): Set<string> {
+export function loadOwnedSet(): Set<string> {
   try {
     const raw = localStorage.getItem(ROSTER_STORAGE_KEY);
     const parsed: unknown = raw ? JSON.parse(raw) : [];

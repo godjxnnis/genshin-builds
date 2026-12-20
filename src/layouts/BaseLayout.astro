@@ -16,7 +16,9 @@ const baseUrl = getBaseUrl();
 const currentPath = Astro.url.pathname;
 const mechanicsHref = `${baseUrl}reactions-and-mechanics/`;
 const isMechanicsActive = currentPath.includes('/reactions-and-mechanics');
-const isHomeActive = !isMechanicsActive;
+const teamBuilderHref = `${baseUrl}team-builder/`;
+const isTeamBuilderActive = currentPath.includes('/team-builder');
+const isHomeActive = !isMechanicsActive && !isTeamBuilderActive;
 ---
 
 <!doctype html>
@@ -40,6 +42,9 @@ const isHomeActive = !isMechanicsActive;
           </a>
           <a class={`nav-link ${isMechanicsActive ? 'is-active' : ''}`} href={mechanicsHref}>
             Reactions &amp; Mechanics
+          </a>
+          <a class={`nav-link ${isTeamBuilderActive ? 'is-active' : ''}`} href={teamBuilderHref}>
+            Team Builder
           </a>
         </nav>
       </div>

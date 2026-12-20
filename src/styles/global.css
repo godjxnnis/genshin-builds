@@ -1102,3 +1102,39 @@ h3 {
     animation-duration: 0.01ms !important;
   }
 }
+/* Team Builder */
+.tb-section {
+  margin: 1.6rem 0;
+}
+
+.tb-count {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.team-member-card.tb-missing {
+  opacity: 0.45;
+  filter: grayscale(1);
+  border-style: dashed;
+}
+
+.tb-missing-line,
+.tb-alt-line {
+  margin: 0.55rem 0 0;
+  font-size: 0.88rem;
+}
+
+.tb-missing-line {
+  color: var(--text-secondary);
+}
+
+.tb-alt-line {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.tb-pull-count {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
