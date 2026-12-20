@@ -209,6 +209,7 @@ h3 {
 }
 
 #reset-filters,
+#clear-roster,
 #mechanics-reset,
 .owned-toggle-btn {
   background: linear-gradient(180deg, #212c42 0%, #172031 100%);
@@ -224,6 +225,7 @@ h3 {
 }
 
 #reset-filters:hover,
+#clear-roster:hover,
 #mechanics-reset:hover,
 .owned-toggle-btn:hover {
   transform: translateY(-1px);
@@ -232,10 +234,17 @@ h3 {
 }
 
 #reset-filters:focus-visible,
+#clear-roster:focus-visible,
 #mechanics-reset:focus-visible,
 .owned-toggle-btn:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
+}
+
+#clear-roster:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
 }
 
 .result-count {

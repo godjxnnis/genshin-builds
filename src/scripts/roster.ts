@@ -34,6 +34,7 @@ export function initIndexRoster(): void {
   const weaponSelect = document.getElementById('weapon-filter') as HTMLSelectElement | null;
   const rosterSelect = document.getElementById('roster-filter') as HTMLSelectElement | null;
   const resetButton = document.getElementById('reset-filters');
+  const clearRosterButton = document.getElementById('clear-roster') as HTMLButtonElement | null;
   const characterList = document.getElementById('character-list');
   const items = Array.from(document.querySelectorAll<HTMLLIElement>('#character-list li'));
   const countEl = document.getElementById('result-count');
@@ -102,6 +103,9 @@ export function initIndexRoster(): void {
     if (emptyEl) {
       emptyEl.hidden = visibleCount > 0;
     }
+    if (clearRosterButton) {
+      clearRosterButton.disabled = ownedSet.size === 0;
+    }
   }
 
   characterList?.addEventListener('click', (event) => {
@@ -137,6 +141,14 @@ export function initIndexRoster(): void {
     if (elementSelect) elementSelect.value = 'all';
     if (weaponSelect) weaponSelect.value = 'all';
     if (rosterSelect) rosterSelect.value = 'all';
+    applyFilters();
+  });
+
+  clearRosterButton?.addEventListener('click', () => {
+    const size = loadOwnedSet().size;
+    if (size === 0) return;
+    if (!window.confirm(`Remove all ${size} characters from My Roster?`)) return;
+    saveOwnedSet(new Set());
     applyFilters();
   });
 
