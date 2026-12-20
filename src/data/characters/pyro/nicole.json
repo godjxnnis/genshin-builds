@@ -61,7 +61,7 @@
   "endgameStats": [
     {
       "stat": "ATK",
-      "target": "2.600 – 4.000 (4.000 ATK maximizes her Skill's flat ATK buff cap)"
+      "target": "2,600 – 4,000 (4,000 ATK maximizes her Skill's flat ATK buff cap)"
     },
     {
       "stat": "Energy Recharge",
@@ -69,7 +69,7 @@
     },
     {
       "stat": "HP",
-      "target": "18.000 – 21.000"
+      "target": "18,000 – 21,000"
     }
   ],
   "teams": [

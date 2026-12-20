@@ -72,7 +72,7 @@
   "endgameStats": [
     {
       "stat": "HP",
-      "target": "35.000 – 45.000+ (Support)"
+      "target": "35,000 – 45,000+ (Support)"
     },
     {
       "stat": "Energy Recharge",
@@ -80,7 +80,7 @@
     },
     {
       "stat": "Elemental Mastery",
-      "target": "800 – 1.000+ (Burgeon)"
+      "target": "800 – 1,000+ (Burgeon)"
     }
   ],
   "teams": [
