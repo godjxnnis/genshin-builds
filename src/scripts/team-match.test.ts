@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { findAlternative, matchTeams, rankPulls, type CharInfo, type PoolTeam } from './team-match.ts';
+import { findAlternative, matchTeams, mergeTeams, rankPulls, type CharInfo, type PoolTeam } from './team-match.ts';
 
 const chars = new Map<string, CharInfo>(
   [
@@ -71,4 +71,33 @@ test('rankPulls', () => {
     { slug: 'x', count: 2 },
     { slug: 'y', count: 1 },
   ]);
+});
+
+const resolveFixture = (n: string) => ({ Kazuha: 'kazuha', Bennett: 'bennett', Xiangling: 'xiangling', Xingqiu: 'xingqiu', Furina: 'furina' } as Record<string, string>)[n];
+
+test('buildTeamPool dedupes order-insensitive', () => {
+  const pool = mergeTeams(
+    [
+      { name: 'National', members: ['Xiangling', 'Xingqiu', 'Bennett', 'Kazuha'], note: 'first' },
+      { name: 'National 2', members: ['Kazuha', 'Bennett', 'Xingqiu', 'Xiangling'], tier: 'meta' },
+    ],
+    resolveFixture
+  );
+  assert.equal(pool.length, 1);
+  assert.equal(pool[0].sources, 2);
+  assert.equal(pool[0].tier, 'meta');
+  assert.equal(pool[0].name, 'National');
+  assert.equal(pool[0].note, 'first');
+  assert.deepEqual(pool[0].members, ['xiangling', 'xingqiu', 'bennett', 'kazuha']);
+});
+
+test('buildTeamPool drops unresolved', () => {
+  const pool = mergeTeams(
+    [
+      { name: 'Bad', members: ['Xiangling', 'Nobody', 'Bennett', 'Kazuha'] },
+      { name: 'Dup member', members: ['Bennett', 'Bennett', 'Xingqiu', 'Kazuha'] },
+    ],
+    resolveFixture
+  );
+  assert.deepEqual(pool, []);
 });

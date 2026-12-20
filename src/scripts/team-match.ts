@@ -80,3 +80,24 @@ export function rankPulls(almost: { missing: string }[]): { slug: string; count:
     .map(([slug, count]) => ({ slug, count }))
     .sort((a, b) => b.count - a.count || a.slug.localeCompare(b.slug));
 }
+
+export type RawTeam = { name: string; members: string[]; tier?: string; note?: string };
+
+export function mergeTeams(raw: RawTeam[], resolve: (name: string) => string | undefined): PoolTeam[] {
+  const byKey = new Map<string, PoolTeam>();
+  for (const team of raw) {
+    const members = team.members.map(resolve);
+    if (members.length !== 4 || members.some((m) => !m) || new Set(members).size !== 4) continue;
+    const slugs = members as string[];
+    const key = [...slugs].sort().join('|');
+    const tier = team.tier === 'meta' || team.tier === 'reworked' ? team.tier : undefined;
+    const existing = byKey.get(key);
+    if (!existing) {
+      byKey.set(key, { key, name: team.name, members: slugs, tier, note: team.note, sources: 1 });
+      continue;
+    }
+    existing.sources += 1;
+    if (tier === 'meta' || (tier && !existing.tier)) existing.tier = tier;
+  }
+  return [...byKey.values()];
+}
