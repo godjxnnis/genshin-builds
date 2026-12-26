@@ -8,3 +8,8 @@ export function sumCosts(steps: Item[][]): Item[] {
   }
   return [...totals].map(([name, count]) => ({ name, count }));
 }
+
+// Same curve for 4★ and 5★ characters: https://www.brandonfowler.me/genshin-exp-calc/character/
+export const LEVEL_90_EXP = 8_362_650;
+// genshin-db: "Hero's Wit ... Gives 20,000 EXP."
+export const HEROS_WIT_EXP = 20_000;
