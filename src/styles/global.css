@@ -26,14 +26,19 @@
   --cryo: #9fe7ff;
   --geo: #f2c14e;
   --glow: var(--accent);
+  --text-body: #dfe3ec;
+  --text-muted: #c9cfdb;
+  --bg-input-focus: #20232c;
   color-scheme: dark;
 }
 
-/* Light mode follows the OS setting; parchment tones for the travel-map feel.
-   shortcut: only pages with .ex-page/.ex-regions opt in, because older pages still hardcode light text colours; widen to :root once those are fixed. */
+/* Light mode follows the OS setting; parchment tones for the travel-map feel. */
 @media (prefers-color-scheme: light) {
-  :root:has(.ex-page, .ex-regions) {
+  :root {
     color-scheme: light;
+    --text-body: #262b38;
+    --text-muted: #3d4352;
+    --bg-input-focus: #ffffff;
     --bg-page: #f5efe2;
     --bg-surface: #fffcf5;
     --bg-surface-elevated: #efe6d4;
@@ -44,6 +49,20 @@
     --text-secondary: #4a5060;
     --accent: #8a5300;
     --accent-hover: #6b4000;
+  }
+
+  /* Badges keep their tinted fill but need dark text on light surfaces. */
+  :root :is(.badge-accent, .badge-rarity-5, .badge-rarity-4, [class*="badge-el-"], .badge-tier-meta, .badge-tier-reworked, .owned-toggle-btn.is-owned) {
+    color: var(--text-primary);
+  }
+
+  :root .owned-toggle-btn:not(.is-owned) {
+    color: #fff;
+  }
+
+  /* Element colours are too bright for text on parchment; darken them. */
+  :root :is(.combat-label, .guide-eyebrow, .col-rank, .talent-rank) {
+    color: color-mix(in srgb, var(--glow) 50%, black);
   }
 }
 
@@ -245,7 +264,7 @@ h3 {
 .filter-group input[type="search"]:focus,
 .filter-group select:focus {
   border-color: var(--accent);
-  background: #20232c;
+  background: var(--bg-input-focus);
   box-shadow: 0 0 0 3px rgba(255, 198, 107, 0.2);
 }
 
@@ -640,7 +659,7 @@ h3 {
 
 .mechanic-copy {
   margin: 0 0 0.6rem;
-  color: #dfe3ec;
+  color: var(--text-body);
   font-size: 0.92rem;
 }
 
@@ -786,7 +805,7 @@ h3 {
 .combat-text {
   margin: 0 0 0.45rem;
   font-size: 0.9rem;
-  color: #dfe3ec;
+  color: var(--text-body);
 }
 
 .combat-text:last-child {
@@ -800,7 +819,7 @@ h3 {
   flex-direction: column;
   gap: 0.35rem;
   font-size: 0.9rem;
-  color: #c9cfdb;
+  color: var(--text-muted);
 }
 
 .build-sections {
@@ -894,7 +913,7 @@ h3 {
 }
 
 .col-notes {
-  color: #c9cfdb;
+  color: var(--text-muted);
   line-height: 1.45;
 }
 
@@ -1603,4 +1622,40 @@ h3 {
   .nav-link {
     white-space: nowrap;
   }
+}
+
+.ex-region-card[hidden] {
+  display: none;
+}
+
+.ex-transfer-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.ex-transfer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.ex-import-label {
+  cursor: pointer;
+}
+
+/* The file input is visually hidden, so show its keyboard focus on the label. */
+.ex-import-label:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+#ex-results {
+  margin-bottom: 1.25rem;
+}
+
+.filter-group .ex-import-label {
+  font-size: inherit;
+  letter-spacing: normal;
+  color: inherit;
 }

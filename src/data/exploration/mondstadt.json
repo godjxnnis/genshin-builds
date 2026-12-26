@@ -36,7 +36,17 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-180.00,489.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Mondstadt",
+        "Cider Lake",
+        "Whispering Woods",
+        "Starfell Lake",
+        "Starsnatch Cliff",
+        "Stormbearer Mountains",
+        "Stormbearer Point",
+        "Thousand Winds Temple"
+      ]
     },
     {
       "name": "Windwail Highland",
@@ -45,7 +55,12 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=266.00,-431.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Springvale",
+        "Dawn Winery",
+        "Wolvendom"
+      ]
     },
     {
       "name": "Galesong Hill",
@@ -54,7 +69,14 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=606.00,729.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Windrise",
+        "Dadaupa Gorge",
+        "Cape Oath",
+        "Falcon Coast",
+        "Musk Reef"
+      ]
     },
     {
       "name": "Brightcrown Mountains",
@@ -63,7 +85,11 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-330.00,-663.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Stormterror's Lair",
+        "Brightcrown Canyon"
+      ]
     },
     {
       "name": "Dragonspine",
@@ -72,7 +98,15 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1165.00,0.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Snow-Covered Path",
+        "Entombed City - Ancient Palace",
+        "Wyrmrest Valley",
+        "Skyfrost Nail",
+        "Starglow Cavern",
+        "Entombed City - Outskirts"
+      ]
     },
     {
       "name": "Windrest Peak",
@@ -81,7 +115,12 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-1374.00,-341.50&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Millhaven",
+        "Dornman Port",
+        "Old Sanatorium Site"
+      ]
     },
     {
       "name": "Temple of Space",

@@ -38,7 +38,16 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=270.00,-10200.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Clink-Clank Krumkake Craftshop",
+        "Nasha Town",
+        "Barrowmoss Barrens",
+        "Starsand Shoal",
+        "Eye of Kratti",
+        "Blue Amber Lake",
+        "Nothing Passage"
+      ]
     },
     {
       "name": "Hiisi Island",
@@ -47,7 +56,11 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=355.00,-11490.50&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Frostmoon Enclave",
+        "Light-Bathed Platform"
+      ]
     },
     {
       "name": "Paha Isle",
@@ -56,7 +69,11 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-1142.00,-10840.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Final Night Cemetery",
+        "Kuuvahki Experimental Design Bureau"
+      ]
     },
     {
       "name": "Voidsea Outlook",
@@ -65,7 +82,11 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-3015.00,-10257.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Dreadshade Mire",
+        "Piramida"
+      ]
     },
     {
       "name": "Wavechaser Plain",
@@ -74,7 +95,13 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-3412.00,-10627.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Wing of Keres",
+        "Pillar of Embla",
+        "Favonius Keep",
+        "Amsvartnir"
+      ]
     },
     {
       "name": "Ashveil Peak",
@@ -83,7 +110,12 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-3969.50,-10665.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Kipumaki Cliff",
+        "Special Territory Research Institute",
+        "Cliffwatch Camp"
+      ]
     },
     {
       "name": "Dunanna Pit",
@@ -92,7 +124,11 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-3233.50,-9418.50&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Dunanna Forward Station",
+        "Misty Shoal"
+      ]
     },
     {
       "name": "Frost Moon",

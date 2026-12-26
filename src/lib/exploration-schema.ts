@@ -18,6 +18,8 @@ const area = z
     version: z.string().min(1),
     kind: z.enum(['area', 'separate-map']),
     mapUrl: z.url().optional(),
+    // Place names inside the area, as labelled on the official HoYoLAB map.
+    places: z.array(z.string().min(1)).optional(),
   })
   .refine(sourced, sourceRule);
 

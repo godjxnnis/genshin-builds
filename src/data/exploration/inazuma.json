@@ -38,7 +38,20 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4935.00,3512.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Jinren Island",
+        "Grand Narukami Shrine: Sacred Sakura",
+        "Inazuma City",
+        "Amakane Island",
+        "Byakko Plain",
+        "Konda Village",
+        "Ritou",
+        "Mt. Yougou",
+        "Chinju Forest",
+        "Kamisato Estate",
+        "Araumi"
+      ]
     },
     {
       "name": "Kannazuka",
@@ -47,7 +60,11 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=5836.00,2464.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Tatarasuna",
+        "Kujou Encampment"
+      ]
     },
     {
       "name": "Yashiori Island",
@@ -56,7 +73,16 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=6068.00,1435.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Nazuchi Beach",
+        "Musoujin Gorge",
+        "Fort Mumei",
+        "Higi Village",
+        "Serpent's Head",
+        "Jakotsu Mine",
+        "Fort Fujitou"
+      ]
     },
     {
       "name": "Watatsumi Island",
@@ -65,7 +91,13 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=6124.00,71.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Bourou Village",
+        "Sangonomiya Shrine",
+        "Suigetsu Pool",
+        "Mouun Shrine"
+      ]
     },
     {
       "name": "Seirai Island",
@@ -74,7 +106,14 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=6976.00,3466.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Fort Hiraumi",
+        "Amakumo Peak",
+        "Koseki Village",
+        "Seiraimaru",
+        "Asase Shrine"
+      ]
     },
     {
       "name": "Tsurumi Island",
@@ -83,7 +122,16 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=8602.50,2169.50&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Chirai Shrine",
+        "Shirikoro Peak",
+        "Autake Plains",
+        "Oina Beach",
+        "Mt. Kanna",
+        "Wakukau Shoal",
+        "Moshiri Ceremonial Site"
+      ]
     },
     {
       "name": "Enkanomiya",

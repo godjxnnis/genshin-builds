@@ -40,6 +40,34 @@ export function saveProgress(progress: Progress): void {
   }
 }
 
+/** Replaces stored progress with an exported file's content; invalid text changes nothing. */
+export function importProgress(text: string): boolean {
+  const progress = parseProgress(text);
+  if (!progress) return false;
+  saveProgress(progress);
+  return true;
+}
+
+/** Wires the export button (#ex-export) and import file input (#ex-import) on the overview page. */
+export function initProgressTransfer(): void {
+  const status = document.getElementById('ex-transfer-status');
+  document.getElementById('ex-export')?.addEventListener('click', () => {
+    const url = URL.createObjectURL(new Blob([JSON.stringify(loadProgress(), null, 2)], { type: 'application/json' }));
+    const link = Object.assign(document.createElement('a'), { href: url, download: 'genshin-exploration-progress.json' });
+    link.click();
+    URL.revokeObjectURL(url);
+  });
+  const input = document.getElementById('ex-import') as HTMLInputElement | null;
+  input?.addEventListener('change', async () => {
+    const file = input.files?.[0];
+    if (!file) return;
+    const ok = importProgress(await file.text());
+    if (status) status.textContent = ok ? 'Progress imported.' : 'This file is not a valid progress export. Nothing was changed.';
+    input.value = '';
+    renderProgressBadges();
+  });
+}
+
 function idsOf(el: HTMLElement): string[] {
   return (el.dataset.ids ?? '').split(' ').filter(Boolean);
 }

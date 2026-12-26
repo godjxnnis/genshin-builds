@@ -4,27 +4,61 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getBaseUrl } from '../../lib/icons';
 
 const baseUrl = getBaseUrl();
+// Latest game version the data covers; bump it when you add a new version (see README).
+const gameVersion = '7.3';
 const regions = (await getCollection('exploration')).sort((a, b) => a.data.order - b.data.order);
 const areaCount = regions.reduce((sum, r) => sum + r.data.areas.length, 0);
 ---
 
 <BaseLayout
   title="Exploration – Genshin Helper"
-  description="Exploration guides for every Genshin Impact region up to Version 7.3, with areas, puzzles, Statue rewards and a 100% checklist."
+  description={`Exploration guides for every Genshin Impact region up to Version ${gameVersion}, with areas, puzzles, Statue rewards and a 100% checklist.`}
 >
   <h1>Exploration</h1>
   <p class="page-lead">
-    Guides for all {regions.length} regions and {areaCount} areas and separate maps up to Version 7.3.
+    Guides for all {regions.length} regions and {areaCount} areas and separate maps up to Version {gameVersion}.
     Map links open the official HoYoLAB interactive map. Facts marked <span class="ex-unverified">Unverified</span>
     have not been checked against a source yet.
   </p>
+
+  <div class="filters">
+    <div class="filter-group">
+      <label for="ex-search">Search regions, areas and places</label>
+      <input id="ex-search" type="search" placeholder="e.g. Dragonspine, Liyue Harbor, Frost Moon" autocomplete="off" />
+    </div>
+    <div class="filter-group">
+      <span class="ex-transfer-label">Your progress</span>
+      <div class="ex-transfer">
+        <button type="button" id="ex-export" class="owned-toggle-btn">Export JSON</button>
+        <label class="owned-toggle-btn ex-import-label">
+          Import JSON<input id="ex-import" type="file" accept="application/json,.json" class="sr-only" />
+        </label>
+      </div>
+    </div>
+  </div>
+  <p id="ex-transfer-status" class="ex-note" role="status"></p>
+
+  <section id="ex-results" hidden aria-labelledby="ex-search-count">
+    <h2 id="ex-search-count" class="ex-note"></h2>
+    <ul class="ex-list">
+      {regions.flatMap((region) =>
+        region.data.areas.map((a) => (
+          <li hidden data-search={[a.name, ...(a.places ?? []), region.data.name].join(' ').toLowerCase()}>
+            <a class="ex-source" href={`${baseUrl}exploration/${region.id}/#areas`}>{a.name}</a>
+            <span class="ex-note"> · {region.data.name} · {a.version}{a.places?.length ? ` · ${a.places.join(', ')}` : ''}</span>
+          </li>
+        ))
+      )}
+    </ul>
+  </section>
 
   <ul class="ex-regions">
     {regions.map((region) => {
       const r = region.data;
       const separate = r.areas.filter((a) => a.kind === 'separate-map');
+      const search = [r.name, ...r.areas.flatMap((a) => [a.name, ...(a.places ?? [])])].join(' ').toLowerCase();
       return (
-        <li class="ex-region-card" style={`--glow: ${r.accent}`}>
+        <li class="ex-region-card" data-search={search} style={`--glow: ${r.accent}`}>
           <div class="ex-stop-head">
             <h2><a href={`${baseUrl}exploration/${region.id}/`}>{r.name}</a></h2>
             <span class="ex-tag">{r.version}</span>
@@ -47,7 +81,10 @@ const areaCount = regions.reduce((sum, r) => sum + r.data.areas.length, 0);
   </ul>
 
   <script>
-    import { renderProgressBadges } from '../../scripts/exploration-progress';
+    import { initProgressTransfer, renderProgressBadges } from '../../scripts/exploration-progress';
+    import { initExplorationSearch } from '../../scripts/exploration-search';
     renderProgressBadges();
+    initProgressTransfer();
+    initExplorationSearch();
   </script>
 </BaseLayout>

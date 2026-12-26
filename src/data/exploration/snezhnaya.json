@@ -43,7 +43,12 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-5796.00,-8387.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Sretomorozsk",
+        "Huntsman's Cabin",
+        "Rankova Zorya"
+      ]
     },
     {
       "name": "Everfrozen Earth",
@@ -52,7 +57,18 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-6754.00,-7880.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Svetloledovka",
+        "Morepesok",
+        "Sanctuary of Grief",
+        "Glupov",
+        "Snezhnograd",
+        "Zapolyarny Palace",
+        "Druzhna HQ",
+        "Korolevskiy Theater",
+        "Central Station"
+      ]
     },
     {
       "name": "Fellfrost Peak",
@@ -61,7 +77,12 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-5912.50,-7067.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Tidesong Cavern",
+        "House of Hesperides",
+        "Jack Frost Village"
+      ]
     },
     {
       "name": "Flamefeather Valley",
@@ -79,7 +100,11 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-7850.00,-6266.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Pale Crown Palace",
+        "Pilgrimage to the Sacred Gorge"
+      ]
     },
     {
       "name": "Novokitezhgrad",
@@ -88,7 +113,12 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-7080.00,-4807.00&zoom=-1.00",
       "text": "Area on the main Teyvat map, added in 7.2.",
       "verified": true,
-      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide"
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "places": [
+        "Byaroza Station",
+        "The Central Hub",
+        "Port Belovodye"
+      ]
     },
     {
       "name": "Wingspan Peak",
@@ -97,7 +127,13 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-7437.50,-3126.00&zoom=-1.00",
       "text": "Area on the main Teyvat map, added in 7.2.",
       "verified": true,
-      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide"
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "places": [
+        "Teplo Oasis",
+        "Hallowed Plain",
+        "Star-Piercing Canyon",
+        "Old Kitezhgrad"
+      ]
     }
   ],
   "mechanics": [

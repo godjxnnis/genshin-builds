@@ -33,7 +33,12 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4146.00,-9755.00&zoom=-1.00",
       "text": "Stadium of the Sacred Flame.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Huitztli Hill",
+        "Sulfurous Veins",
+        "Stadium of the Sacred Flame"
+      ]
     },
     {
       "name": "Tequemecan Valley",
@@ -42,7 +47,11 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3773.00,-8881.00&zoom=-1.00",
       "text": "Children of Echoes.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Children of Echoes",
+        "Tepeacac Rise"
+      ]
     },
     {
       "name": "Coatepec Mountain",
@@ -51,7 +60,12 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4416.00,-8670.00&zoom=-1.00",
       "text": "Scions of the Canopy.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Teticpac Peak",
+        "Ancestral Temple",
+        "Scions of the Canopy"
+      ]
     },
     {
       "name": "Toyac Springs",
@@ -60,7 +74,11 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=5160.00,-9472.00&zoom=-1.00",
       "text": "People of the Springs.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Ameyalco Waters",
+        "People of the Springs"
+      ]
     },
     {
       "name": "Tezcatepetonco Range",
@@ -69,7 +87,11 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3919.00,-10443.50&zoom=-1.00",
       "text": "Masters of the Night-Wind.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Masters of the Night-Wind",
+        "Tecoloapan Bay"
+      ]
     },
     {
       "name": "Quahuacan Cliff",
@@ -78,7 +100,10 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3513.00,-10309.00&zoom=-1.00",
       "text": "Flower-Feather Clan.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Flower-Feather Clan"
+      ]
     },
     {
       "name": "Ochkanatlan",
@@ -96,7 +121,12 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=5234.00,-10853.00&zoom=-1.00",
       "text": "Collective of Plenty.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Fallingstar Fields",
+        "Collective of Plenty",
+        "Remnants of Tetenanco"
+      ]
     },
     {
       "name": "Ancient Sacred Mountain",
@@ -114,7 +144,15 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1517.00,-15214.00&zoom=-1.00",
       "text": "Far west of Natlan.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Tete Isle",
+        "Guiztli Ridge",
+        "Easybreeze Market",
+        "Colorfall Cliffs",
+        "Huha Hill",
+        "Wavey Bay"
+      ]
     }
   ],
   "mechanics": [

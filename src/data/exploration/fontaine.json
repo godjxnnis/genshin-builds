@@ -38,7 +38,13 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-1190.00,-5249.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Court of Fontaine",
+        "Marcotte Station",
+        "Fountain of Lucine",
+        "Opera Epiclese"
+      ]
     },
     {
       "name": "Belleau Region",
@@ -47,7 +53,11 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-95.00,-4784.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Poisson",
+        "West Slopes of Mont Automnequi"
+      ]
     },
     {
       "name": "Beryl Region",
@@ -56,7 +66,10 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-175.00,-5754.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Elynas"
+      ]
     },
     {
       "name": "Liffey Region",
@@ -65,7 +78,10 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-2319.00,-5699.00&zoom=-1.00",
       "text": "Home of the Fortress of Meropide.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Mont Esus East"
+      ]
     },
     {
       "name": "Fontaine Research Institute of Kinetic Energy Engineering Region",
@@ -74,7 +90,11 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-2357.00,-4781.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "New Fontaine Research Institute",
+        "Central Laboratory Ruins"
+      ]
     },
     {
       "name": "Erinnyes Forest",
@@ -83,7 +103,13 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-1469.00,-3905.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Loch Urania",
+        "Weeping Willow of the Lake",
+        "Foggy Forest Path",
+        "Lumidouce Harbor"
+      ]
     },
     {
       "name": "Morte Region",
@@ -92,7 +118,10 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-342.00,-3942.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Fort Charybdis Ruins"
+      ]
     },
     {
       "name": "Nostoi Region",
@@ -101,7 +130,10 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1083.00,-5062.00&zoom=-1.00",
       "text": "Petrichor and the Faded Castle.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Petrichor"
+      ]
     },
     {
       "name": "Sea of Bygone Eras",

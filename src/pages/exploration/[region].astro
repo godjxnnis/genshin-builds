@@ -78,6 +78,7 @@ const sections = [
                   {a.kind === 'separate-map' && <span class="ex-tag">Separate map</span>}
                 </div>
                 <p class="ex-stop-text"><Fact fact={a} /></p>
+                {a.places && <p class="ex-note">Places: {a.places.join(', ')}</p>}
                 {a.mapUrl && (
                   <a class="ex-map-link ex-map-link-small" href={a.mapUrl} target="_blank" rel="noopener noreferrer">
                     Open on map<span class="sr-only">: {a.name} (opens in a new tab)</span>

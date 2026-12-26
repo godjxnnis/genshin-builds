@@ -31,7 +31,10 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2011.00,-3164.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Mawtiyima Forest"
+      ]
     },
     {
       "name": "Avidya Forest",
@@ -40,7 +43,16 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2753.00,-3283.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Yazadaha Pool",
+        "Sumeru City",
+        "Chatrakam Cave",
+        "Alcazarzaray",
+        "Chinvat Ravine",
+        "Gandha Hill",
+        "Gandharva Ville"
+      ]
     },
     {
       "name": "Vissudha Field",
@@ -49,7 +61,11 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3034.00,-4031.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Pardis Dhyai",
+        "Yasna Monument"
+      ]
     },
     {
       "name": "Vanarana",
@@ -58,7 +74,10 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2484.00,-4308.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Bayda Harbor"
+      ]
     },
     {
       "name": "Ardravi Valley",
@@ -67,7 +86,12 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3788.00,-2963.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Devantaka Mountain",
+        "Vimara Village",
+        "Port Ormos"
+      ]
     },
     {
       "name": "Ashavan Realm",
@@ -76,7 +100,12 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4012.00,-4057.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Apam Woods",
+        "Ruins of Dahri",
+        "Caravan Ribat"
+      ]
     },
     {
       "name": "Lost Nursery",
@@ -85,7 +114,11 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3058.00,-4678.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Fane of Ashvattha",
+        "Old Vanarana"
+      ]
     },
     {
       "name": "Land of Lower Setekh",
@@ -94,7 +127,13 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4106.00,-5141.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Dar al-Shifa",
+        "Aaru Village",
+        "Abdju Pit",
+        "Khaj-Nisut"
+      ]
     },
     {
       "name": "Land of Upper Setekh",
@@ -103,7 +142,10 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=5377.00,-5305.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Valley of Dahri"
+      ]
     },
     {
       "name": "Hypostyle Desert",
@@ -112,7 +154,15 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4660.00,-6267.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Khemenu Temple",
+        "The Mausoleum of King Deshret",
+        "The Dune of Elusion",
+        "The Dune of Magma",
+        "The Dune of Carouses",
+        "Sobek Oasis"
+      ]
     },
     {
       "name": "Desert of Hadramaveth",
@@ -121,7 +171,20 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3062.00,-5973.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Tanit Camps",
+        "Wadi Al-Majuj",
+        "Passage of Ghouls",
+        "The Sands of Al-Azif",
+        "Dunes of Steel",
+        "Debris of Panjvahe",
+        "Wounded Shin Valley",
+        "Qusayr Al-Inkhida'",
+        "The Sands of Three Canals",
+        "Mt. Damavand",
+        "Safhe Shatranj"
+      ]
     },
     {
       "name": "Realm of Farakhkert",
@@ -130,7 +193,12 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1644.50,-6490.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Hills of Barsom",
+        "Asipattravana Swamp",
+        "Vourukasha Oasis"
+      ]
     },
     {
       "name": "Gavireh Lajavard",
@@ -139,7 +207,13 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1710.50,-7382.50&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Samudra Coast",
+        "Gate of Zulqarnain",
+        "Tunigi Hollow",
+        "Temir Mountains"
+      ]
     }
   ],
   "mechanics": [

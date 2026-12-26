@@ -31,7 +31,15 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1049.00,-1291.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Stone Gate",
+        "Dihua Marsh",
+        "Wangshu Inn",
+        "Qingce Village",
+        "Wuwang Hill",
+        "Sal Terrae"
+      ]
     },
     {
       "name": "Minlin",
@@ -40,7 +48,17 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1697.00,-2369.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Cuijue Slope",
+        "Jueyun Karst",
+        "Qingyun Peak",
+        "Mt. Aocang",
+        "Huaguang Stone Forest",
+        "Mt. Hulao",
+        "Nantianmen",
+        "Tianqiu Valley"
+      ]
     },
     {
       "name": "Qiongji Estuary",
@@ -49,7 +67,13 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1798.00,-884.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Guili Plains",
+        "Luhua Pool",
+        "Mingyun Village",
+        "Yaoguang Shoal"
+      ]
     },
     {
       "name": "Sea of Clouds",
@@ -58,7 +82,12 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2822.00,-521.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Liyue Harbor",
+        "Mt. Tianheng",
+        "Guyun Stone Forest"
+      ]
     },
     {
       "name": "Lisha",
@@ -67,7 +96,12 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2962.00,-1753.00&zoom=-1.00",
       "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "verified": false,
+      "places": [
+        "Dunyu Ruins",
+        "Lingju Pass",
+        "Qingxu Pool"
+      ]
     },
     {
       "name": "The Chasm",
@@ -76,7 +110,16 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2993.00,-2518.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://en.wikipedia.org/wiki/Locations_of_Genshin_Impact",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Lumberpick Valley",
+        "Fuao Vale",
+        "The Surface",
+        "Cinnabar Cliff",
+        "Tiangong Gorge",
+        "The Chasm's Maw",
+        "Glaze Peak"
+      ]
     },
     {
       "name": "The Chasm: Underground Mines",
@@ -94,7 +137,14 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=23.00,-2739.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Qiaoying Village",
+        "Mt. Lingmeng",
+        "Yilong Wharf",
+        "Mt. Mingyuan",
+        "Jademouth"
+      ]
     },
     {
       "name": "Chenyu Vale: Southern Mountain",
@@ -103,7 +153,13 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=815.00,-2747.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Mt. Xuanlian",
+        "Chizhang Wall",
+        "Teatree Slope",
+        "Yaodie Valley"
+      ]
     },
     {
       "name": "Mt. Laixin",
@@ -112,7 +168,10 @@
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=817.00,-3566.00&zoom=-1.00",
       "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": true,
+      "places": [
+        "Chiwang Terrace"
+      ]
     }
   ],
   "mechanics": [
