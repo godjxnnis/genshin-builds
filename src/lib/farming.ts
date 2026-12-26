@@ -13,3 +13,5 @@ export function sumCosts(steps: Item[][]): Item[] {
 export const LEVEL_90_EXP = 8_362_650;
 // genshin-db: "Hero's Wit ... Gives 20,000 EXP."
 export const HEROS_WIT_EXP = 20_000;
+export const HEROS_WIT_ICON = 'UI_ItemIcon_104003';
+export const MORA_ICON = 'UI_ItemIcon_202';

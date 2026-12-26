@@ -17,9 +17,10 @@ import {
   getElementIconUrl,
   getWeaponIconUrls,
   getWeaponTypeIconUrl,
+  withBase,
 } from '../../lib/icons';
 import farmingData from '../../data/farming.json';
-import { HEROS_WIT_EXP, LEVEL_90_EXP } from '../../lib/farming';
+import { HEROS_WIT_EXP, HEROS_WIT_ICON, LEVEL_90_EXP, MORA_ICON } from '../../lib/farming';
 
 export function getStaticPaths() {
   return ALL_CHARACTERS.map(({ slug, character }) => ({
@@ -37,6 +38,7 @@ const { character, slug } = Astro.props as {
 const farming = (farmingData as Record<string, (typeof farmingData)['furina']>)[slug];
 const fmt = (n: number) => n.toLocaleString('en-US');
 const herosWit = Math.ceil(LEVEL_90_EXP / HEROS_WIT_EXP);
+const materialIcon = (icon: string) => withBase(`images/materials/${icon}.webp`);
 
 function isEnergyRechargeStat(statLabel: string): boolean {
   const normalized = statLabel.trim().toLowerCase();
@@ -555,9 +557,9 @@ const constellationsInfo =
               <caption>Level 1 → 90 (Ascension and EXP)</caption>
               <thead><tr><th>Material</th><th class="num">Total</th></tr></thead>
               <tbody>
-                {farming.ascension.map((i) => <tr><td>{i.name}</td><td class="num">{fmt(i.count)}</td></tr>)}
-                <tr><td>Hero's Wit</td><td class="num">{fmt(herosWit)}</td></tr>
-                <tr><td>Mora for EXP (1 per 5 EXP)</td><td class="num">{fmt(LEVEL_90_EXP / 5)}</td></tr>
+                {farming.ascension.map((i) => <tr><td><span class="farming-item"><img src={materialIcon(i.icon)} alt="" width="32" height="32" loading="lazy" />{i.name}</span></td><td class="num">{fmt(i.count)}</td></tr>)}
+                <tr><td><span class="farming-item"><img src={materialIcon(HEROS_WIT_ICON)} alt="" width="32" height="32" loading="lazy" />Hero's Wit</span></td><td class="num">{fmt(herosWit)}</td></tr>
+                <tr><td><span class="farming-item"><img src={materialIcon(MORA_ICON)} alt="" width="32" height="32" loading="lazy" />Mora for EXP (1 per 5 EXP)</span></td><td class="num">{fmt(LEVEL_90_EXP / 5)}</td></tr>
               </tbody>
             </table>
           </div>
@@ -566,7 +568,7 @@ const constellationsInfo =
               <caption>Talents (Level 1 → 10)</caption>
               <thead><tr><th>Material</th><th class="num">1 talent</th><th class="num">All 3</th></tr></thead>
               <tbody>
-                {farming.talent.map((i) => <tr><td>{i.name}</td><td class="num">{fmt(i.count)}</td><td class="num">{fmt(i.count * 3)}</td></tr>)}
+                {farming.talent.map((i) => <tr><td><span class="farming-item"><img src={materialIcon(i.icon)} alt="" width="32" height="32" loading="lazy" />{i.name}</span></td><td class="num">{fmt(i.count)}</td><td class="num">{fmt(i.count * 3)}</td></tr>)}
               </tbody>
             </table>
           </div>

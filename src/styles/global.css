@@ -1680,8 +1680,12 @@ h3 {
 }
 .farming-days { margin: 0 0 0.4rem; }
 .farming-note { margin: 0.6rem 0 0; font-size: 0.85rem; color: var(--text-muted); }
+.farming-item { display: flex; align-items: center; gap: 0.6rem; }
+.farming-item img { width: 32px; height: 32px; flex-shrink: 0; object-fit: contain; }
 @media (max-width: 640px) {
   .farming-table thead th, .farming-table tbody td { padding-inline: 0.55rem; }
   .farming-table tbody td { font-size: 0.82rem; }
+  .farming-item { gap: 0.4rem; }
+  .farming-item img { width: 22px; height: 22px; }
 }
 .farming-table th.num { white-space: normal; }
