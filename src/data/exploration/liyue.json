@@ -1,0 +1,264 @@
+{
+  "name": "Liyue",
+  "order": 2,
+  "version": "1.0",
+  "accent": "#f2c14e",
+  "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1507.00,-1781.00&zoom=-2.00",
+  "overview": {
+    "text": "Liyue, the Harbor of Contracts in the east of Teyvat, is the largest of the early regions: stone forests, karst peaks, rivers and the busy Liyue Harbor. Most puzzles use Geo. The Chasm, a deep mine with its own underground map, and Chenyu Vale, a tea-growing valley in the northwest, were added later.",
+    "verified": false
+  },
+  "unlock": [
+    {
+      "text": "Open from the start; the Archon Quest Chapter I, \"Of the Land Amidst Monoliths\", leads you there after the Mondstadt Prologue.",
+      "verified": false
+    },
+    {
+      "text": "The Chasm was released in Version 2.6 and has an upper and a lower region; finishing its tasks unlocks the underground mine area.",
+      "source": "https://en.wikipedia.org/wiki/Locations_of_Genshin_Impact",
+      "verified": true
+    },
+    {
+      "text": "Chenyu Vale borders Fontaine in the northwest and can be reached on foot; its World Quests start around Qiaoying Village.",
+      "verified": false
+    }
+  ],
+  "areas": [
+    {
+      "name": "Bishui Plain",
+      "version": "1.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1049.00,-1291.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Stone Gate",
+        "Dihua Marsh",
+        "Wangshu Inn",
+        "Qingce Village",
+        "Wuwang Hill",
+        "Sal Terrae"
+      ]
+    },
+    {
+      "name": "Minlin",
+      "version": "1.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1697.00,-2369.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Cuijue Slope",
+        "Jueyun Karst",
+        "Qingyun Peak",
+        "Mt. Aocang",
+        "Huaguang Stone Forest",
+        "Mt. Hulao",
+        "Nantianmen",
+        "Tianqiu Valley"
+      ]
+    },
+    {
+      "name": "Qiongji Estuary",
+      "version": "1.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1798.00,-884.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Guili Plains",
+        "Luhua Pool",
+        "Mingyun Village",
+        "Yaoguang Shoal"
+      ]
+    },
+    {
+      "name": "Sea of Clouds",
+      "version": "1.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2822.00,-521.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Liyue Harbor",
+        "Mt. Tianheng",
+        "Guyun Stone Forest"
+      ]
+    },
+    {
+      "name": "Lisha",
+      "version": "1.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2962.00,-1753.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Dunyu Ruins",
+        "Lingju Pass",
+        "Qingxu Pool"
+      ]
+    },
+    {
+      "name": "The Chasm",
+      "version": "2.6",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2993.00,-2518.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://en.wikipedia.org/wiki/Locations_of_Genshin_Impact",
+      "verified": true,
+      "places": [
+        "Lumberpick Valley",
+        "Fuao Vale",
+        "The Surface",
+        "Cinnabar Cliff",
+        "Tiangong Gorge",
+        "The Chasm's Maw",
+        "Glaze Peak"
+      ]
+    },
+    {
+      "name": "The Chasm: Underground Mines",
+      "version": "2.6",
+      "kind": "separate-map",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/9",
+      "text": "Separate map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Chenyu Vale: Upper Vale",
+      "version": "4.4",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=23.00,-2739.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Qiaoying Village",
+        "Mt. Lingmeng",
+        "Yilong Wharf",
+        "Mt. Mingyuan",
+        "Jademouth"
+      ]
+    },
+    {
+      "name": "Chenyu Vale: Southern Mountain",
+      "version": "4.4",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=815.00,-2747.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Mt. Xuanlian",
+        "Chizhang Wall",
+        "Teatree Slope",
+        "Yaodie Valley"
+      ]
+    },
+    {
+      "name": "Mt. Laixin",
+      "version": "4.4",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=817.00,-3566.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Chiwang Terrace"
+      ]
+    }
+  ],
+  "mechanics": [
+    {
+      "name": "Geo monuments and pressure plates",
+      "text": "Many Liyue chests are locked behind Geo monuments or plates that need weight.",
+      "verified": false,
+      "solution": "Activate the monuments with Geo, and put a Geo construct or a heavy object on plates you cannot stand on."
+    },
+    {
+      "name": "Seelie and Seelie Courts",
+      "text": "As in Mondstadt, Seelie lead to their court for a chest.",
+      "verified": false,
+      "solution": "Walk close so the Seelie moves on and follow it to its court."
+    },
+    {
+      "name": "Darkness in the Chasm",
+      "text": "The Underground Mines are dark and some areas hurt you over time.",
+      "verified": false,
+      "solution": "Use the Lumenstone Adjuvant to light the way and clear the dark hazards; upgrading it makes it stronger."
+    }
+  ],
+  "statue": [
+    {
+      "text": "Geoculi level the Statues of The Seven in Liyue (131 in total).",
+      "verified": false
+    },
+    {
+      "text": "The Lumenstone Adjuvant in the Chasm is upgraded with Lumenspar collected underground.",
+      "verified": false
+    }
+  ],
+  "characters": [
+    {
+      "text": "Geo characters such as Zhongli or Albedo place constructs you can climb or use on pressure plates.",
+      "verified": false
+    },
+    {
+      "text": "Kaeya freezes water to cross the many rivers near Liyue Harbor.",
+      "verified": false
+    }
+  ],
+  "gadgets": [
+    {
+      "text": "Geoculus Resonance Stone: points toward Geoculi near you.",
+      "verified": false
+    },
+    {
+      "text": "Lumenstone Adjuvant: lights the Chasm's Underground Mines.",
+      "verified": false
+    }
+  ],
+  "checklist": [
+    {
+      "id": "waypoints",
+      "text": "Unlock every Teleport Waypoint and Statue of The Seven, including the Chasm and Chenyu Vale.",
+      "verified": false
+    },
+    {
+      "id": "geoculi",
+      "text": "Collect all Geoculi and max the Statue.",
+      "verified": false
+    },
+    {
+      "id": "lumenstone",
+      "text": "Fully upgrade the Lumenstone Adjuvant with Lumenspar.",
+      "verified": false
+    },
+    {
+      "id": "chasm",
+      "text": "Finish the Chasm World Quests and open the Underground Mines.",
+      "verified": false
+    },
+    {
+      "id": "chenyu",
+      "text": "Finish the Chenyu Vale World Quests.",
+      "verified": false
+    },
+    {
+      "id": "reputation",
+      "text": "Raise Liyue Reputation to its maximum level.",
+      "verified": false
+    },
+    {
+      "id": "exploration-100",
+      "text": "Reach 100% exploration progress in every area, as shown on the in-game map.",
+      "verified": false
+    }
+  ]
+}

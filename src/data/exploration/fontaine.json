@@ -1,0 +1,261 @@
+{
+  "name": "Fontaine",
+  "order": 5,
+  "version": "4.0",
+  "accent": "#4cc2ff",
+  "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-729.50,-4826.00&zoom=-2.00",
+  "overview": {
+    "text": "Fontaine, the nation of Justice in the west of Teyvat, is built around water. Much of it is explored underwater, where you dive without stamina, and many puzzles use the Ousia and Pneuma energy of Arkhe. The Sea of Bygone Eras is a separate map.",
+    "verified": false
+  },
+  "unlock": [
+    {
+      "text": "You can travel there early: only the first Archon Quest act in Mondstadt, \"The Outlander Who Caught the Wind\", is needed.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    },
+    {
+      "text": "After \"Song of the Dragon and Freedom\" the Teleport Waypoint at Marcotte Station unlocks by itself. The Fontaine story from \"Prelude of Blancheur and Noirceur\" needs Adventure Rank 40.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Diving unlocks once you touch the first Statue of The Seven in Fontaine.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Sea of Bygone Eras: the quest series \"Canticles of Harmony\" opens it, starting with \"The Shadow Over Petrichor\" and \"Underwater Nocturne\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    }
+  ],
+  "areas": [
+    {
+      "name": "Court of Fontaine Region",
+      "version": "4.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-1190.00,-5249.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Court of Fontaine",
+        "Marcotte Station",
+        "Fountain of Lucine",
+        "Opera Epiclese"
+      ]
+    },
+    {
+      "name": "Belleau Region",
+      "version": "4.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-95.00,-4784.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Poisson",
+        "West Slopes of Mont Automnequi"
+      ]
+    },
+    {
+      "name": "Beryl Region",
+      "version": "4.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-175.00,-5754.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Elynas"
+      ]
+    },
+    {
+      "name": "Liffey Region",
+      "version": "4.1",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-2319.00,-5699.00&zoom=-1.00",
+      "text": "Home of the Fortress of Meropide.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true,
+      "places": [
+        "Mont Esus East"
+      ]
+    },
+    {
+      "name": "Fontaine Research Institute of Kinetic Energy Engineering Region",
+      "version": "4.1",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-2357.00,-4781.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "New Fontaine Research Institute",
+        "Central Laboratory Ruins"
+      ]
+    },
+    {
+      "name": "Erinnyes Forest",
+      "version": "4.2",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-1469.00,-3905.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Loch Urania",
+        "Weeping Willow of the Lake",
+        "Foggy Forest Path",
+        "Lumidouce Harbor"
+      ]
+    },
+    {
+      "name": "Morte Region",
+      "version": "4.2",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-342.00,-3942.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Fort Charybdis Ruins"
+      ]
+    },
+    {
+      "name": "Nostoi Region",
+      "version": "4.6",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1083.00,-5062.00&zoom=-1.00",
+      "text": "Petrichor and the Faded Castle.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true,
+      "places": [
+        "Petrichor"
+      ]
+    },
+    {
+      "name": "Sea of Bygone Eras",
+      "version": "4.6",
+      "kind": "separate-map",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/34",
+      "text": "Separate map opened by \"Canticles of Harmony\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    }
+  ],
+  "mechanics": [
+    {
+      "name": "Diving",
+      "text": "Underwater you use no stamina and cannot drown. Fast swimming has its own bar, which orbs near fish refill.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true,
+      "solution": "Collect the orbs near fish to keep fast swimming."
+    },
+    {
+      "name": "Xenochromatic creatures",
+      "text": "Underwater creatures lend abilities until you leave the water: Hunter's Ray cuts seagrass and ropes, Armored Crab gives a shield, Blubberbeast reveals hidden things, Jellyfish breaks switches and rocks.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true,
+      "solution": "Absorb the creature whose ability the obstacle needs."
+    },
+    {
+      "name": "Arkhe (Ousia and Pneuma)",
+      "text": "Hitting a device with the opposite Arkhe makes it react. Every Fontaine character has a side.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true,
+      "solution": "With no Fontaine character, pick up the glowing blocks near the puzzle or equip the Sword of Narzissenkreuz. A Traveler resonating with Hydro counts as Pneuma."
+    },
+    {
+      "name": "Symphony reed pipes",
+      "text": "Around Petrichor and the Sea of Bygone Eras each reed pipe needs one of three notes; large mechanical fish hold a chest.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true,
+      "solution": "Match each pipe's note, and stop the mechanical fish by hitting it near the tail."
+    },
+    {
+      "name": "Fontaine Research Institute",
+      "text": "Survey anchors and purple charge cubes are part of the area's puzzles.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true,
+      "solution": "Charge yourself at the purple cubes and remove the part that spoils the water before the bar fills."
+    }
+  ],
+  "statue": [
+    {
+      "text": "Hydroculi level the Statues of The Seven: 225 on the main map and 46 in the Sea of Bygone Eras, one more than the Statues need.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Fountain of Lucine: offer Hydro Sigils, 30 per level, 50 levels, 1,500 in total. Rewards include ten Intertwined and 20 Acquaint Fates, Crowns of Insight at levels 5, 15, 25, 35 and 45, and Shrine of Depths keys at 8, 18, 28 and 38.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    }
+  ],
+  "characters": [
+    {
+      "text": "At least one Fontaine character covers Ousia or Pneuma puzzles without picking up blocks.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Neuvillette or Furina are comfortable underwater-heavy picks, but any team works for diving.",
+      "verified": false
+    }
+  ],
+  "gadgets": [
+    {
+      "text": "Hydroculus Resonance Stone: points toward Hydroculi near you.",
+      "verified": false
+    },
+    {
+      "text": "Sword of Narzissenkreuz: lets you choose an Arkhe side for puzzles.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    }
+  ],
+  "checklist": [
+    {
+      "id": "waypoints",
+      "text": "Unlock every Teleport Waypoint and Statue of The Seven, surface and underwater.",
+      "verified": false
+    },
+    {
+      "id": "hydroculi",
+      "text": "Collect all Hydroculi (225 on the main map, 46 in the Sea of Bygone Eras) and max the Statue.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    },
+    {
+      "id": "fountain",
+      "text": "Raise the Fountain of Lucine to level 50.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    },
+    {
+      "id": "music-box",
+      "text": "Collect the six music box scores.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    },
+    {
+      "id": "treasure-maps",
+      "text": "Follow the 8 treasure maps in Huge Shells in the Morte Region.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    },
+    {
+      "id": "canticles",
+      "text": "Finish \"Canticles of Harmony\" in the Sea of Bygone Eras.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    },
+    {
+      "id": "exploration-100",
+      "text": "Reach 100% exploration progress in every area, as shown on the in-game map.",
+      "verified": false
+    }
+  ]
+}

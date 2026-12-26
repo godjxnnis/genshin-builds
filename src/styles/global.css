@@ -26,6 +26,44 @@
   --cryo: #9fe7ff;
   --geo: #f2c14e;
   --glow: var(--accent);
+  --text-body: #dfe3ec;
+  --text-muted: #c9cfdb;
+  --bg-input-focus: #20232c;
+  color-scheme: dark;
+}
+
+/* Light mode follows the OS setting; parchment tones for the travel-map feel. */
+@media (prefers-color-scheme: light) {
+  :root {
+    color-scheme: light;
+    --text-body: #262b38;
+    --text-muted: #3d4352;
+    --bg-input-focus: #ffffff;
+    --bg-page: #f5efe2;
+    --bg-surface: #fffcf5;
+    --bg-surface-elevated: #efe6d4;
+    --bg-input: #ffffff;
+    --border-subtle: #d8ccb4;
+    --border-strong: #a8987a;
+    --text-primary: #1f2330;
+    --text-secondary: #4a5060;
+    --accent: #8a5300;
+    --accent-hover: #6b4000;
+  }
+
+  /* Badges keep their tinted fill but need dark text on light surfaces. */
+  :root :is(.badge-accent, .badge-rarity-5, .badge-rarity-4, [class*="badge-el-"], .badge-tier-meta, .badge-tier-reworked, .owned-toggle-btn.is-owned) {
+    color: var(--text-primary);
+  }
+
+  :root .owned-toggle-btn:not(.is-owned) {
+    color: #fff;
+  }
+
+  /* Element colours are too bright for text on parchment; darken them. */
+  :root :is(.combat-label, .guide-eyebrow, .col-rank, .talent-rank) {
+    color: color-mix(in srgb, var(--glow) 50%, black);
+  }
 }
 
 [data-el="pyro"] { --glow: var(--pyro); }
@@ -76,7 +114,7 @@ img {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: rgba(21, 23, 29, 0.82);
+  background: color-mix(in srgb, var(--bg-page) 82%, transparent);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border-subtle);
   margin-bottom: 1.5rem;
@@ -154,7 +192,7 @@ h1 {
   font-size: clamp(1.9rem, 3.6vw, 2.6rem);
   font-weight: 800;
   line-height: 1.1;
-  color: #fff;
+  color: var(--text-primary);
 }
 
 .page-lead {
@@ -226,7 +264,7 @@ h3 {
 .filter-group input[type="search"]:focus,
 .filter-group select:focus {
   border-color: var(--accent);
-  background: #20232c;
+  background: var(--bg-input-focus);
   box-shadow: 0 0 0 3px rgba(255, 198, 107, 0.2);
 }
 
@@ -621,7 +659,7 @@ h3 {
 
 .mechanic-copy {
   margin: 0 0 0.6rem;
-  color: #dfe3ec;
+  color: var(--text-body);
   font-size: 0.92rem;
 }
 
@@ -767,7 +805,7 @@ h3 {
 .combat-text {
   margin: 0 0 0.45rem;
   font-size: 0.9rem;
-  color: #dfe3ec;
+  color: var(--text-body);
 }
 
 .combat-text:last-child {
@@ -781,7 +819,7 @@ h3 {
   flex-direction: column;
   gap: 0.35rem;
   font-size: 0.9rem;
-  color: #c9cfdb;
+  color: var(--text-muted);
 }
 
 .build-sections {
@@ -875,7 +913,7 @@ h3 {
 }
 
 .col-notes {
-  color: #c9cfdb;
+  color: var(--text-muted);
   line-height: 1.45;
 }
 
@@ -1283,4 +1321,341 @@ h3 {
   .jump-nav {
     position: static;
   }
+}
+
+/* Footer & utilities */
+.site-footer {
+  border-top: 1px solid var(--border-subtle);
+  padding: 1.25rem 0 2rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Exploration: region accent (--glow) is used for lines and fills only, never for text, so contrast holds in both themes. */
+.ex-page [id] {
+  scroll-margin-top: 120px;
+}
+
+.ex-hero {
+  position: relative;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-top: 4px solid var(--glow);
+  border-radius: var(--radius-card);
+  padding: 1.4rem 1.6rem;
+  margin-bottom: 1.25rem;
+}
+
+.ex-eyebrow,
+.ex-note {
+  margin: 0 0 0.35rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.ex-lead {
+  margin: 0 0 1rem;
+  max-width: 78ch;
+}
+
+.ex-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
+
+.ex-map-link {
+  display: inline-block;
+  padding: 0.45rem 0.9rem;
+  border-radius: var(--radius-ui);
+  border: 1px solid var(--glow);
+  background: color-mix(in srgb, var(--glow) 14%, var(--bg-surface));
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.ex-map-link-small {
+  padding: 0.2rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+.ex-map-link:hover {
+  background: color-mix(in srgb, var(--glow) 28%, var(--bg-surface));
+}
+
+.region-progress {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.region-progress progress {
+  width: 9rem;
+  accent-color: var(--glow);
+}
+
+.region-progress span {
+  min-width: 3ch;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.ex-unverified {
+  display: inline-block;
+  margin-left: 0.35rem;
+  padding: 0 0.45rem;
+  border: 1px dashed var(--border-strong);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  vertical-align: 0.1em;
+}
+
+.ex-source {
+  margin-left: 0.35rem;
+  font-size: 0.8rem;
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.ex-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+/* Areas as a travel route: dashed line with a stop marker per area. */
+.ex-route {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 1.4rem;
+  border-left: 2px dashed var(--glow);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ex-stop {
+  position: relative;
+}
+
+.ex-stop::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.4rem - 7px);
+  top: 0.35rem;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--bg-page);
+  border: 2px solid var(--glow);
+}
+
+.ex-stop-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem;
+}
+
+.ex-stop-head h2,
+.ex-stop-head h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: var(--text-primary);
+}
+
+.ex-stop-text {
+  margin: 0.2rem 0 0.4rem;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.ex-tag {
+  padding: 0 0.5rem;
+  border-radius: 999px;
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.ex-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 0.85rem;
+}
+
+.ex-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--glow);
+  border-radius: var(--radius-card);
+  padding: 0.95rem 1.05rem;
+  font-size: 0.92rem;
+}
+
+.ex-card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+.ex-card p {
+  margin: 0 0 0.5rem;
+}
+
+.ex-checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ex-checklist li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.6rem 0.8rem;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-ui);
+}
+
+.ex-checklist input {
+  width: 1.15rem;
+  height: 1.15rem;
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+  accent-color: var(--glow);
+}
+
+.ex-regions {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 0.9rem;
+}
+
+.ex-region-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-top: 4px solid var(--glow);
+  border-radius: var(--radius-card);
+  padding: 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.ex-region-card h2 a:hover {
+  text-decoration: underline;
+}
+
+.ex-page a:focus-visible,
+.ex-page input:focus-visible,
+.ex-regions a:focus-visible,
+.site-footer a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.region-progress progress {
+  appearance: none;
+  height: 0.55rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  background: var(--bg-surface-elevated);
+  overflow: hidden;
+}
+
+.region-progress progress::-webkit-progress-bar {
+  background: var(--bg-surface-elevated);
+}
+
+.region-progress progress::-webkit-progress-value {
+  background: var(--glow);
+}
+
+.region-progress progress::-moz-progress-bar {
+  background: var(--glow);
+}
+
+/* Narrow screens: nav becomes one scrollable row under the brand instead of a tall stack. */
+@media (max-width: 640px) {
+  .header-inner {
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .site-nav {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+
+  .nav-link {
+    white-space: nowrap;
+  }
+}
+
+.ex-region-card[hidden] {
+  display: none;
+}
+
+.ex-transfer-label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.ex-transfer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.ex-import-label {
+  cursor: pointer;
+}
+
+/* The file input is visually hidden, so show its keyboard focus on the label. */
+.ex-import-label:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+#ex-results {
+  margin-bottom: 1.25rem;
+}
+
+.filter-group .ex-import-label {
+  font-size: inherit;
+  letter-spacing: normal;
+  color: inherit;
 }

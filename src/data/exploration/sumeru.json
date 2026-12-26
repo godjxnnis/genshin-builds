@@ -1,0 +1,297 @@
+{
+  "name": "Sumeru",
+  "order": 4,
+  "version": "3.0",
+  "accent": "#8fdc4a",
+  "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3484.00,-5179.50&zoom=-2.00",
+  "overview": {
+    "text": "Sumeru, the nation of Wisdom in the southwest of Teyvat, is split into a dense rainforest and a vast desert. Rainforest puzzles use Dendro, Four-Leaf Sigils and the Aranara; the desert is full of ruins and King Deshret's legacy.",
+    "verified": false
+  },
+  "unlock": [
+    {
+      "text": "Reach Adventure Rank 35 and start Chapter III Act I, \"Through Mists of Smoke and Forests Dark\".",
+      "verified": false
+    },
+    {
+      "text": "After \"Song of the Dragon and Freedom\" a Teleport Waypoint in the Realm of Farakhkert in Sumeru's desert unlocks by itself.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/fontaine-region-guide",
+      "verified": true
+    },
+    {
+      "text": "The Aranyaka World Quest series in Vanarana unlocks much of the rainforest's exploration.",
+      "verified": false
+    }
+  ],
+  "areas": [
+    {
+      "name": "Lokapala Jungle",
+      "version": "3.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2011.00,-3164.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Mawtiyima Forest"
+      ]
+    },
+    {
+      "name": "Avidya Forest",
+      "version": "3.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2753.00,-3283.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Yazadaha Pool",
+        "Sumeru City",
+        "Chatrakam Cave",
+        "Alcazarzaray",
+        "Chinvat Ravine",
+        "Gandha Hill",
+        "Gandharva Ville"
+      ]
+    },
+    {
+      "name": "Vissudha Field",
+      "version": "3.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3034.00,-4031.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Pardis Dhyai",
+        "Yasna Monument"
+      ]
+    },
+    {
+      "name": "Vanarana",
+      "version": "3.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2484.00,-4308.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Bayda Harbor"
+      ]
+    },
+    {
+      "name": "Ardravi Valley",
+      "version": "3.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3788.00,-2963.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Devantaka Mountain",
+        "Vimara Village",
+        "Port Ormos"
+      ]
+    },
+    {
+      "name": "Ashavan Realm",
+      "version": "3.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4012.00,-4057.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Apam Woods",
+        "Ruins of Dahri",
+        "Caravan Ribat"
+      ]
+    },
+    {
+      "name": "Lost Nursery",
+      "version": "3.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3058.00,-4678.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false,
+      "places": [
+        "Fane of Ashvattha",
+        "Old Vanarana"
+      ]
+    },
+    {
+      "name": "Land of Lower Setekh",
+      "version": "3.1",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4106.00,-5141.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Dar al-Shifa",
+        "Aaru Village",
+        "Abdju Pit",
+        "Khaj-Nisut"
+      ]
+    },
+    {
+      "name": "Land of Upper Setekh",
+      "version": "3.1",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=5377.00,-5305.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Valley of Dahri"
+      ]
+    },
+    {
+      "name": "Hypostyle Desert",
+      "version": "3.1",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4660.00,-6267.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Khemenu Temple",
+        "The Mausoleum of King Deshret",
+        "The Dune of Elusion",
+        "The Dune of Magma",
+        "The Dune of Carouses",
+        "Sobek Oasis"
+      ]
+    },
+    {
+      "name": "Desert of Hadramaveth",
+      "version": "3.4",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3062.00,-5973.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Tanit Camps",
+        "Wadi Al-Majuj",
+        "Passage of Ghouls",
+        "The Sands of Al-Azif",
+        "Dunes of Steel",
+        "Debris of Panjvahe",
+        "Wounded Shin Valley",
+        "Qusayr Al-Inkhida'",
+        "The Sands of Three Canals",
+        "Mt. Damavand",
+        "Safhe Shatranj"
+      ]
+    },
+    {
+      "name": "Realm of Farakhkert",
+      "version": "3.6",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1644.50,-6490.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Hills of Barsom",
+        "Asipattravana Swamp",
+        "Vourukasha Oasis"
+      ]
+    },
+    {
+      "name": "Gavireh Lajavard",
+      "version": "3.6",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1710.50,-7382.50&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Samudra Coast",
+        "Gate of Zulqarnain",
+        "Tunigi Hollow",
+        "Temir Mountains"
+      ]
+    }
+  ],
+  "mechanics": [
+    {
+      "name": "Four-Leaf Sigils",
+      "text": "Green sigils you can grapple to and swing between.",
+      "verified": false,
+      "solution": "Press the interact key when a sigil is in range to pull yourself to it."
+    },
+    {
+      "name": "Dendrogranum",
+      "text": "Dendro seeds from plants that make certain mushrooms bounce or open.",
+      "verified": false,
+      "solution": "Carry a Dendrogranum to the matching plant or mushroom and use it there."
+    },
+    {
+      "name": "Aranara",
+      "text": "Small forest spirits whose quests and songs open hidden paths.",
+      "verified": false,
+      "solution": "Follow the Aranyaka quest series; many rainforest secrets only appear after it."
+    }
+  ],
+  "statue": [
+    {
+      "text": "Dendroculi level the Statues of The Seven in Sumeru.",
+      "verified": false
+    },
+    {
+      "text": "The Tree of Dreams in Vimara Village is Sumeru's offering system with rewards per level.",
+      "verified": false
+    }
+  ],
+  "characters": [
+    {
+      "text": "Nahida's Elemental Skill can reach and mark targets from a distance, handy for Dendro puzzles.",
+      "verified": false
+    },
+    {
+      "text": "A Dendro character triggers Dendro monuments and plants.",
+      "verified": false
+    }
+  ],
+  "gadgets": [
+    {
+      "text": "Dendroculus Resonance Stone: points toward Dendroculi near you.",
+      "verified": false
+    }
+  ],
+  "checklist": [
+    {
+      "id": "waypoints",
+      "text": "Unlock every Teleport Waypoint and Statue of The Seven in rainforest and desert.",
+      "verified": false
+    },
+    {
+      "id": "dendroculi",
+      "text": "Collect all Dendroculi and max the Statue.",
+      "verified": false
+    },
+    {
+      "id": "tree-of-dreams",
+      "text": "Raise the Tree of Dreams to its maximum level.",
+      "verified": false
+    },
+    {
+      "id": "aranyaka",
+      "text": "Finish the Aranyaka World Quest series.",
+      "verified": false
+    },
+    {
+      "id": "reputation",
+      "text": "Raise Sumeru Reputation to its maximum level.",
+      "verified": false
+    },
+    {
+      "id": "exploration-100",
+      "text": "Reach 100% exploration progress in every area, as shown on the in-game map.",
+      "verified": false
+    }
+  ]
+}

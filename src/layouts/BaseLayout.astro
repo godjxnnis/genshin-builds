@@ -18,7 +18,9 @@ const mechanicsHref = `${baseUrl}reactions-and-mechanics/`;
 const isMechanicsActive = currentPath.includes('/reactions-and-mechanics');
 const teamBuilderHref = `${baseUrl}team-builder/`;
 const isTeamBuilderActive = currentPath.includes('/team-builder');
-const isHomeActive = !isMechanicsActive && !isTeamBuilderActive;
+const explorationHref = `${baseUrl}exploration/`;
+const isExplorationActive = currentPath.includes('/exploration');
+const isHomeActive = !isMechanicsActive && !isTeamBuilderActive && !isExplorationActive;
 ---
 
 <!doctype html>
@@ -52,6 +54,9 @@ const isHomeActive = !isMechanicsActive && !isTeamBuilderActive;
           <a class={`nav-link ${isTeamBuilderActive ? 'is-active' : ''}`} href={teamBuilderHref}>
             Team Builder
           </a>
+          <a class={`nav-link ${isExplorationActive ? 'is-active' : ''}`} href={explorationHref}>
+            Exploration
+          </a>
         </nav>
       </div>
     </header>
@@ -59,5 +64,12 @@ const isHomeActive = !isMechanicsActive && !isTeamBuilderActive;
     <main class="container">
       <slot />
     </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        Genshin Helper is an unofficial fan project and is not affiliated with or endorsed by HoYoverse.
+        Genshin Impact and all related names and content are trademarks and copyright of HoYoverse.
+      </div>
+    </footer>
   </body>
 </html>

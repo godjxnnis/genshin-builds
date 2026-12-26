@@ -1,0 +1,234 @@
+{
+  "name": "Snezhnaya",
+  "order": 8,
+  "version": "7.0",
+  "accent": "#9fe7ff",
+  "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-6842.00,-6115.50&zoom=-2.00",
+  "overview": {
+    "text": "Snezhnaya, the nation of the Cryo Archon in the far north, is a land of tundra, frozen cities and the royal palace. The cold drains Kresnik Energy, so exploring means moving between heat sources and building Prime Ice devices.",
+    "verified": false
+  },
+  "unlock": [
+    {
+      "text": "Reach Adventure Rank 18 and finish the Prologue Act III \"Song of the Dragon and Freedom\". A Teleport Waypoint in Volkodlak Tundra then unlocks by itself. No other nation is required.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true
+    },
+    {
+      "text": "The story begins with Chapter VII Act I, \"Everwinter Without Mercy\".",
+      "source": "https://genshin.mgame.gg/guides/how-to-get-to-snezhnaya",
+      "verified": true
+    },
+    {
+      "text": "Before \"Gunfire in the Silent Lands\" only a strip around Sretomorozsk is safe; after it you can go anywhere in Snezhnaya.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Flamefeather Valley opens through \"In the Dwelling of Life\", White Birch Snowgrave through \"Her Palace Collapses into the Blizzard\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Novokitezhgrad and Wingspan Peak (7.2): the guide names \"An Ancient Song of Flowing Crystal\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true
+    }
+  ],
+  "areas": [
+    {
+      "name": "Volkodlak Tundra",
+      "version": "7.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-5796.00,-8387.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Sretomorozsk",
+        "Huntsman's Cabin",
+        "Rankova Zorya"
+      ]
+    },
+    {
+      "name": "Everfrozen Earth",
+      "version": "7.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-6754.00,-7880.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Svetloledovka",
+        "Morepesok",
+        "Sanctuary of Grief",
+        "Glupov",
+        "Snezhnograd",
+        "Zapolyarny Palace",
+        "Druzhna HQ",
+        "Korolevskiy Theater",
+        "Central Station"
+      ]
+    },
+    {
+      "name": "Fellfrost Peak",
+      "version": "7.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-5912.50,-7067.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Tidesong Cavern",
+        "House of Hesperides",
+        "Jack Frost Village"
+      ]
+    },
+    {
+      "name": "Flamefeather Valley",
+      "version": "7.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-6514.00,-9328.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "White Birch Snowgrave",
+      "version": "7.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-7850.00,-6266.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Pale Crown Palace",
+        "Pilgrimage to the Sacred Gorge"
+      ]
+    },
+    {
+      "name": "Novokitezhgrad",
+      "version": "7.2",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-7080.00,-4807.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map, added in 7.2.",
+      "verified": true,
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "places": [
+        "Byaroza Station",
+        "The Central Hub",
+        "Port Belovodye"
+      ]
+    },
+    {
+      "name": "Wingspan Peak",
+      "version": "7.2",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-7437.50,-3126.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map, added in 7.2.",
+      "verified": true,
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "places": [
+        "Teplo Oasis",
+        "Hallowed Plain",
+        "Star-Piercing Canyon",
+        "Old Kitezhgrad"
+      ]
+    }
+  ],
+  "mechanics": [
+    {
+      "name": "Kresnik Energy and cold",
+      "text": "The orange bar above your HP protects the party from cold. Once it is empty, cold builds up: never in Normal areas, after 100 s in Cold, 33 s in Frigid and 1 s in Subzero. Swimming fills the cold bar much faster.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true,
+      "solution": "Refill at Kresnik Kristall (60%), Kresnik's Torch (60% every 10 s) or Ledobugs (40%). A Polestar Field lifts the bar to 30%."
+    },
+    {
+      "name": "Prime Ice devices",
+      "text": "Prime Ice from blue deposits (up to 400 units) builds devices such as Cube, Basic Heat Source, Link Mechanism, Grappling Gun and Launching Platform.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true,
+      "solution": "Use the Grappling Gun on hooks, and place a Link Mechanism at the foot of long climbs. Temporary blueprints vanish when you walk away."
+    },
+    {
+      "name": "Jack Frost Village",
+      "text": "A stuck Jack Frost needs freeing.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true,
+      "solution": "Take one Launching Platform down to free it."
+    }
+  ],
+  "statue": [
+    {
+      "text": "Cryoculi level the Statue of The Seven: 230 in the open world, enough for level 9. Level 10 is not reachable yet.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Statue rewards include an Acquaint Fate at level 2 and Shrine of Depths keys at levels 4, 6, 8 and 9.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Meeting Points replace reputation; levels cost Cryo Sigils (20 to 60 per level).",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true
+    }
+  ],
+  "characters": [
+    {
+      "text": "Anastasya keeps the party warm and Mitya builds Basic Heat Sources without using energy. Neither is required.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true
+    }
+  ],
+  "gadgets": [
+    {
+      "text": "Cryoculus Resonance Stone: points toward Cryoculi near you.",
+      "verified": false
+    }
+  ],
+  "checklist": [
+    {
+      "id": "waypoints",
+      "text": "Unlock every Teleport Waypoint and Statue of The Seven.",
+      "verified": false
+    },
+    {
+      "id": "cryoculi",
+      "text": "Collect all 230 Cryoculi (Statue level 9).",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true
+    },
+    {
+      "id": "meeting-points",
+      "text": "Raise every Meeting Point to level 5.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true
+    },
+    {
+      "id": "gunfire",
+      "text": "Finish \"Gunfire in the Silent Lands\" to open all of Snezhnaya.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true
+    },
+    {
+      "id": "shadow-realm",
+      "text": "Raise the Shadow Realm Analyzer to its top level (72 Wingdrops).",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true
+    },
+    {
+      "id": "legends",
+      "text": "Defeat the three Local Legends in the 7.0 areas.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/snezhnaya-region-guide",
+      "verified": true
+    },
+    {
+      "id": "exploration-100",
+      "text": "Reach 100% exploration progress in every area, as shown on the in-game map.",
+      "verified": false
+    }
+  ]
+}

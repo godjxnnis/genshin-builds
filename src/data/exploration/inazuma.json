@@ -1,0 +1,269 @@
+{
+  "name": "Inazuma",
+  "order": 3,
+  "version": "2.0",
+  "accent": "#c58cff",
+  "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=6622.50,1883.00&zoom=-2.00",
+  "overview": {
+    "text": "Inazuma, the nation of Eternity, is an island chain in the east of Teyvat. Each island has its own hazard, from Electro barriers to thunderstorms and fog, and most exploration revolves around Electrogranum. Enkanomiya is a separate map under the sea.",
+    "verified": false
+  },
+  "unlock": [
+    {
+      "text": "Reach Adventure Rank 30 and finish the short act \"Autumn Winds, Scarlet Leaves\". Then start \"Setting Sail\" with Katheryne in Liyue Harbor; a ship takes you to Inazuma.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    },
+    {
+      "text": "The storm around Inazuma clears for good after the Archon Quest \"Transient Dreams\". Almost all island content needs the Archon Quest \"Ritou Escape Plan\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Tsurumi Island opens after the World Quest \"Seirai Stormchasers\"; the island itself is the World Quest \"Through the Mists\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Enkanomiya is reached through the World Quest \"The Moon-Bathed Deep\", which starts with Tsuyuko at Mouun Shrine on Watatsumi Island.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    }
+  ],
+  "areas": [
+    {
+      "name": "Narukami Island",
+      "version": "2.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4935.00,3512.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Jinren Island",
+        "Grand Narukami Shrine: Sacred Sakura",
+        "Inazuma City",
+        "Amakane Island",
+        "Byakko Plain",
+        "Konda Village",
+        "Ritou",
+        "Mt. Yougou",
+        "Chinju Forest",
+        "Kamisato Estate",
+        "Araumi"
+      ]
+    },
+    {
+      "name": "Kannazuka",
+      "version": "2.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=5836.00,2464.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Tatarasuna",
+        "Kujou Encampment"
+      ]
+    },
+    {
+      "name": "Yashiori Island",
+      "version": "2.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=6068.00,1435.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Nazuchi Beach",
+        "Musoujin Gorge",
+        "Fort Mumei",
+        "Higi Village",
+        "Serpent's Head",
+        "Jakotsu Mine",
+        "Fort Fujitou"
+      ]
+    },
+    {
+      "name": "Watatsumi Island",
+      "version": "2.1",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=6124.00,71.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Bourou Village",
+        "Sangonomiya Shrine",
+        "Suigetsu Pool",
+        "Mouun Shrine"
+      ]
+    },
+    {
+      "name": "Seirai Island",
+      "version": "2.1",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=6976.00,3466.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Fort Hiraumi",
+        "Amakumo Peak",
+        "Koseki Village",
+        "Seiraimaru",
+        "Asase Shrine"
+      ]
+    },
+    {
+      "name": "Tsurumi Island",
+      "version": "2.2",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=8602.50,2169.50&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true,
+      "places": [
+        "Chirai Shrine",
+        "Shirikoro Peak",
+        "Autake Plains",
+        "Oina Beach",
+        "Mt. Kanna",
+        "Wakukau Shoal",
+        "Moshiri Ceremonial Site"
+      ]
+    },
+    {
+      "name": "Enkanomiya",
+      "version": "2.4",
+      "kind": "separate-map",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/7",
+      "text": "Separate map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    }
+  ],
+  "mechanics": [
+    {
+      "name": "Electrogranum",
+      "text": "Thunder Sakura Boughs give an Electrogranum that follows you. While you carry it you can pass thunder barriers, fly between Thunder Spheres and stand in Balethunder for a while.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true,
+      "solution": "Pick one up at the nearest Thunder Sakura Bough before a barrier or Balethunder field, then move quickly: it lasts 15 seconds at first and 20 seconds from Sacred Sakura level 7."
+    },
+    {
+      "name": "Thunder barriers",
+      "text": "Barriers come in three strengths. The middle ones need Sacred Sakura level 17 and the strongest level 37.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true,
+      "solution": "Level the Sacred Sakura first if an Electrogranum does not get you through."
+    },
+    {
+      "name": "Orobashi's Legacy mirrors (Yashiori Island)",
+      "text": "The World Quest starts with Kaji near Fort Fujitou. In Musoujin Gorge: turn the stone mound 3 times, the nearest mirror 3 times, raise that mirror once, then hit the mound.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true,
+      "solution": "If the mirror puzzle on the water between Higi Village and Serpent's Head does not react, log out and in again and turn the mirrors once more (known bug)."
+    },
+    {
+      "name": "Tatara Tales (Kannazuka)",
+      "text": "A seven-day World Quest that starts with Toranosuke and Miyuki at Kujou Encampment. Day 1 is destroying three rifts at Mikage Furnace with Kamuijima Cannons.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true,
+      "solution": "Do one day at a time and check the map item in your inventory: it has no map marker."
+    }
+  ],
+  "statue": [
+    {
+      "text": "Electroculi level the Statues of The Seven. There are 181 on the islands, one more than the Statues need. The maxed Statue gives the achievement \"Eternal Thunder\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Sacred Sakura at the Grand Narukami Shrine: hand in Electro Sigils, 25 per level, 50 levels, 1,250 in total. Rewards include 2 Intertwined Fates every 10 levels, Crowns of Insight at levels 5, 15, 25, 35 and 45, and Shrine of Depths keys at 8, 18, 28 and 38.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    }
+  ],
+  "characters": [
+    {
+      "text": "An Electro character adds a strike from the Electrogranum from Sacred Sakura level 10.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Characters with fast movement (for example Kamisato Ayaka's sprint or Yelan) make the short Electrogranum timer easier.",
+      "verified": false
+    }
+  ],
+  "gadgets": [
+    {
+      "text": "Electroculus Resonance Stone: points toward Electroculi near you.",
+      "verified": false
+    },
+    {
+      "text": "Portable Waypoint: a temporary waypoint before long barrier or Balethunder runs.",
+      "verified": false
+    }
+  ],
+  "checklist": [
+    {
+      "id": "waypoints",
+      "text": "Unlock every Teleport Waypoint and Statue of The Seven on all six islands.",
+      "verified": false
+    },
+    {
+      "id": "electroculi",
+      "text": "Collect all 181 Electroculi and max the Statue (\"Eternal Thunder\").",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    },
+    {
+      "id": "sacred-sakura",
+      "text": "Raise the Sacred Sakura to level 50 (\"Divine Roots\").",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    },
+    {
+      "id": "orobashi",
+      "text": "Finish \"Orobashi's Legacy\" on Yashiori Island.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    },
+    {
+      "id": "tatara",
+      "text": "Finish \"Tatara Tales\" in Kannazuka.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    },
+    {
+      "id": "seirai",
+      "text": "Finish \"Seirai Stormchasers\" on Seirai Island.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    },
+    {
+      "id": "tsurumi",
+      "text": "Finish \"Through the Mists\" on Tsurumi Island.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    },
+    {
+      "id": "enkanomiya",
+      "text": "Open Enkanomiya with \"The Moon-Bathed Deep\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    },
+    {
+      "id": "shrines",
+      "text": "Open all ten Inazuma Shrines of Depths.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/inazuma-region-guide",
+      "verified": true
+    },
+    {
+      "id": "exploration-100",
+      "text": "Reach 100% exploration progress in every area, as shown on the in-game map.",
+      "verified": false
+    }
+  ]
+}

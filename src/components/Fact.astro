@@ -1,0 +1,16 @@
+---
+interface Props {
+  fact: { text: string; source?: string; verified: boolean };
+}
+const { fact } = Astro.props;
+---
+
+<span>{fact.text}</span>
+{!fact.verified && (
+  <span class="ex-unverified" title="Not yet checked against a source. Confirm in game before relying on it.">Unverified</span>
+)}
+{fact.source && (
+  <a class="ex-source" href={fact.source} target="_blank" rel="noopener noreferrer">
+    {fact.verified ? 'Source' : 'Lead'}<span class="sr-only"> (opens in a new tab)</span>
+  </a>
+)}
