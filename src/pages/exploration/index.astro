@@ -1,0 +1,53 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { getBaseUrl } from '../../lib/icons';
+
+const baseUrl = getBaseUrl();
+const regions = (await getCollection('exploration')).sort((a, b) => a.data.order - b.data.order);
+const areaCount = regions.reduce((sum, r) => sum + r.data.areas.length, 0);
+---
+
+<BaseLayout
+  title="Exploration – Genshin Helper"
+  description="Exploration guides for every Genshin Impact region up to Version 7.3, with areas, puzzles, Statue rewards and a 100% checklist."
+>
+  <h1>Exploration</h1>
+  <p class="page-lead">
+    Guides for all {regions.length} regions and {areaCount} areas and separate maps up to Version 7.3.
+    Map links open the official HoYoLAB interactive map. Facts marked <span class="ex-unverified">Unverified</span>
+    have not been checked against a source yet.
+  </p>
+
+  <ul class="ex-regions">
+    {regions.map((region) => {
+      const r = region.data;
+      const separate = r.areas.filter((a) => a.kind === 'separate-map');
+      return (
+        <li class="ex-region-card" style={`--glow: ${r.accent}`}>
+          <div class="ex-stop-head">
+            <h2><a href={`${baseUrl}exploration/${region.id}/`}>{r.name}</a></h2>
+            <span class="ex-tag">{r.version}</span>
+          </div>
+          <p class="ex-note">
+            {r.areas.length - separate.length} areas
+            {separate.length > 0 && <> · separate maps: {separate.map((a) => a.name).join(', ')}</>}
+          </p>
+          {r.checklist.length > 0 ? (
+            <div class="region-progress">
+              <progress max="100" value="0" aria-label={`${r.name} progress`}></progress>
+              <span data-progress-region={region.id} data-ids={r.checklist.map((i) => i.id).join(' ')}>0%</span>
+            </div>
+          ) : (
+            <p class="ex-note">Guide not written yet</p>
+          )}
+        </li>
+      );
+    })}
+  </ul>
+
+  <script>
+    import { renderProgressBadges } from '../../scripts/exploration-progress';
+    renderProgressBadges();
+  </script>
+</BaseLayout>

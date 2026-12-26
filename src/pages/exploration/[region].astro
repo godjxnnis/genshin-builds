@@ -1,0 +1,158 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Fact from '../../components/Fact.astro';
+import { getBaseUrl } from '../../lib/icons';
+
+export async function getStaticPaths() {
+  const regions = await getCollection('exploration');
+  return regions.map((region) => ({ params: { region: region.id }, props: { region } }));
+}
+
+const { region } = Astro.props;
+const r = region.data;
+const baseUrl = getBaseUrl();
+const checklistIds = r.checklist.map((item) => item.id).join(' ');
+const sections = [
+  ['unlock', 'Unlock', r.unlock.length],
+  ['areas', 'Areas', r.areas.length],
+  ['mechanics', 'Mechanics & Puzzles', r.mechanics.length],
+  ['statue', 'Statue & Oculi', r.statue.length],
+  ['helpers', 'Characters & Gadgets', r.characters.length + r.gadgets.length],
+  ['checklist', 'Checklist', r.checklist.length],
+].filter(([, , count]) => count);
+---
+
+<BaseLayout
+  title={`${r.name} Exploration Guide – Genshin Helper`}
+  description={`How to unlock and fully explore ${r.name} in Genshin Impact: areas in order, puzzles, Statue rewards, helpful characters and a 100% checklist.`}
+>
+  <div class="ex-page" data-region={region.id} style={`--glow: ${r.accent}`}>
+    <div class="detail-topbar">
+      <a class="back-link" href={`${baseUrl}exploration/`}>&larr; All regions</a>
+    </div>
+
+    <header class="ex-hero">
+      <p class="ex-eyebrow">Region · since Version {r.version}</p>
+      <h1>{r.name}</h1>
+      <p class="ex-lead"><Fact fact={r.overview} /></p>
+      <div class="ex-hero-actions">
+        {r.mapUrl && (
+          <a class="ex-map-link" href={r.mapUrl} target="_blank" rel="noopener noreferrer">
+            Open {r.name} on the official map<span class="sr-only"> (opens in a new tab)</span>
+          </a>
+        )}
+        {r.checklist.length > 0 && (
+          <div class="region-progress">
+            <label for="ex-progress">Your progress</label>
+            <progress id="ex-progress" max="100" value="0"></progress>
+            <span data-progress-region={region.id} data-ids={checklistIds}>0%</span>
+          </div>
+        )}
+      </div>
+    </header>
+
+    {sections.length > 0 && (
+      <nav class="jump-nav" aria-label="Jump to section">
+        {sections.map(([id, label]) => <a href={`#${id}`}>{label}</a>)}
+      </nav>
+    )}
+
+    <div class="build-sections">
+      {r.unlock.length > 0 && (
+        <section class="guide-block" id="unlock">
+          <h2>Unlock &amp; required quests</h2>
+          <ul class="ex-list">{r.unlock.map((f) => <li><Fact fact={f} /></li>)}</ul>
+        </section>
+      )}
+
+      {r.areas.length > 0 && (
+        <section class="guide-block" id="areas">
+          <h2>Areas in recommended order</h2>
+          <ol class="ex-route">
+            {r.areas.map((a) => (
+              <li class="ex-stop">
+                <div class="ex-stop-head">
+                  <h3>{a.name}</h3>
+                  <span class="ex-tag">{a.version}</span>
+                  {a.kind === 'separate-map' && <span class="ex-tag">Separate map</span>}
+                </div>
+                <p class="ex-stop-text"><Fact fact={a} /></p>
+                {a.mapUrl && (
+                  <a class="ex-map-link ex-map-link-small" href={a.mapUrl} target="_blank" rel="noopener noreferrer">
+                    Open on map<span class="sr-only">: {a.name} (opens in a new tab)</span>
+                  </a>
+                )}
+              </li>
+            ))}
+          </ol>
+        </section>
+      )}
+
+      {r.mechanics.length > 0 && (
+        <section class="guide-block" id="mechanics">
+          <h2>Exploration mechanics &amp; puzzles</h2>
+          <div class="ex-cards">
+            {r.mechanics.map((m) => (
+              <article class="ex-card">
+                <h3>{m.name}</h3>
+                <p><Fact fact={m} /></p>
+                <p><strong>How to solve:</strong> {m.solution}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {r.statue.length > 0 && (
+        <section class="guide-block" id="statue">
+          <h2>Statue of The Seven &amp; oculi</h2>
+          <ul class="ex-list">{r.statue.map((f) => <li><Fact fact={f} /></li>)}</ul>
+        </section>
+      )}
+
+      {r.characters.length + r.gadgets.length > 0 && (
+        <section class="guide-block" id="helpers">
+          <h2>Useful characters &amp; gadgets</h2>
+          <div class="ex-cards">
+            {r.characters.length > 0 && (
+              <article class="ex-card">
+                <h3>Characters</h3>
+                <ul class="ex-list">{r.characters.map((f) => <li><Fact fact={f} /></li>)}</ul>
+              </article>
+            )}
+            {r.gadgets.length > 0 && (
+              <article class="ex-card">
+                <h3>Gadgets</h3>
+                <ul class="ex-list">{r.gadgets.map((f) => <li><Fact fact={f} /></li>)}</ul>
+              </article>
+            )}
+          </div>
+        </section>
+      )}
+
+      {r.checklist.length > 0 && (
+        <section class="guide-block" id="checklist">
+          <h2>Checklist to 100%</h2>
+          <p class="ex-note">Ticks are saved in this browser only.</p>
+          <ul class="ex-checklist">
+            {r.checklist.map((item) => (
+              <li>
+                <input type="checkbox" id={`check-${item.id}`} data-check-id={item.id} />
+                <label for={`check-${item.id}`}><Fact fact={item} /></label>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+    </div>
+  </div>
+
+  <script>
+    import { initRegionChecklist } from '../../scripts/exploration-progress';
+    import { initJumpNav } from '../../scripts/jump-nav';
+    const regionId = document.querySelector<HTMLElement>('.ex-page')?.dataset.region;
+    if (regionId) initRegionChecklist(regionId);
+    initJumpNav();
+  </script>
+</BaseLayout>

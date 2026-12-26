@@ -3,6 +3,7 @@
   "order": 7,
   "version": "Luna I (6.0)",
   "accent": "#b8c4ff",
+  "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-1597.00,-10488.00&zoom=-2.00",
   "overview": {
     "text": "Guide for this region is not written yet.",
     "verified": false
@@ -13,7 +14,8 @@
       "name": "Lempo Isle",
       "version": "Luna I (6.0)",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=270.00,-10200.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
       "verified": true
     },
@@ -21,7 +23,8 @@
       "name": "Hiisi Island",
       "version": "Luna I (6.0)",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=355.00,-11490.50&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
       "verified": true
     },
@@ -29,7 +32,8 @@
       "name": "Paha Isle",
       "version": "Luna I (6.0)",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-1142.00,-10840.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
       "verified": true
     },
@@ -37,7 +41,8 @@
       "name": "Voidsea Outlook",
       "version": "Luna IV (6.3)",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-3015.00,-10257.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
       "verified": true
     },
@@ -45,7 +50,8 @@
       "name": "Wavechaser Plain",
       "version": "Luna IV (6.3)",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-3412.00,-10627.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
       "verified": true
     },
@@ -53,7 +59,8 @@
       "name": "Ashveil Peak",
       "version": "Luna IV (6.3)",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-3969.50,-10665.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
       "verified": true
     },
@@ -61,7 +68,8 @@
       "name": "Dunanna Pit",
       "version": "Luna VIII (6.7)",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-3233.50,-9418.50&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
       "verified": true
     },
@@ -69,7 +77,8 @@
       "name": "Frost Moon",
       "version": "Luna VIII (6.7)",
       "kind": "separate-map",
-      "text": "Separate map layer.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/40",
+      "text": "Separate map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     }

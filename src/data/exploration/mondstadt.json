@@ -3,25 +3,74 @@
   "order": 1,
   "version": "1.0",
   "accent": "#5fe0c4",
+  "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-230.50,-46.00&zoom=-2.00",
   "overview": {
-    "text": "Guide for this region is not written yet.",
+    "text": "Mondstadt, the City of Freedom in the northeast of Teyvat, is where every journey starts. Open grassland, lakes and gentle hills make it the easiest region to explore, and most puzzles use Anemo and wind. Dragonspine adds a snowy mountain with its own cold mechanic, and Windrest Peak adds a new coast in the west together with the Temple of Space.",
     "verified": false
   },
-  "unlock": [],
+  "unlock": [
+    {
+      "text": "Open from the start of the game: the Prologue of the Archon Quest begins in Starfell Valley and leads you into Mondstadt city.",
+      "verified": false
+    },
+    {
+      "text": "Dragonspine can be reached on foot from Mondstadt at any time. Its Frostbearing Tree and most of its secrets are tied to the World Quest \"In the Mountains\".",
+      "verified": false
+    },
+    {
+      "text": "Windrest Peak is entered through Dornman Port, which was added in the Luna VI (6.5) update.",
+      "source": "https://gamerhour.net/guides/genshin-impact-how-to-unlock-temple-of-space-6-5-zone/",
+      "verified": true
+    },
+    {
+      "text": "Temple of Space: complete the World Quest \"The Wind Has Ceased\", which starts at the Teleport Waypoint north of Dornman Port. Its last step is at night (20:00 to 21:00) at the cemetery: investigate the Anemo Archon statue there to enter the Temple of Space.",
+      "source": "https://gamerhour.net/guides/genshin-impact-how-to-unlock-temple-of-space-6-5-zone/",
+      "verified": true
+    }
+  ],
   "areas": [
     {
-      "name": "Mondstadt (launch map)",
+      "name": "Starfell Valley",
       "version": "1.0",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-180.00,489.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": false
+    },
+    {
+      "name": "Windwail Highland",
+      "version": "1.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=266.00,-431.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
+    },
+    {
+      "name": "Galesong Hill",
+      "version": "1.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=606.00,729.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
+    },
+    {
+      "name": "Brightcrown Mountains",
+      "version": "1.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-330.00,-663.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
     },
     {
       "name": "Dragonspine",
       "version": "1.2",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1165.00,0.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -29,22 +78,155 @@
       "name": "Windrest Peak",
       "version": "Luna VI (6.5)",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-1374.00,-341.50&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
     {
       "name": "Temple of Space",
       "version": "Luna VI (6.5)",
-      "kind": "area",
-      "text": "Map area.",
+      "kind": "separate-map",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/37",
+      "text": "Separate map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
+    },
+    {
+      "name": "Golden Apple Archipelago",
+      "version": "1.6",
+      "kind": "separate-map",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/10",
+      "text": "Temporary summer event map, only open during its event versions.",
+      "verified": false
     }
   ],
-  "mechanics": [],
-  "statue": [],
-  "characters": [],
-  "gadgets": [],
-  "checklist": []
+  "mechanics": [
+    {
+      "name": "Wind currents",
+      "text": "Updrafts let you gain height while gliding.",
+      "verified": false,
+      "solution": "Glide into the rising current and hold the glide until you reach the top. Some currents only appear after you solve a nearby puzzle."
+    },
+    {
+      "name": "Seelie",
+      "text": "Small glowing spirits that wander back to their home, the Seelie Court.",
+      "verified": false,
+      "solution": "Walk close to the Seelie so it moves on, and follow it until it reaches its court. The court then gives a chest."
+    },
+    {
+      "name": "Elemental monuments",
+      "text": "Stone monuments that must be activated with a given element, often several within a short time.",
+      "verified": false,
+      "solution": "Check the symbol on each monument, then hit them with that element. Characters with ranged attacks or skills that reach several monuments at once make timed sets easier."
+    },
+    {
+      "name": "Shrines of Depths",
+      "text": "Sealed shrines that hold a chest.",
+      "verified": false,
+      "solution": "Open them with a Mondstadt Shrine of Depths Key. Keys come from Statue of The Seven levels and from Mondstadt Reputation."
+    },
+    {
+      "name": "Sheer Cold (Dragonspine)",
+      "text": "A cold gauge fills while you stay in the snow. When it is full you start losing HP.",
+      "verified": false,
+      "solution": "Warm up at campfires, braziers and other heat sources before moving on, and follow Warming Seelies between them."
+    },
+    {
+      "name": "Moth form (Temple of Space)",
+      "text": "A new mechanism in the Temple of Space turns you into a moth that can fly. It is used to reach the floating Anemo Archon statue.",
+      "source": "https://gachacentral.com/2026/04/07/how-to-unlock-the-temple-of-space-in-genshin-impact/",
+      "verified": true,
+      "solution": "Use the moth transformation where the Temple asks for it and fly to the floating statue."
+    }
+  ],
+  "statue": [
+    {
+      "text": "Offer Anemoculi at a Statue of The Seven to level it up. Levels raise your maximum Stamina and give Adventure EXP, Primogems and other rewards.",
+      "source": "https://www.gamesradar.com/genshin-impact-anemoculus-map-location",
+      "verified": false
+    },
+    {
+      "text": "Guides count 66 Anemoculi in Mondstadt. Only 65 are needed to max the Statue, so one stays in your inventory.",
+      "source": "https://www.icy-veins.com/genshin-impact/mondstadt-anemoculus",
+      "verified": false
+    },
+    {
+      "text": "Dragonspine has no Anemoculi. Collect Crimson Agate there and offer it to the Frostbearing Tree instead.",
+      "source": "https://www.icy-veins.com/genshin-impact/mondstadt-anemoculus",
+      "verified": false
+    }
+  ],
+  "characters": [
+    {
+      "text": "Venti or Kaedehara Kazuha: their Elemental Skills lift you high into the air, which saves long climbs to Anemoculi on cliffs.",
+      "verified": false
+    },
+    {
+      "text": "Kaeya: his Elemental Skill freezes water, so you can cross short stretches of lake on foot.",
+      "verified": false
+    },
+    {
+      "text": "A Pyro character: lights torches and burns thorns and wooden barriers.",
+      "verified": false
+    },
+    {
+      "text": "A Claymore user: breaks rocks that hide chests and paths.",
+      "verified": false
+    }
+  ],
+  "gadgets": [
+    {
+      "text": "Anemoculus Resonance Stone: points toward Anemoculi near you.",
+      "verified": false
+    },
+    {
+      "text": "Portable Waypoint: places your own temporary Teleport Waypoint, useful before long climbs in Dragonspine.",
+      "verified": false
+    }
+  ],
+  "checklist": [
+    {
+      "id": "waypoints",
+      "text": "Unlock every Teleport Waypoint and Statue of The Seven in Mondstadt, Dragonspine and Windrest Peak.",
+      "verified": false
+    },
+    {
+      "id": "statue-max",
+      "text": "Level the Mondstadt Statue of The Seven to its maximum with Anemoculi.",
+      "verified": false
+    },
+    {
+      "id": "anemoculi",
+      "text": "Collect every Anemoculus (guides count 66).",
+      "source": "https://www.icy-veins.com/genshin-impact/mondstadt-anemoculus",
+      "verified": false
+    },
+    {
+      "id": "frostbearing-tree",
+      "text": "Offer Crimson Agate until the Frostbearing Tree reaches its maximum level.",
+      "verified": false
+    },
+    {
+      "id": "shrines",
+      "text": "Open every Mondstadt Shrine of Depths.",
+      "verified": false
+    },
+    {
+      "id": "temple-of-space",
+      "text": "Unlock the Temple of Space by completing \"The Wind Has Ceased\".",
+      "source": "https://gamerhour.net/guides/genshin-impact-how-to-unlock-temple-of-space-6-5-zone/",
+      "verified": true
+    },
+    {
+      "id": "reputation",
+      "text": "Raise Mondstadt Reputation to its maximum level.",
+      "verified": false
+    },
+    {
+      "id": "exploration-100",
+      "text": "Reach 100% exploration progress in every area, as shown on the in-game map.",
+      "verified": false
+    }
+  ]
 }

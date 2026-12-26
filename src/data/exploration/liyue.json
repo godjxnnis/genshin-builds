@@ -3,6 +3,7 @@
   "order": 2,
   "version": "1.0",
   "accent": "#f2c14e",
+  "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1507.00,-1781.00&zoom=-2.00",
   "overview": {
     "text": "Guide for this region is not written yet.",
     "verified": false
@@ -10,18 +11,56 @@
   "unlock": [],
   "areas": [
     {
-      "name": "Liyue (launch map)",
+      "name": "Bishui Plain",
       "version": "1.0",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1049.00,-1291.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": false
+    },
+    {
+      "name": "Qiongji Estuary",
+      "version": "1.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1798.00,-884.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
+    },
+    {
+      "name": "Minlin",
+      "version": "1.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1697.00,-2369.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
+    },
+    {
+      "name": "Lisha",
+      "version": "1.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2962.00,-1753.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
+    },
+    {
+      "name": "Sea of Clouds",
+      "version": "1.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2822.00,-521.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
     },
     {
       "name": "The Chasm",
       "version": "2.6",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2993.00,-2518.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://en.wikipedia.org/wiki/Locations_of_Genshin_Impact",
       "verified": true
     },
@@ -29,7 +68,8 @@
       "name": "The Chasm: Underground Mines",
       "version": "2.6",
       "kind": "separate-map",
-      "text": "Separate map layer.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/9",
+      "text": "Separate map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -37,7 +77,8 @@
       "name": "Chenyu Vale: Upper Vale",
       "version": "4.4",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=23.00,-2739.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -45,7 +86,8 @@
       "name": "Chenyu Vale: Southern Mountain",
       "version": "4.4",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=815.00,-2747.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -53,7 +95,8 @@
       "name": "Mt. Laixin",
       "version": "4.4",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=817.00,-3566.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     }

@@ -3,6 +3,7 @@
   "order": 8,
   "version": "7.0",
   "accent": "#9fe7ff",
+  "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-6842.00,-6115.50&zoom=-2.00",
   "overview": {
     "text": "Guide for this region is not written yet.",
     "verified": false
@@ -13,7 +14,8 @@
       "name": "Everfrozen Earth",
       "version": "7.0",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-6754.00,-7880.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -21,7 +23,8 @@
       "name": "Fellfrost Peak",
       "version": "7.0",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-5912.50,-7067.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -29,7 +32,8 @@
       "name": "Flamefeather Valley",
       "version": "7.0",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-6514.00,-9328.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -37,7 +41,8 @@
       "name": "Volkodlak Tundra",
       "version": "7.0",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-5796.00,-8387.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -45,7 +50,8 @@
       "name": "White Birch Snowgrave",
       "version": "7.0",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-7850.00,-6266.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -53,14 +59,16 @@
       "name": "Novokitezhgrad",
       "version": "7.2",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-7080.00,-4807.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "verified": false
     },
     {
       "name": "Wingspan Peak",
       "version": "7.2",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-7437.50,-3126.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "verified": false
     }
   ],

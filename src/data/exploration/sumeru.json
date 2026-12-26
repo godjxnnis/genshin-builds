@@ -3,6 +3,7 @@
   "order": 4,
   "version": "3.0",
   "accent": "#8fdc4a",
+  "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3484.00,-5179.50&zoom=-2.00",
   "overview": {
     "text": "Guide for this region is not written yet.",
     "verified": false
@@ -10,26 +11,92 @@
   "unlock": [],
   "areas": [
     {
-      "name": "Sumeru Rainforest",
+      "name": "Lokapala Jungle",
       "version": "3.0",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2011.00,-3164.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": false
+    },
+    {
+      "name": "Avidya Forest",
+      "version": "3.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2753.00,-3283.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
+    },
+    {
+      "name": "Vissudha Field",
+      "version": "3.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3034.00,-4031.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
+    },
+    {
+      "name": "Vanarana",
+      "version": "3.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2484.00,-4308.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
+    },
+    {
+      "name": "Ashavan Realm",
+      "version": "3.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4012.00,-4057.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
+    },
+    {
+      "name": "Ardravi Valley",
+      "version": "3.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3788.00,-2963.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
+    },
+    {
+      "name": "Lost Nursery",
+      "version": "3.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3058.00,-4678.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
     },
     {
       "name": "Hypostyle Desert",
       "version": "3.1",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4660.00,-6267.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
     {
-      "name": "Setekh",
+      "name": "Land of Upper Setekh",
       "version": "3.1",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=5377.00,-5305.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Land of Lower Setekh",
+      "version": "3.1",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4106.00,-5141.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -37,7 +104,8 @@
       "name": "Desert of Hadramaveth",
       "version": "3.4",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3062.00,-5973.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -45,7 +113,8 @@
       "name": "Gavireh Lajavard",
       "version": "3.6",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1710.50,-7382.50&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -53,7 +122,8 @@
       "name": "Realm of Farakhkert",
       "version": "3.6",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1644.50,-6490.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     }

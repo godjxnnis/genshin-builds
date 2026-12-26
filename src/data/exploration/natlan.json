@@ -3,6 +3,7 @@
   "order": 6,
   "version": "5.0",
   "accent": "#ff7b54",
+  "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3242.50,-12107.00&zoom=-2.00",
   "overview": {
     "text": "Guide for this region is not written yet.",
     "verified": false
@@ -10,18 +11,47 @@
   "unlock": [],
   "areas": [
     {
-      "name": "Natlan (launch map)",
+      "name": "Coatepec Mountain",
       "version": "5.0",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4416.00,-8670.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": true
+      "verified": false
+    },
+    {
+      "name": "Toyac Springs",
+      "version": "5.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=5160.00,-9472.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
+    },
+    {
+      "name": "Basin of Unnumbered Flames",
+      "version": "5.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4146.00,-9755.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
+    },
+    {
+      "name": "Tequemecan Valley",
+      "version": "5.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3773.00,-8881.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": false
     },
     {
       "name": "Tezcatepetonco Range",
       "version": "5.2",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3919.00,-10443.50&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -29,7 +59,8 @@
       "name": "Quahuacan Cliff",
       "version": "5.2",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3513.00,-10309.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -37,7 +68,8 @@
       "name": "Ochkanatlan",
       "version": "5.2",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2680.00,-10666.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -45,15 +77,17 @@
       "name": "Atocpan",
       "version": "5.5",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=5234.00,-10853.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
     {
       "name": "Ancient Sacred Mountain",
       "version": "5.5",
-      "kind": "area",
-      "text": "Map area.",
+      "kind": "separate-map",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/36",
+      "text": "Separate map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     },
@@ -61,7 +95,8 @@
       "name": "Easybreeze Holiday Resort",
       "version": "5.8",
       "kind": "area",
-      "text": "Map area.",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1517.00,-15214.00&zoom=-1.00",
+      "text": "Area on the main Teyvat map.",
       "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
       "verified": true
     }
