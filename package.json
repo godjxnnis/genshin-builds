@@ -13,7 +13,8 @@
     "sync:index": "node scripts/sync-index.mjs",
     "verify": "node scripts/verify-data.mjs",
     "test": "node --test \"src/**/*.test.ts\"",
-    "check": "astro check"
+    "check": "astro check",
+    "sync:farming": "node scripts/sync-farming.mjs"
   },
   "dependencies": {
     "astro": "^7.4.14"

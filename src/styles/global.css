@@ -1659,3 +1659,29 @@ h3 {
   letter-spacing: normal;
   color: inherit;
 }
+
+/* Farming guide */
+.farming-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  align-items: start;
+}
+.farming-table { min-width: 0; }
+.farming-table caption {
+  text-align: left;
+  font-weight: 700;
+  padding: 0.68rem 0.9rem;
+}
+.farming-table .num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.farming-days { margin: 0 0 0.4rem; }
+.farming-note { margin: 0.6rem 0 0; font-size: 0.85rem; color: var(--text-muted); }
+@media (max-width: 640px) {
+  .farming-table thead th, .farming-table tbody td { padding-inline: 0.55rem; }
+  .farming-table tbody td { font-size: 0.82rem; }
+}
+.farming-table th.num { white-space: normal; }

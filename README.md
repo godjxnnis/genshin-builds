@@ -15,6 +15,7 @@ Unofficial fan project, not affiliated with or endorsed by HoYoverse. Genshin Im
 | `npm run build` | Static build into `dist/`; fails on invalid exploration data |
 | `npm run preview` | Serves the build under the GitHub Pages sub-path |
 | `npm run verify` | Checks character data and icon files |
+| `npm run sync:farming` | Regenerates `src/data/farming.json` (farming materials) from genshin-db. Needs `npm i --no-save genshin-db@5.2.18` first; fails if a character is missing there. Run it after adding a character. |
 
 Pushing to `main` builds and deploys to GitHub Pages (`.github/workflows/deploy.yml`) after tests and checks pass.
 
