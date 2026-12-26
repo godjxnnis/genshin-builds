@@ -5,54 +5,70 @@
   "accent": "#ff7b54",
   "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3242.50,-12107.00&zoom=-2.00",
   "overview": {
-    "text": "Guide for this region is not written yet.",
+    "text": "Natlan, the nation of War in the south of Teyvat, is a land of volcanoes, tribes and Saurians. Exploration revolves around Phlogiston and taking over Saurian bodies with different abilities. Ancient Sacred Mountain, the volcano, is a separate map.",
     "verified": false
   },
-  "unlock": [],
+  "unlock": [
+    {
+      "text": "Reach Adventure Rank 40 and start Chapter V Act I, \"Flowers Resplendent on the Sun-Scorched Sojourn\". With Quick Start, Adventure Rank 28 and \"A New Star Approaches\" are enough.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Tribe Reputation unlocks after \"Pilgrimage of the Return of the Sacred Flame\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Recommended World Quest order: \"Lost in the Woods\", \"Shadows of the Mountains\", \"Tale of Dreams Plucked From Fire\", \"Rite of the Bold\" and \"Revelations from the Past\", \"Lost Traveler in the Ashen Realm\", the volcano chains, then \"In the Footsteps of the Chosen of Dragons\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
+    }
+  ],
   "areas": [
-    {
-      "name": "Coatepec Mountain",
-      "version": "5.0",
-      "kind": "area",
-      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4416.00,-8670.00&zoom=-1.00",
-      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
-      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
-    },
-    {
-      "name": "Toyac Springs",
-      "version": "5.0",
-      "kind": "area",
-      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=5160.00,-9472.00&zoom=-1.00",
-      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
-      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
-    },
     {
       "name": "Basin of Unnumbered Flames",
       "version": "5.0",
       "kind": "area",
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4146.00,-9755.00&zoom=-1.00",
-      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
-      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "text": "Stadium of the Sacred Flame.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
     },
     {
       "name": "Tequemecan Valley",
       "version": "5.0",
       "kind": "area",
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3773.00,-8881.00&zoom=-1.00",
-      "text": "Area on the main Teyvat map. Version assumed from the launch of the region.",
-      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
-      "verified": false
+      "text": "Children of Echoes.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
+    },
+    {
+      "name": "Coatepec Mountain",
+      "version": "5.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=4416.00,-8670.00&zoom=-1.00",
+      "text": "Scions of the Canopy.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
+    },
+    {
+      "name": "Toyac Springs",
+      "version": "5.0",
+      "kind": "area",
+      "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=5160.00,-9472.00&zoom=-1.00",
+      "text": "People of the Springs.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
     },
     {
       "name": "Tezcatepetonco Range",
       "version": "5.2",
       "kind": "area",
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3919.00,-10443.50&zoom=-1.00",
-      "text": "Area on the main Teyvat map.",
-      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "text": "Masters of the Night-Wind.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
       "verified": true
     },
     {
@@ -60,8 +76,8 @@
       "version": "5.2",
       "kind": "area",
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=3513.00,-10309.00&zoom=-1.00",
-      "text": "Area on the main Teyvat map.",
-      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "text": "Flower-Feather Clan.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
       "verified": true
     },
     {
@@ -69,8 +85,8 @@
       "version": "5.2",
       "kind": "area",
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=2680.00,-10666.00&zoom=-1.00",
-      "text": "Area on the main Teyvat map.",
-      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "text": "Ruined island city; its World Quest is \"Lost Traveler in the Ashen Realm\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
       "verified": true
     },
     {
@@ -78,8 +94,8 @@
       "version": "5.5",
       "kind": "area",
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=5234.00,-10853.00&zoom=-1.00",
-      "text": "Area on the main Teyvat map.",
-      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "text": "Collective of Plenty.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
       "verified": true
     },
     {
@@ -87,8 +103,8 @@
       "version": "5.5",
       "kind": "separate-map",
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/36",
-      "text": "Separate map.",
-      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "text": "The volcano above Atocpan, with three World Quest chains.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
       "verified": true
     },
     {
@@ -96,14 +112,105 @@
       "version": "5.8",
       "kind": "area",
       "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=1517.00,-15214.00&zoom=-1.00",
-      "text": "Area on the main Teyvat map.",
-      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "text": "Far west of Natlan.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
       "verified": true
     }
   ],
-  "mechanics": [],
-  "statue": [],
-  "characters": [],
-  "gadgets": [],
-  "checklist": []
+  "mechanics": [
+    {
+      "name": "Saurian forms",
+      "text": "Walk up to a Spiritsconce or an adult Saurian to take over its body. Tepetlisaurus digs, Yumkasaurus grapples, Koholasaurus swims lava and rides Spiritways, Qucusaurus flies through Recon Rings, Iktomisaurus sees hidden things and Tatankasaurus breaks Pulverite.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true,
+      "solution": "Pick the Saurian whose ability the obstacle needs; a nearby Spiritsconce usually offers the right one."
+    },
+    {
+      "name": "Phlogiston",
+      "text": "A second bar that fuels Natlan abilities. Orange crystals, balloons and hot gas refill it. Liquid Phlogiston is lava, and a Coagulation Pearl makes it solid.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true,
+      "solution": "Refill at crystals and gas vents before long flights or lava crossings."
+    },
+    {
+      "name": "Between Pledge and Forgettance",
+      "text": "In \"Revelations from the Past\" you stand on two plates at once.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true,
+      "solution": "Put the human in the orange circle and your Saurian in the green one, then switch to open the barrier."
+    }
+  ],
+  "statue": [
+    {
+      "text": "Pyroculi level the Statues of The Seven: 249 in the open world and 22 in the volcano, one more than needed. The Statues cannot be maxed without the volcano.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Tablet of Tona at the Temple of Pax: offer Pyro Sigils, 30 per level, 50 levels, 1,500 in total, for 2,500 Primogems and 20 Acquaint Fates overall, plus Crowns of Insight at levels 5, 15, 25, 35 and 45.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
+    }
+  ],
+  "characters": [
+    {
+      "text": "Mavuika replaces four of the six tribe abilities for getting around; keep her in the team if you have her.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
+    }
+  ],
+  "gadgets": [
+    {
+      "text": "Pyroculus Resonance Stone: points toward Pyroculi near you.",
+      "verified": false
+    }
+  ],
+  "checklist": [
+    {
+      "id": "waypoints",
+      "text": "Unlock every Teleport Waypoint and Statue of The Seven, including the volcano.",
+      "verified": false
+    },
+    {
+      "id": "pyroculi",
+      "text": "Collect all Pyroculi (249 open world, 22 volcano) and max the Statue.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
+    },
+    {
+      "id": "tona",
+      "text": "Raise the Tablet of Tona to level 50.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
+    },
+    {
+      "id": "tribes",
+      "text": "Raise all six Tribe Reputations to level 4.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
+    },
+    {
+      "id": "legends",
+      "text": "Defeat all 21 Local Legends.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
+    },
+    {
+      "id": "secret-spaces",
+      "text": "Clear the Tribal Secret Space of each of the six tribes.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
+    },
+    {
+      "id": "chosen-of-dragons",
+      "text": "Finish \"In the Footsteps of the Chosen of Dragons\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/natlan-region-guide",
+      "verified": true
+    },
+    {
+      "id": "exploration-100",
+      "text": "Reach 100% exploration progress in every area, as shown on the in-game map.",
+      "verified": false
+    }
+  ]
 }

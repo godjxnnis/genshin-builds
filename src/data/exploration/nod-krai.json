@@ -5,10 +5,31 @@
   "accent": "#b8c4ff",
   "mapUrl": "https://act.hoyolab.com/ys/app/interactive-map/index.html?lang=en-us#/map/2?shown_types=&center=-1597.00,-10488.00&zoom=-2.00",
   "overview": {
-    "text": "Guide for this region is not written yet.",
+    "text": "Nod-Krai is a cold island region in the far north of Teyvat, between Fatui outposts and the Frostmoon Scions. Exploration uses red and blue kuuvahki energy and short transformations into a kuuhenki. Frost Moon is a separate map above the islands.",
     "verified": false
   },
-  "unlock": [],
+  "unlock": [
+    {
+      "text": "Reach Adventure Rank 40, finish the Interlude \"Paralogism\" and start Act I of \"Song of the Welkin Moon\". With Quick Start, Adventure Rank 28 and \"A New Star Approaches\" are enough.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "text": "The quest \"Where the Moon Rises\" brings you by ship to Nasha Town.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Frost Moon: the World Quest \"Moon Gazing\" starts at Misty Shoal in Dunanna Pit.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "text": "The areas were added from Luna I (6.0) to Luna VIII (6.7).",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    }
+  ],
   "areas": [
     {
       "name": "Lempo Isle",
@@ -83,9 +104,99 @@
       "verified": true
     }
   ],
-  "mechanics": [],
-  "statue": [],
-  "characters": [],
-  "gadgets": [],
-  "checklist": []
+  "mechanics": [
+    {
+      "name": "Kuuvahki (red and blue)",
+      "text": "Same colours push, opposite colours pull. Load a colour at plants, small kuuhenki or robots, then pull, carry and throw objects of the other colour, smash coloured crystals and open region Mora Chests.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true,
+      "solution": "Load the colour opposite to the object you want to move; load the same colour to leap off a surface."
+    },
+    {
+      "name": "Kuuhenki form and Moonlanes",
+      "text": "Near loaded plants you can become a kuuhenki for about 8 seconds to glide, jump high and pass through mist. Moonlanes are light paths you ride in this form.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true,
+      "solution": "Explore in your own world: in co-op only Moonlanes work for guests."
+    },
+    {
+      "name": "Pohjola energy plants",
+      "text": "On Pohjola colourless energy plants drive the puzzles: Spirebloom cuts Abyssal Riftlines, Intricate Bloom repairs lines and a beam between Solaris Core and Nycalyx clears black growth.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true,
+      "solution": "Find the plant that matches the blocked path and carry or throw it there."
+    }
+  ],
+  "statue": [
+    {
+      "text": "Lunoculi level the Statues of the New Moon to level 10 (270 needed): 197 on the surface and 74 on the Frost Moon. The Statues cannot be maxed without the moon.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "text": "All Statue levels together give 900 Primogems, 3 Acquaint Fates and shrine keys.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "text": "Six Meeting Points replace reputation. Each level costs 30 Luna Sigils; level 3 also makes the compass find Lunoculi.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    }
+  ],
+  "characters": [
+    {
+      "text": "Aino joins you on the way to Nasha Town; Nod-Krai characters are not required to explore.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": false
+    }
+  ],
+  "gadgets": [
+    {
+      "text": "Portable Waypoint: a temporary waypoint before long climbs on Pohjola or Ashveil Peak.",
+      "verified": false
+    }
+  ],
+  "checklist": [
+    {
+      "id": "waypoints",
+      "text": "Unlock every Teleport Waypoint and Statue of the New Moon, including the Frost Moon.",
+      "verified": false
+    },
+    {
+      "id": "lunoculi",
+      "text": "Collect all Lunoculi (197 surface, 74 Frost Moon) and max the Statues.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "id": "meeting-points",
+      "text": "Raise all six Meeting Points to level 5.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "id": "east-of-the-moon",
+      "text": "Finish \"East of the Moon, West of the Sun\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "id": "nightingale",
+      "text": "Finish \"Nightingale's Song\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "id": "moon-gazing",
+      "text": "Open the Frost Moon with \"Moon Gazing\".",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "id": "exploration-100",
+      "text": "Reach 100% exploration progress in every area, as shown on the in-game map.",
+      "verified": false
+    }
+  ]
 }
