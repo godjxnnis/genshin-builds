@@ -1,0 +1,72 @@
+{
+  "name": "Snezhnaya",
+  "order": 8,
+  "version": "7.0",
+  "accent": "#9fe7ff",
+  "overview": {
+    "text": "Guide for this region is not written yet.",
+    "verified": false
+  },
+  "unlock": [],
+  "areas": [
+    {
+      "name": "Everfrozen Earth",
+      "version": "7.0",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Fellfrost Peak",
+      "version": "7.0",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Flamefeather Valley",
+      "version": "7.0",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Volkodlak Tundra",
+      "version": "7.0",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "White Birch Snowgrave",
+      "version": "7.0",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Novokitezhgrad",
+      "version": "7.2",
+      "kind": "area",
+      "text": "Map area.",
+      "verified": false
+    },
+    {
+      "name": "Wingspan Peak",
+      "version": "7.2",
+      "kind": "area",
+      "text": "Map area.",
+      "verified": false
+    }
+  ],
+  "mechanics": [],
+  "statue": [],
+  "characters": [],
+  "gadgets": [],
+  "checklist": []
+}

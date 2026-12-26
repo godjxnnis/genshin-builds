@@ -1,0 +1,74 @@
+{
+  "name": "Fontaine",
+  "order": 5,
+  "version": "4.0",
+  "accent": "#4cc2ff",
+  "overview": {
+    "text": "Guide for this region is not written yet.",
+    "verified": false
+  },
+  "unlock": [],
+  "areas": [
+    {
+      "name": "Fontaine (launch map, surface and underwater)",
+      "version": "4.0",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Liffey Region",
+      "version": "4.1",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Fontaine Research Institute",
+      "version": "4.1",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Erinnyes Forest",
+      "version": "4.2",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Morte Region",
+      "version": "4.2",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Nostoi Region",
+      "version": "4.6",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Sea of Bygone Eras",
+      "version": "4.6",
+      "kind": "separate-map",
+      "text": "Separate map layer.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    }
+  ],
+  "mechanics": [],
+  "statue": [],
+  "characters": [],
+  "gadgets": [],
+  "checklist": []
+}

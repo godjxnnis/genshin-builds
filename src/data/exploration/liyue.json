@@ -1,0 +1,66 @@
+{
+  "name": "Liyue",
+  "order": 2,
+  "version": "1.0",
+  "accent": "#f2c14e",
+  "overview": {
+    "text": "Guide for this region is not written yet.",
+    "verified": false
+  },
+  "unlock": [],
+  "areas": [
+    {
+      "name": "Liyue (launch map)",
+      "version": "1.0",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "The Chasm",
+      "version": "2.6",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://en.wikipedia.org/wiki/Locations_of_Genshin_Impact",
+      "verified": true
+    },
+    {
+      "name": "The Chasm: Underground Mines",
+      "version": "2.6",
+      "kind": "separate-map",
+      "text": "Separate map layer.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Chenyu Vale: Upper Vale",
+      "version": "4.4",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Chenyu Vale: Southern Mountain",
+      "version": "4.4",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Mt. Laixin",
+      "version": "4.4",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    }
+  ],
+  "mechanics": [],
+  "statue": [],
+  "characters": [],
+  "gadgets": [],
+  "checklist": []
+}

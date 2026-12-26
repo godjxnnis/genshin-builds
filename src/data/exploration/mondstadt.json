@@ -1,0 +1,50 @@
+{
+  "name": "Mondstadt",
+  "order": 1,
+  "version": "1.0",
+  "accent": "#5fe0c4",
+  "overview": {
+    "text": "Guide for this region is not written yet.",
+    "verified": false
+  },
+  "unlock": [],
+  "areas": [
+    {
+      "name": "Mondstadt (launch map)",
+      "version": "1.0",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Dragonspine",
+      "version": "1.2",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Windrest Peak",
+      "version": "Luna VI (6.5)",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Temple of Space",
+      "version": "Luna VI (6.5)",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    }
+  ],
+  "mechanics": [],
+  "statue": [],
+  "characters": [],
+  "gadgets": [],
+  "checklist": []
+}

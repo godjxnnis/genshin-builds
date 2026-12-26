@@ -1,0 +1,66 @@
+{
+  "name": "Sumeru",
+  "order": 4,
+  "version": "3.0",
+  "accent": "#8fdc4a",
+  "overview": {
+    "text": "Guide for this region is not written yet.",
+    "verified": false
+  },
+  "unlock": [],
+  "areas": [
+    {
+      "name": "Sumeru Rainforest",
+      "version": "3.0",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Hypostyle Desert",
+      "version": "3.1",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Setekh",
+      "version": "3.1",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Desert of Hadramaveth",
+      "version": "3.4",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Gavireh Lajavard",
+      "version": "3.6",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    },
+    {
+      "name": "Realm of Farakhkert",
+      "version": "3.6",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    }
+  ],
+  "mechanics": [],
+  "statue": [],
+  "characters": [],
+  "gadgets": [],
+  "checklist": []
+}

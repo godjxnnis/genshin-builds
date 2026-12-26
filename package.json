@@ -11,9 +11,16 @@
     "preview": "astro preview",
     "astro": "astro",
     "sync:index": "node scripts/sync-index.mjs",
-    "verify": "node scripts/verify-data.mjs"
+    "verify": "node scripts/verify-data.mjs",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "check": "astro check"
   },
   "dependencies": {
     "astro": "^7.4.14"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^26.6.12",
+    "typescript": "^6.0.3"
   }
 }

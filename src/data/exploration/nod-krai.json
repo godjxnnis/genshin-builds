@@ -1,0 +1,82 @@
+{
+  "name": "Nod-Krai",
+  "order": 7,
+  "version": "Luna I (6.0)",
+  "accent": "#b8c4ff",
+  "overview": {
+    "text": "Guide for this region is not written yet.",
+    "verified": false
+  },
+  "unlock": [],
+  "areas": [
+    {
+      "name": "Lempo Isle",
+      "version": "Luna I (6.0)",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "name": "Hiisi Island",
+      "version": "Luna I (6.0)",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "name": "Paha Isle",
+      "version": "Luna I (6.0)",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "name": "Voidsea Outlook",
+      "version": "Luna IV (6.3)",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "name": "Wavechaser Plain",
+      "version": "Luna IV (6.3)",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "name": "Ashveil Peak",
+      "version": "Luna IV (6.3)",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "name": "Dunanna Pit",
+      "version": "Luna VIII (6.7)",
+      "kind": "area",
+      "text": "Map area.",
+      "source": "https://gachacalculator.com/games/genshin-impact/guides/nod-krai-region-guide",
+      "verified": true
+    },
+    {
+      "name": "Frost Moon",
+      "version": "Luna VIII (6.7)",
+      "kind": "separate-map",
+      "text": "Separate map layer.",
+      "source": "https://genshin-builds.com/en/blog/genshin-impact-map-guide-all-regions-versions",
+      "verified": true
+    }
+  ],
+  "mechanics": [],
+  "statue": [],
+  "characters": [],
+  "gadgets": [],
+  "checklist": []
+}
